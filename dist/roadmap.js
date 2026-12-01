@@ -1,4 +1,6 @@
 /* Координаты заданы в процентах от исходной иллюстрации 1983 × 793. */
+const honoraryAwardsOrder = 'https://meganorm.ru/mega_doc/dop_FZ_upd_01092026/0/federalnyy_zakon_ot_04_12_2007_N_329-fz_red_ot_04_08_2026_o/1/prikaz_minsporta_rossii_ot_24_10_2022_N_856_red_ot_01_06.html';
+const medalOrder = 'https://meganorm.ru/mega_doc/dop1/36/prikaz_minsporta_rossii_ot_08_11_2016_N_1175_o_vedomstvennom_megainfo/0/prikaz_minsporta_rossii_ot_04_12_2019_N_1025_red_ot_26_05.html';
 const roadmapTargets = [
   { label: 'Школа ФВЛС — площадки и обучение', href: 'index.html#school-locations', kind: 'страница', box: [1.3, 18.5, 5.7, 18] },
   { label: 'Выбор дисциплины — правила', href: 'school.html#discipline-rules-heading', kind: 'страница', box: [7.3, 18.5, 6.3, 18] },
@@ -11,34 +13,29 @@ const roadmapTargets = [
   { label: 'I спортивный разряд — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=6', kind: 'документ', box: [46.4, 18.5, 4.5, 18] },
   { label: 'КМС — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=3', kind: 'документ', box: [51.2, 18.5, 4.8, 18] },
   { label: 'МС — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=4', kind: 'документ', box: [56.2, 18.5, 5.2, 18] },
-  { label: 'Сборная Москвы — порядок формирования', href: 'assets/documents/moscow-team-146.pdf#page=2', kind: 'документ', box: [62.3, 18.5, 5.2, 18] },
+  { label: 'Сборная России — критерии отбора ФВЛС', href: 'https://waterskifed.ru/doc_5', kind: 'страница', box: [62.3, 18.5, 5.2, 18] },
   { label: 'МСМК — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=1', kind: 'документ', box: [68.8, 18.5, 5.0, 18] },
-  { label: 'Заслуженный мастер спорта России — положение', href: 'https://www.consultant.ru/document/cons_doc_LAW_432889/', kind: 'документ', box: [75.1, 18.5, 4.1, 18] },
-  { label: 'Почётный мастер спорта России — положение', href: 'https://www.consultant.ru/document/cons_doc_LAW_432889/', kind: 'документ', box: [80.1, 18.5, 5.4, 18] },
-  { label: 'Медаль Николая Озерова — положение', href: 'https://www.consultant.ru/document/cons_doc_LAW_340435/123e0700fed77b78e50ac7d80d681f5acb8e34bf/', kind: 'документ', box: [86.6, 18.5, 5.7, 18] },
+  { label: 'Заслуженный мастер спорта России — положение', href: `${honoraryAwardsOrder}#Par51`, kind: 'документ', box: [75.1, 18.5, 4.1, 18] },
+  { label: 'Почётный мастер спорта России — положение', href: `${honoraryAwardsOrder}#Par128`, kind: 'документ', box: [80.1, 18.5, 5.4, 18] },
+  { label: 'Медаль Николая Озерова — положение', href: `${medalOrder}#Par583`, kind: 'документ', box: [86.6, 18.5, 5.7, 18] },
   { label: 'Орден Почёта — статут', href: 'https://www.consultant.ru/document/cons_doc_LAW_104589/9a0a6c22c1956936b075b293b96081d0b5ccfa43/', kind: 'документ', box: [93.2, 18.5, 5.2, 18] },
   { label: 'Брисбен-2032 — формирование программы Игр', href: 'https://www.olympics.com/ioc/news/brisbane-2032-sports-programme-to-be-finalised-at-147th-ioc-session-in-april-2027', kind: 'страница', box: [69.2, 0.7, 19.5, 11.0] },
-  { label: 'U15 — правила и возрастные категории', href: 'school.html#rules-cable-wakeboard', kind: 'страница', box: [24.1, 12.0, 8.8, 6.0] },
-  { label: 'U19 — правила и возрастные категории', href: 'school.html#rules-cable-wakeboard', kind: 'страница', box: [35.7, 12.0, 7.7, 6.0] },
-  { label: 'Open — правила и возрастные категории', href: 'school.html#rules-cable-wakeboard', kind: 'страница', box: [52.2, 12.0, 10.0, 6.0] },
-  { label: 'Masters — правила и возрастные категории', href: 'school.html#rules-cable-wakeboard', kind: 'страница', box: [68.7, 12.0, 9.9, 6.0] },
-  { label: 'Veterans — правила и возрастные категории', href: 'school.html#rules-cable-wakeboard', kind: 'страница', box: [83.1, 12.0, 9.7, 6.0] },
-  { label: 'Первенство города — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=6', kind: 'документ', box: [26.8, 40.2, 11.8, 10.0] },
-  { label: 'Первенство субъекта РФ — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=6', kind: 'документ', box: [39.7, 40.2, 8.4, 10.0] },
+  { label: 'Минимальный возраст выполнения норм и требований — ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=9', kind: 'документ', box: [24.1, 12.0, 38.0, 6.0] },
+  { label: 'Звания и награды — отдельные условия', href: 'index.html#athlete-benefits', kind: 'страница', box: [68.8, 12.0, 25.2, 6.0] },
+  { label: 'Городские старты — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=6', kind: 'документ', box: [26.8, 40.2, 11.8, 10.0] },
+  { label: 'Старты субъекта РФ — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=6', kind: 'документ', box: [39.7, 40.2, 8.4, 10.0] },
   { label: 'Межрегиональные старты — положения ФВЛС России', href: 'https://waterskifed.ru/doc_4', kind: 'страница', box: [49.0, 40.2, 14.1, 10.0] },
-  { label: 'Кубок и чемпионат России — положения ФВЛС России', href: 'https://waterskifed.ru/doc_4', kind: 'страница', box: [64.2, 40.2, 8.2, 11.8] },
-  { label: 'Первенство Европы — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=3', kind: 'документ', box: [73.3, 40.2, 4.2, 10.0] },
-  { label: 'Чемпионат Европы — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=2', kind: 'документ', box: [78.4, 40.2, 4.4, 10.0] },
-  { label: 'Чемпионат мира — требования ЕВСК', href: 'assets/documents/evsk-waterski-299.pdf#page=1', kind: 'документ', box: [83.8, 40.2, 4.7, 10.0] },
-  { label: 'Всемирные игры — водные лыжи и вейкборд', href: 'https://www.theworldgames.org/sports/Waterski-Wakeboard-37', kind: 'страница', box: [89.3, 40.2, 8.8, 10.0] },
-  { label: 'Слалом — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=55', kind: 'документ', box: [3.0, 49.3, 5.1, 13.0] },
-  { label: 'Фигурное катание — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=67', kind: 'документ', box: [8.3, 49.3, 5.1, 13.0] },
-  { label: 'Прыжки с трамплина — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=45', kind: 'документ', box: [13.5, 49.3, 5.4, 13.0] },
-  { label: 'Многоборье — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=82', kind: 'документ', box: [19.0, 49.3, 5.5, 13.0] },
-  { label: 'Вейкборд — катер: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [3.0, 63.3, 5.1, 14.1] },
-  { label: 'Вейкборд — электротяга: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [8.3, 63.3, 5.1, 14.1] },
-  { label: 'Вейксерф (катер — доска длинная): правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [13.5, 63.3, 5.4, 14.1] },
-  { label: 'Скиджоринг — уточнить информацию в федерации', href: 'index.html#contacts', kind: 'страница', box: [19.0, 63.3, 5.5, 14.1] },
+  { label: 'Старты России и мира — соревнования и отбор', href: 'index.html#athlete-competition', kind: 'страница', box: [64.2, 40.2, 8.2, 11.8] },
+  { label: 'Почётные звания и награды — условия присвоения', href: 'index.html#athlete-benefits', kind: 'страница', box: [72.8, 40.2, 26.4, 10.0] },
+  { label: 'Слалом — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=55', kind: 'документ', box: [2.7, 48.2, 7.3, 10.3] },
+  { label: 'Фигурное катание — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=67', kind: 'документ', box: [10.3, 48.2, 7.3, 10.3] },
+  { label: 'Прыжки с трамплина — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=45', kind: 'документ', box: [17.9, 48.2, 7.3, 10.3] },
+  { label: 'Многоборье — правила Минспорта', href: 'assets/documents/rules-808.pdf#page=82', kind: 'документ', box: [2.7, 58.5, 7.3, 10.3] },
+  { label: 'Вейкборд — катер: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [10.3, 58.5, 7.3, 10.3] },
+  { label: 'Вейкборд — электротяга: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [17.9, 58.5, 7.3, 10.3] },
+  { label: 'Вейксерф — катер, доска длинная: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [2.7, 68.9, 7.3, 10.3] },
+  { label: 'Вейкским — катер, доска короткая: правила Минспорта', href: 'assets/documents/rules-808.pdf#page=83', kind: 'документ', box: [10.3, 68.9, 7.3, 10.3] },
+  { label: 'ПОДА — вейкборд — электротяга: правила', href: 'school.html#rules-adaptive', kind: 'страница', box: [17.9, 68.9, 7.3, 10.3] },
   { label: 'Допуск — положение о ЕВСК', href: 'assets/documents/evsk-procedure-173.pdf', kind: 'документ', box: [27.3, 55.0, 12.5, 3.4] },
   { label: 'Приказ о присвоении — положение о ЕВСК', href: 'assets/documents/evsk-procedure-173.pdf', kind: 'документ', box: [27.3, 58.5, 12.5, 3.4] },
   { label: 'Удостоверение — статья 22 закона о спорте', href: 'https://www.consultant.ru/document/cons_doc_LAW_73038/1360fb7fc3ba54b4560c3e087703c73bdba40479/', kind: 'документ', box: [27.3, 62.0, 12.5, 3.4] },
@@ -62,7 +59,7 @@ const roadmapTargets = [
   { label: 'Высшая категория тренера — приказ № 224', href: 'https://www.consultant.ru/document/cons_doc_LAW_352793/', kind: 'документ', box: [72.5, 82.8, 5.0, 12.5] },
   { label: 'Старший тренер — профессиональный стандарт', href: 'assets/documents/trainer-362n.pdf', kind: 'документ', box: [77.7, 82.8, 6.0, 12.5] },
   { label: 'Тренер сборной Москвы — критерии отбора', href: 'assets/documents/moscow-team-146.pdf#page=8', kind: 'документ', box: [83.9, 82.8, 6.4, 12.5] },
-  { label: 'Заслуженный тренер России — положение о званиях', href: 'https://www.consultant.ru/document/cons_doc_LAW_432889/', kind: 'документ', box: [90.5, 82.8, 8.4, 12.5] }
+  { label: 'Заслуженный тренер России — положение о званиях', href: `${honoraryAwardsOrder}#Par74`, kind: 'документ', box: [90.5, 82.8, 8.4, 12.5] }
 ];
 
 function initRoadmapViewer() {
@@ -78,7 +75,7 @@ function initRoadmapViewer() {
   const zoomIn = controls.querySelector('[data-roadmap-zoom="in"]');
   const zoomLabel = controls.querySelector('[data-roadmap-zoom-label]');
   const zoomLevels = [.6, .8, 1, 1.25, 1.5];
-  let zoomIndex = 1;
+  let zoomIndex = 3;
 
   function setZoom(nextIndex) {
     zoomIndex = Math.max(0, Math.min(zoomLevels.length - 1, nextIndex));
