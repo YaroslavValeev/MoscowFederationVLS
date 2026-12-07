@@ -129,6 +129,7 @@ function initCalendar() {
     return {
       title: clean(main.querySelector('h3').textContent),
       summary: clean(main.querySelector('p')?.textContent ?? ''),
+      age: clean(main.querySelector('.event-age')?.textContent ?? ''),
       detail: main.dataset.detail ?? '',
       kind: clean(event.item.querySelector('.event-kind')?.textContent ?? ''),
       date: time.getAttribute('aria-label') || clean(time.textContent),
@@ -147,6 +148,9 @@ function initCalendar() {
     const summary = detailDialog.querySelector('#event-detail-summary');
     summary.textContent = info.detail ? '' : info.summary;
     summary.hidden = Boolean(info.detail);
+    const age = detailDialog.querySelector('#event-detail-age');
+    age.textContent = info.age;
+    age.hidden = !info.age;
     const extra = detailDialog.querySelector('#event-detail-extra');
     extra.textContent = info.detail;
     extra.hidden = !info.detail;
@@ -221,6 +225,12 @@ function initCalendar() {
         const summary = document.createElement('span');
         summary.textContent = info.summary;
         entry.append(summary);
+      }
+      if (info.age) {
+        const age = document.createElement('span');
+        age.className = 'calendar-tooltip-age';
+        age.textContent = info.age;
+        entry.append(age);
       }
       tooltip.append(entry);
     }
