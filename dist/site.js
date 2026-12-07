@@ -117,6 +117,130 @@ function initCalendar() {
     const start = item.querySelector('time').dateTime;
     return { item, start, end: item.dataset.eventEnd || start };
   });
+  const detailDialog = document.querySelector('#event-detail');
+  const canShowDetail = typeof detailDialog?.showModal === 'function';
+  const clean = text => text.replace(/\s+/g, ' ').trim();
+  const span = event => Date.parse(event.end) - Date.parse(event.start);
+
+  // Собираем краткие сведения о событии из разметки списка (тексты не дублируем в JS).
+  function eventInfo(event) {
+    const main = event.item.querySelector('.event-main');
+    const time = event.item.querySelector('time');
+    return {
+      title: clean(main.querySelector('h3').textContent),
+      summary: clean(main.querySelector('p')?.textContent ?? ''),
+      detail: main.dataset.detail ?? '',
+      kind: clean(event.item.querySelector('.event-kind')?.textContent ?? ''),
+      date: time.getAttribute('aria-label') || clean(time.textContent),
+      href: main.querySelector('a')?.href ?? ''
+    };
+  }
+
+  let detailTrigger;
+  function openEventDetail(event, trigger) {
+    const info = eventInfo(event);
+    detailTrigger = trigger;
+    detailDialog.querySelector('#event-detail-kind').textContent = info.kind;
+    detailDialog.querySelector('#event-detail-title').textContent = info.title;
+    detailDialog.querySelector('#event-detail-date').textContent =
+      info.date ? `${info.date[0].toLocaleUpperCase('ru-RU')}${info.date.slice(1)}` : '';
+    const summary = detailDialog.querySelector('#event-detail-summary');
+    summary.textContent = info.detail ? '' : info.summary;
+    summary.hidden = Boolean(info.detail);
+    const extra = detailDialog.querySelector('#event-detail-extra');
+    extra.textContent = info.detail;
+    extra.hidden = !info.detail;
+    detailDialog.showModal();
+  }
+
+  // У каждого события есть действие: ссылка на карточку или окно с деталями.
+  for (const event of events) {
+    const info = eventInfo(event);
+    if (info.href) {
+      const link = document.createElement('a');
+      link.className = 'event-more';
+      link.href = info.href;
+      link.textContent = 'Открыть карточку';
+      link.setAttribute('aria-label', `Открыть карточку: ${info.title}`);
+      event.item.append(link);
+    } else if (canShowDetail) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'event-more';
+      button.textContent = 'Подробнее';
+      button.setAttribute('aria-label', `Подробнее: ${info.title}`);
+      button.addEventListener('click', () => openEventDetail(event, button));
+      event.item.append(button);
+    }
+  }
+  if (canShowDetail) {
+    detailDialog.addEventListener('click', event => {
+      if (event.target === detailDialog) detailDialog.close();
+    });
+    detailDialog.addEventListener('close', () => detailTrigger?.focus({ preventScroll: true }));
+  }
+
+  // Подсказка с кратким описанием событий дня при наведении или фокусе.
+  const tooltip = document.createElement('div');
+  tooltip.className = 'calendar-tooltip';
+  tooltip.id = 'calendar-tooltip';
+  tooltip.setAttribute('role', 'tooltip');
+  tooltip.hidden = true;
+  monthPanel.append(tooltip);
+  let tipButton = null;
+
+  function hideTip() {
+    tooltip.hidden = true;
+    tipButton?.removeAttribute('aria-describedby');
+    tipButton = null;
+  }
+
+  function showTip(button) {
+    if (tipButton === button) return;
+    hideTip();
+    const key = button.dataset.calendarDate;
+    const dayEvents = events
+      .filter(event => event.start <= key && event.end >= key)
+      .sort((a, b) => span(a) - span(b));
+    if (!dayEvents.length) return;
+
+    tooltip.replaceChildren();
+    for (const event of dayEvents.slice(0, 3)) {
+      const info = eventInfo(event);
+      const entry = document.createElement('div');
+      entry.className = 'calendar-tooltip-item';
+      const title = document.createElement('strong');
+      title.textContent = info.title;
+      entry.append(title);
+      if (info.kind) {
+        const kind = document.createElement('small');
+        kind.textContent = info.kind;
+        entry.append(kind);
+      }
+      if (info.summary) {
+        const summary = document.createElement('span');
+        summary.textContent = info.summary;
+        entry.append(summary);
+      }
+      tooltip.append(entry);
+    }
+    if (dayEvents.length > 3) {
+      const more = document.createElement('div');
+      more.className = 'calendar-tooltip-more';
+      more.textContent = `и ещё ${dayEvents.length - 3}`;
+      tooltip.append(more);
+    }
+
+    tooltip.hidden = false;
+    const panel = monthPanel.getBoundingClientRect();
+    const rect = button.getBoundingClientRect();
+    const left = rect.left - panel.left + rect.width / 2 - tooltip.offsetWidth / 2;
+    tooltip.style.left = `${Math.max(4, Math.min(left, panel.width - tooltip.offsetWidth - 4))}px`;
+    tooltip.style.top = `${rect.bottom - panel.top + 6}px`;
+    button.setAttribute('aria-describedby', tooltip.id);
+    tipButton = button;
+  }
+
   const years = seasons.map(button => Number(button.dataset.season));
   const firstMonth = Date.UTC(Math.min(...years), 0, 1);
   const lastMonth = Date.UTC(Math.max(...years), 11, 1);
@@ -142,6 +266,7 @@ function initCalendar() {
   }
 
   function showMonth(year, index) {
+    hideTip();
     month = new Date(Date.UTC(year, index, 1));
     year = month.getUTCFullYear();
     index = month.getUTCMonth();
@@ -188,9 +313,17 @@ function initCalendar() {
   function showSeason(year) {
     const start = `${year}-01-01`;
     const end = `${year}-12-31`;
-    const latest = events.filter(event => event.start <= end && event.end >= start)
-      .map(event => event.end < end ? event.end : end).sort().at(-1);
-    showMonth(year, latest ? Number(latest.slice(5, 7)) - 1 : 0);
+    const inSeason = events.filter(event => event.start <= end && event.end >= start);
+    // Открываем ближайший месяц с событиями (сегодня или начало сезона), а не месяц самого позднего окончания:
+    // годовые программы заканчиваются 31 декабря и иначе уводили календарь в декабрь.
+    const today = dateKey(new Date());
+    const upcoming = inSeason
+      .filter(event => event.end >= today)
+      .map(event => [event.start, today, start].sort().at(-1))
+      .sort().at(0);
+    const latest = inSeason.map(event => event.end < end ? event.end : end).sort().at(-1);
+    const focus = upcoming && upcoming <= end ? upcoming : latest;
+    showMonth(year, focus ? Number(focus.slice(5, 7)) - 1 : 0);
   }
 
   for (const button of seasons) {
@@ -209,6 +342,22 @@ function initCalendar() {
     markSelected(days.querySelectorAll('[data-calendar-date]'), selectedDay ? button : null);
     showEvents();
     if (selectedDay) eventList.open = true;
+  });
+
+  days.addEventListener('mouseover', event => {
+    const button = event.target.closest('[data-calendar-date]');
+    if (button) showTip(button);
+  });
+  days.addEventListener('mouseout', event => {
+    if (!event.relatedTarget?.closest?.('[data-calendar-date]')) hideTip();
+  });
+  days.addEventListener('focusin', event => {
+    const button = event.target.closest('[data-calendar-date]');
+    if (button) showTip(button);
+  });
+  days.addEventListener('focusout', hideTip);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') hideTip();
   });
 
   const latest = events.map(event => event.end).sort().at(-1);

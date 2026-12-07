@@ -9,9 +9,9 @@
   <meta property="og:description" content="Где заниматься в Москве, как выйти на воду впервые и где следить за соревнованиями.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/mark.png">
-  <link rel="stylesheet" href="styles.css?v=41">
+  <link rel="stylesheet" href="styles.css?v=42">
   <link rel="stylesheet" href="roadmap.css?v=35">
-  <script src="site.js?v=38" defer></script>
+  <script src="site.js?v=39" defer></script>
   <script src="evsk-explorer.js?v=39" defer></script>
   <script src="roadmap.js?v=45" defer></script>
   <title>ФВЛС Москвы · Воднолыжный спорт</title>
@@ -1260,7 +1260,7 @@
               </li>
               <li class="event" data-event-end="2027-12-31">
                 <time class="event-date" datetime="2027-01-01" aria-label="в течение 2027 года, сроки уточняются"><b>1</b><span>янв</span></time>
-                <div class="event-main">
+                <div class="event-main" data-detail="Страхование спортсменов оформляется годовым договором. Сроки действия, условия покрытия и состав застрахованных уточняются.">
                   <h3>Страхование спортсменов</h3>
                   <p>Годовой договор · сроки действия, условия покрытия и состав застрахованных уточняются</p>
                 </div>
@@ -1268,7 +1268,7 @@
               </li>
               <li class="event" data-event-end="2027-08-31">
                 <time class="event-date" datetime="2027-06-01" aria-label="июнь — август 2027 года, конкретные даты уточняются"><b>1</b><span>июня</span></time>
-                <div class="event-main">
+                <div class="event-main" data-detail="Выставки, фестивали, городские мероприятия, презентации и спонсорские активации. В августе партнёрские интеграции — преимущественно внутри соревнований. Конкретные даты определяются после проверки тренировочного и соревновательного расписания.">
                   <h3>Партнёрская программа</h3>
                   <p>Выставки, фестивали, городские мероприятия и презентации · проектные окна: 1–13 июня, 19–31 июля</p>
                 </div>
@@ -1276,7 +1276,7 @@
               </li>
               <li class="event" data-event-end="2027-12-31">
                 <time class="event-date" datetime="2027-01-01" aria-label="в течение 2027 года, привязка к событиям"><b>1</b><span>янв</span></time>
-                <div class="event-main">
+                <div class="event-main" data-detail="Интервью, подкасты, трансляции, анонсы и освещение соревнований. Привязывается к соответствующим событиям календаря.">
                   <h3>Медиасопровождение</h3>
                   <p>Интервью, подкасты, трансляции, анонсы и освещение соревнований сезона</p>
                 </div>
@@ -1461,6 +1461,19 @@
         </div>
       </div>
       <a href="#venues" id="booking-catalog" class="text-link">Все площадки и спортшколы</a>
+    </div>
+  </dialog>
+
+  <dialog id="event-detail" class="booking-dialog" aria-labelledby="event-detail-title">
+    <div class="booking-inner">
+      <form method="dialog" class="close-row">
+        <button class="dialog-close" aria-label="Закрыть окно" type="submit"><span aria-hidden="true"></span></button>
+      </form>
+      <p class="event-dialog-kind" id="event-detail-kind"></p>
+      <h2 id="event-detail-title"></h2>
+      <p class="event-dialog-date" id="event-detail-date"></p>
+      <p id="event-detail-summary"></p>
+      <p class="event-dialog-extra" id="event-detail-extra" hidden></p>
     </div>
   </dialog>
 
