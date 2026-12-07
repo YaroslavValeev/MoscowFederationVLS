@@ -1921,6 +1921,8 @@ span.calendar-day { color: #c7dce9; }
 .event-main a { text-decoration: underline; text-underline-offset: .18em; }
 .event-main a:hover { color: var(--aqua); }
 .event-main p { margin-top: .23rem; color: #cee0ec; font-size: .9rem; line-height: 1.45; }
+.event-main p.event-age { color: #adf0ff; font-size: .85rem; }
+.event-main p.event-age b { font-weight: 800; }
 
 .event-kind {
   flex: none;
@@ -2454,3 +2456,6 @@ span.calendar-day { color: #c7dce9; }
     transition: none !important;
   }
 }
+
+.calendar-tooltip .calendar-tooltip-age { color: #adf0ff; }
+.booking-inner > .event-dialog-age { margin-top: .6rem; color: var(--ink); font-weight: 700; }
