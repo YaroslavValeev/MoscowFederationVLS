@@ -14,14 +14,51 @@
 .team-section-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.4rem; }
 .team-kicker { color: #237d90; }
 .team-section-heading h2 { margin-top: .35rem; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.1; letter-spacing: -.035em; }
-.team-section-heading > p { max-width: 25rem; color: #536d7e; line-height: 1.55; }
-.team-roster-grid, .team-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.team-roster-card { display: flex; flex-direction: column; align-items: start; min-height: 15rem; padding: clamp(1.2rem, 2.6vw, 2rem); border: 1px solid #c9dee7; border-radius: .8rem; background: #fff; box-shadow: 0 12px 30px #0d30430a; }
-.team-card-number { margin-bottom: 1.5rem; color: #32a4ba; font-size: .8rem; font-weight: 800; letter-spacing: .08em; }
-.team-roster-card h3, .team-info h3 { font-size: 1.25rem; line-height: 1.2; }
-.team-roster-card p, .team-info p { margin-top: .65rem; color: #526b7a; line-height: 1.55; }
+.team-section-heading > p { max-width: 28rem; color: #536d7e; line-height: 1.55; }
+.team-roster-live { display: grid; gap: 1.25rem; margin-bottom: 1rem; }
+.team-comp {
+  padding: clamp(1.1rem, 2.4vw, 1.7rem);
+  border: 1px solid #c9dee7;
+  border-radius: .8rem;
+  background: #fff;
+  box-shadow: 0 12px 30px #0d30430a;
+}
+.team-comp > h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.25rem, 2.5vw, 1.55rem);
+  letter-spacing: -.02em;
+}
+.team-discipline + .team-discipline { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid #e3eef3; }
+.team-discipline h4 {
+  margin: 0 0 .55rem;
+  color: #147e91;
+  font-size: .95rem;
+  font-weight: 800;
+}
+.team-athlete-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.team-athlete-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .35rem 1rem;
+  padding: .45rem .55rem;
+  border-radius: .45rem;
+  background: #f5fafc;
+}
+.team-athlete-name { font-weight: 700; }
+.team-athlete-meta { color: #526b7a; font-size: .9rem; }
+.team-roster-card, .team-reserve-card {
+  display: flex; flex-direction: column; align-items: start; min-height: 10rem;
+  padding: clamp(1.2rem, 2.6vw, 2rem); border: 1px solid #c9dee7; border-radius: .8rem;
+  background: #fff; box-shadow: 0 12px 30px #0d30430a;
+}
+.team-reserve-card { margin-top: .25rem; }
+.team-card-number { margin-bottom: 1rem; color: #32a4ba; font-size: .8rem; font-weight: 800; letter-spacing: .08em; }
+.team-roster-card h3, .team-info h3, .team-reserve-card h3 { font-size: 1.25rem; line-height: 1.2; }
+.team-roster-card p, .team-info p, .team-reserve-card p { margin-top: .65rem; color: #526b7a; line-height: 1.55; }
 .team-status { display: inline-block; margin-top: auto; padding-top: 1.2rem; color: #147e91; font-size: .86rem; font-weight: 800; }
-.team-info { margin-top: 1rem; }
+.team-info { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .team-info > div { padding: 1.2rem .1rem; }
 .team-link { display: inline-block; margin-top: .7rem; color: #116c80; font-weight: 800; text-decoration: underline; text-underline-offset: .22em; }
 .team-footer { padding: 1.4rem 0; background: #081a2c; color: #dcebf3; }
@@ -31,6 +68,6 @@
 @media (max-width: 660px) {
   .team-header { padding-block: .65rem; }
   .team-nav { width: 100%; justify-content: flex-start; gap: .5rem .9rem; font-size: .8rem; }
-  .team-roster-grid, .team-info { grid-template-columns: minmax(0, 1fr); }
-  .team-roster-card { min-height: 12rem; }
+  .team-info { grid-template-columns: minmax(0, 1fr); }
+  .team-athlete-list li { flex-direction: column; align-items: start; }
 }
