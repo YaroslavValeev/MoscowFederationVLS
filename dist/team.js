@@ -7,7 +7,17 @@
     instagram: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>`,
     telegram: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.8 4.4 3.9 10.6c-1.1.4-1.1 1.1-.2 1.4l4.1 1.3 1.6 4.8c.2.6.1.8.7.8.4 0 .6-.2.9-.4l2.3-2.2 4.4 3.2c.8.4 1.4.2 1.6-.8L21.5 5.7c.3-1.1-.4-1.6-1.7-1.3Zm-2.5 2.7-7.7 6.9-.3 3.1-1.5-4.5 9.5-5.5Z"/></svg>`,
     vk: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.8 17.5h-1.5c-3.5 0-5.7-2.4-5.8-6.4h1.6c.1 2.9 1.3 4.1 2.3 4.3V8h1.6v2.9c1-.1 2-1.3 2.4-2.9h1.5c-.3 1.8-1.5 3.1-2.1 3.6.7.4 2 1.6 2.5 3.9H14c-.4-1.5-1.4-2.5-2.4-2.7v2.7Z"/></svg>`,
+    ems: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 7.5h16v11H4z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 7.5 12 13l8-5.5"/><circle cx="12" cy="5" r="2" fill="currentColor"/></svg>`,
+    wakebase: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 16c2.5-3 5-4.5 8-4.5S17.5 13 20 16"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M7 10.5c1.2-2 2.8-3 5-3s3.8 1 5 3"/><circle cx="12" cy="18.5" r="1.3" fill="currentColor"/></svg>`,
   };
+
+  const SOCIAL_ORDER = [
+    ["instagram", "Instagram"],
+    ["telegram", "Telegram"],
+    ["vk", "VK"],
+    ["ems", "IWWF EMS"],
+    ["wakebase", "Wakebase"],
+  ];
 
   const grid = document.querySelector("[data-team-grid]");
   const filtersEl = document.querySelector("[data-team-filters]");
@@ -32,26 +42,27 @@
     return { surname: parts[0], given: parts.slice(1).join(" ") };
   }
 
-  function rankValue(v) {
+  function rankValue(v, season) {
     if (v === null || v === undefined || v === "") {
       return `<span class="pcard__rank-value is-empty">—</span>`;
     }
-    return `<span class="pcard__rank-value">#${escapeHtml(v)}</span>`;
+    const seasonHtml = season
+      ? `<span class="pcard__rank-season">${escapeHtml(season)}</span>`
+      : "";
+    return `<span class="pcard__rank-value">#${escapeHtml(v)}</span>${seasonHtml}`;
   }
 
-  function socialSlot(network, url) {
+  function socialSlot(network, label, url) {
     const icon = ICONS[network] || "";
-    const label =
-      network === "instagram" ? "Instagram" : network === "telegram" ? "Telegram" : "VK";
     if (url) {
-      return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${label}">${icon}</a>`;
+      return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(label)}">${icon}</a>`;
     }
-    return `<span title="${label} — скоро" aria-hidden="true">${icon}</span>`;
+    return `<span title="${escapeHtml(label)} — скоро" aria-hidden="true">${icon}</span>`;
   }
 
   function cardHtml(m) {
     const { surname, given } = splitName(m.name);
-    const isStaff = m.kind === "coach" || m.composition === "staff";
+    const isStaff = m.kind !== "athlete" || m.composition === "staff";
     const badge = isStaff
       ? `<span class="pcard__badge pcard__badge--staff">${escapeHtml(m.discipline || "Штаб")}</span>`
       : `<span class="pcard__badge">${escapeHtml(m.composition_title || "")}</span>`;
@@ -69,6 +80,7 @@
         ? `<p class="pcard__result">${escapeHtml(m.best_result)}</p>`
         : `<p class="pcard__result"></p>`;
 
+    const ranking = m.ranking || {};
     const ranks = isStaff
       ? ""
       : `<div class="pcard__ranks" aria-label="Рейтинги">
@@ -76,26 +88,31 @@
             <span class="pcard__rank-icon" style="color:#9eebf8">${ICONS.world}</span>
             <span class="pcard__rank-copy">
               <span class="pcard__rank-label">Мир</span>
-              ${rankValue(m.ranking && m.ranking.world)}
+              ${rankValue(ranking.world)}
             </span>
           </div>
           <div class="pcard__rank">
             <span class="pcard__rank-icon">${ICONS.russia}</span>
             <span class="pcard__rank-copy">
               <span class="pcard__rank-label">Россия</span>
-              ${rankValue(m.ranking && m.ranking.russia)}
+              ${rankValue(ranking.russia, ranking.russia_season)}
             </span>
           </div>
         </div>`;
 
     const social = m.social || {};
+    const socialHtml = SOCIAL_ORDER.map(([key, label]) =>
+      socialSlot(key, label, social[key])
+    ).join("");
+
     const watermark = (m.initials || surname.slice(0, 2)).toUpperCase();
+    const photoSrc = m.photo || "";
 
     return `<article class="pcard${isStaff ? " pcard--staff" : ""}" data-id="${escapeHtml(m.id)}" data-filter="${escapeHtml(isStaff ? "staff" : m.composition)}">
       <div class="pcard__media">
         ${badge}
         <span class="pcard__monogram" aria-hidden="true">${escapeHtml(m.initials || "?")}</span>
-        <img class="pcard__photo" src="${escapeHtml(m.photo || "")}" alt="" loading="lazy" decoding="async" hidden data-photo>
+        <img class="pcard__photo" src="${escapeHtml(photoSrc)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" hidden data-photo>
         <span class="pcard__watermark" aria-hidden="true">${escapeHtml(watermark)}</span>
       </div>
       <div class="pcard__body">
@@ -106,10 +123,8 @@
         <div class="pcard__meta">${chips.join("")}</div>
         ${resultBlock}
         ${ranks}
-        <div class="pcard__social" aria-label="Соцсети">
-          ${socialSlot("instagram", social.instagram)}
-          ${socialSlot("telegram", social.telegram)}
-          ${socialSlot("vk", social.vk)}
+        <div class="pcard__social" aria-label="Соцсети и профили">
+          ${socialHtml}
         </div>
       </div>
     </article>`;
@@ -119,18 +134,23 @@
     root.querySelectorAll(".pcard").forEach((card) => {
       const img = card.querySelector("[data-photo]");
       if (!img || !img.getAttribute("src")) return;
-      img.addEventListener("load", () => {
+      const src = img.getAttribute("src");
+      // Skip local placeholder paths that are not absolute and likely missing
+      const activate = () => {
         img.hidden = false;
         card.classList.add("has-photo");
-      });
-      img.addEventListener("error", () => {
+      };
+      const deactivate = () => {
         img.hidden = true;
         card.classList.remove("has-photo");
-      });
-      // Cached images may already be complete
-      if (img.complete && img.naturalWidth > 0) {
-        img.hidden = false;
-        card.classList.add("has-photo");
+      };
+      img.addEventListener("load", activate);
+      img.addEventListener("error", deactivate);
+      if (img.complete && img.naturalWidth > 0) activate();
+      else if (img.complete) deactivate();
+      // Force re-check for cached remote
+      if (src.startsWith("http")) {
+        img.src = src;
       }
     });
   }
@@ -146,8 +166,8 @@
 
   function visibleMembers() {
     if (active === "all") return members;
-    if (active === "staff") return members.filter((m) => m.kind === "coach" || m.composition === "staff");
-    return members.filter((m) => m.composition === active);
+    if (active === "staff") return members.filter((m) => m.kind !== "athlete" || m.composition === "staff");
+    return members.filter((m) => m.kind === "athlete" && m.composition === active);
   }
 
   function renderGrid() {
@@ -185,24 +205,24 @@
     })
     .then((data) => {
       members = Array.isArray(data.members) ? data.members : [];
-      filters = Array.isArray(data.filters) && data.filters.length
-        ? data.filters
-        : [
-            { id: "all", label: "Все" },
-            { id: "main", label: "Основной" },
-            { id: "junior", label: "Юниоры" },
-            { id: "youth", label: "Юноши" },
-            { id: "staff", label: "Тренеры" },
-          ];
+      filters =
+        Array.isArray(data.filters) && data.filters.length
+          ? data.filters
+          : [
+              { id: "all", label: "Все" },
+              { id: "main", label: "Основной" },
+              { id: "junior", label: "Юниоры" },
+              { id: "youth", label: "Юноши" },
+              { id: "staff", label: "Тренеры" },
+            ];
 
       const athletes = members.filter((m) => m.kind === "athlete").length;
-      const coaches = members.filter((m) => m.kind === "coach").length;
+      const coaches = members.filter((m) => m.kind !== "athlete").length;
       const aEl = document.querySelector('[data-stat="athletes"]');
       const cEl = document.querySelector('[data-stat="coaches"]');
       if (aEl) aEl.textContent = String(athletes);
       if (cEl) cEl.textContent = String(coaches);
 
-      // Staff first when filtering "all"? Keep Excel order: athletes then coaches — OK.
       renderFilters();
       renderGrid();
     })

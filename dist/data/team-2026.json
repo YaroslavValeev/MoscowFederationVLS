@@ -1,7 +1,17 @@
 {
   "season": 2026,
   "updated": "2026-12-09",
-  "note": "Фото, соцсети и рейтинги — слоты для наполнения; без DOB/ID.",
+  "source": "FVLS_Moscow_2026_website_database.xlsx",
+  "note": "Без DOB/ID на витрине. Фото с msra.mossport.ru — в базе marked permission_required; публикация по решению владельца. У несовершеннолетних фото скрыты.",
+  "stats": {
+    "athletes": 44,
+    "coaches": 10,
+    "with_photo": 11,
+    "with_russia": 32,
+    "with_world": 4,
+    "with_social": 4,
+    "minors_no_photo": 0
+  },
   "filters": [
     {
       "id": "all",
@@ -26,1253 +36,1840 @@
   ],
   "members": [
     {
-      "id": "balashova-mila-aleksandrovna",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Балашова Мила Александровна",
-      "short_name": "Балашова М.А.",
-      "initials": "БМ",
-      "rank": "МСМК",
-      "discipline": "Катер · слалом",
-      "group": "женщины",
-      "best_result": "ЧР - 2м",
-      "photo": "assets/team/balashova-mila-aleksandrovna.webp",
+      "person_id": "fvls-moscow-645839",
+      "name": "Аринушкин Данила Михайлович",
+      "short_name": "Аринушкин Д.М.",
+      "initials": "АД",
+      "photo": "assets/team/arinushkin-danila-mihaylovich.webp",
+      "photo_local": "assets/team/arinushkin-danila-mihaylovich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "komarova-kseniya-aleksandrovna",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Комарова Ксения Александровна",
-      "short_name": "Комарова К.А.",
-      "initials": "КК",
-      "rank": "МСМК",
-      "discipline": "Катер · слалом",
-      "group": "женщины",
-      "best_result": "ЧР - 1м",
-      "photo": "assets/team/komarova-kseniya-aleksandrovna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 10,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "renard-koktysh-anna-vitalevna",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Ренард-Коктыш Анна Витальевна",
-      "short_name": "Ренард-Коктыш А.В.",
-      "initials": "РК",
-      "rank": "МС",
-      "discipline": "Катер · слалом",
-      "group": "женщины",
-      "best_result": "ЧР - 4м",
-      "photo": "assets/team/renard-koktysh-anna-vitalevna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "shevkunova-alisa-eduardovna",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Шевкунова Алиса Эдуардовна",
-      "short_name": "Шевкунова А.Э.",
-      "initials": "ША",
-      "rank": "МСМК",
-      "discipline": "Катер · слалом",
-      "group": "женщины",
-      "best_result": "ВС - 2м",
-      "photo": "assets/team/shevkunova-alisa-eduardovna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: 2.",
+      "achievements": "2023 Чемпионат России: 3 место (катер - многоборье); 2025 Moscow Region Istra: 3 место (катер - слалом)",
       "id": "arinushkin-danila-mihaylovich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Аринушкин Данила Михайлович",
-      "short_name": "Аринушкин Д.М.",
-      "initials": "АД",
       "rank": "2",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ВС - 4м",
-      "photo": "assets/team/arinushkin-danila-mihaylovich.webp",
+      "best_result": "ВС - 4м"
+    },
+    {
+      "person_id": "fvls-moscow-1415643",
+      "name": "Балашова Мила Александровна",
+      "short_name": "Балашова М.А.",
+      "initials": "БМ",
+      "photo": "assets/team/balashova-mila-aleksandrovna.webp",
+      "photo_local": "assets/team/balashova-mila-aleksandrovna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "https://ems.iwwf.sport/Athletes/Profile/IWF100300016",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
+      "achievements": "2025 Чемпионат России: 2 место (катер - слалом); 2026 IWWF E&A Waterski Open Championships: 10 место (катер - слалом)",
+      "id": "balashova-mila-aleksandrovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ЧР - 2м"
     },
     {
+      "person_id": "fvls-moscow-1628018",
+      "name": "Горщарук Дмитрий Сергеевич",
+      "short_name": "Горщарук Д.С.",
+      "initials": "ГД",
+      "photo": "assets/team/gorscharuk-dmitriy-sergeevich.webp",
+      "photo_local": "assets/team/gorscharuk-dmitriy-sergeevich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 13,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: 2.",
+      "achievements": "",
       "id": "gorscharuk-dmitriy-sergeevich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Горщарук Дмитрий Сергеевич",
-      "short_name": "Горщарук Д.С.",
-      "initials": "ГД",
       "rank": "2",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ВС - 2м",
-      "photo": "assets/team/gorscharuk-dmitriy-sergeevich.webp",
+      "best_result": "ВС - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-404491",
+      "name": "Грознова Ольга Леонидовна",
+      "short_name": "Грознова О.Л.",
+      "initials": "ГО",
+      "photo": "assets/team/groznova-olga-leonidovna.webp",
+      "photo_local": "assets/team/groznova-olga-leonidovna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "ezerov-evgeniy-alekseevich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Езеров Евгений Алексеевич",
-      "short_name": "Езеров Е.А.",
-      "initials": "ЕЕ",
-      "rank": "КМС",
-      "discipline": "Катер · слалом",
-      "group": "мужчины",
-      "best_result": "ЧР - 9м",
-      "photo": "assets/team/ezerov-evgeniy-alekseevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "kamyshenko-sergey-alekseevich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Камышенко Сергей Алексеевич",
-      "short_name": "Камышенко С.А.",
-      "initials": "КС",
-      "rank": "МС",
-      "discipline": "Катер · слалом",
-      "group": "мужчины",
-      "best_result": "ЧР - 2м",
-      "photo": "assets/team/kamyshenko-sergey-alekseevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "martynov-denis-stanislavovich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Мартынов Денис Станиславович",
-      "short_name": "Мартынов Д.С.",
-      "initials": "МД",
-      "rank": "МС",
-      "discipline": "Катер · слалом",
-      "group": "мужчины",
-      "best_result": "ЧР - 1м",
-      "photo": "assets/team/martynov-denis-stanislavovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 2 место (катер - прыжки с трамплина); 2025 Чемпионат России: 2 место (катер - фигурное катание)",
       "id": "groznova-olga-leonidovna",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Грознова Ольга Леонидовна",
-      "short_name": "Грознова О.Л.",
-      "initials": "ГО",
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
-      "best_result": "ЧР - 2м",
-      "photo": "assets/team/groznova-olga-leonidovna.webp",
+      "best_result": "ЧР - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-404522",
+      "name": "Езеров Евгений Алексеевич",
+      "short_name": "Езеров Е.А.",
+      "initials": "ЕЕ",
+      "photo": "assets/team/ezerov-evgeniy-alekseevich.webp",
+      "photo_local": "assets/team/ezerov-evgeniy-alekseevich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "politova-varvara-olegovna",
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: КМС.",
+      "achievements": "",
+      "id": "ezerov-evgeniy-alekseevich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Политова Варвара Олеговна",
-      "short_name": "Политова В.О.",
-      "initials": "ПВ",
-      "rank": "МС",
-      "discipline": "Катер · фигурное катание",
-      "group": "женщины",
-      "best_result": "ЧР - 4м",
-      "photo": "assets/team/politova-varvara-olegovna.webp",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ЧР - 9м"
+    },
+    {
+      "person_id": "fvls-moscow-404399",
+      "name": "Жирков Иван Алексеевич",
+      "short_name": "Жирков И.А.",
+      "initials": "ЖИ",
+      "photo": "assets/team/zhirkov-ivan-alekseevich.webp",
+      "photo_local": "assets/team/zhirkov-ivan-alekseevich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "churakova-tatyana-vyacheslavovna",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Чуракова Татьяна Вячеславовна",
-      "short_name": "Чуракова Т.В.",
-      "initials": "ЧТ",
-      "rank": "ЗМС",
-      "discipline": "Катер · фигурное катание",
-      "group": "женщины",
-      "best_result": "ЧР - 5м",
-      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
+      "achievements": "",
       "id": "zhirkov-ivan-alekseevich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Жирков Иван Алексеевич",
-      "short_name": "Жирков И.А.",
-      "initials": "ЖИ",
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ЧР - 5м",
-      "photo": "assets/team/zhirkov-ivan-alekseevich.webp",
+      "best_result": "ЧР - 5м"
+    },
+    {
+      "person_id": "fvls-moscow-404480",
+      "name": "Камышенко Сергей Алексеевич",
+      "short_name": "Камышенко С.А.",
+      "initials": "КС",
+      "photo": "assets/team/kamyshenko-sergey-alekseevich.webp",
+      "photo_local": "assets/team/kamyshenko-sergey-alekseevich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "lipatov-sergey-sergeevich",
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 2 место (катер - слалом); 2025 Moscow Region Istra: 1 место (катер - слалом)",
+      "id": "kamyshenko-sergey-alekseevich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Липатов Сергей Сергеевич",
-      "short_name": "Липатов С.С.",
-      "initials": "ЛС",
       "rank": "МС",
-      "discipline": "Катер · фигурное катание",
+      "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ЧР - 2м",
-      "photo": "assets/team/lipatov-sergey-sergeevich.webp",
+      "best_result": "ЧР - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-730653",
+      "name": "Кашицина Ольга Игоревна",
+      "short_name": "Кашицина О.И.",
+      "initials": "КО",
+      "photo": "assets/team/kashitsina-olga-igorevna.webp",
+      "photo_local": "assets/team/kashitsina-olga-igorevna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "presnov-nikita-denisovich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Преснов Никита Денисович",
-      "short_name": "Преснов Н.Д.",
-      "initials": "ПН",
-      "rank": "КМС",
-      "discipline": "Катер · фигурное катание",
-      "group": "мужчины",
-      "best_result": "ВС - 3м",
-      "photo": "assets/team/presnov-nikita-denisovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "churakov-danila-vladimirovich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Чураков Данила Владимирович",
-      "short_name": "Чураков Д.В.",
-      "initials": "ЧД",
-      "rank": "2",
-      "discipline": "Катер · фигурное катание",
-      "group": "мужчины",
-      "best_result": "ВС - 2м",
-      "photo": "assets/team/churakov-danila-vladimirovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МСМК.",
+      "achievements": "2026 Чемпионат России: 1 место (катер - прыжки с трамплина)",
       "id": "kashitsina-olga-igorevna",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Кашицина Ольга Игоревна",
-      "short_name": "Кашицина О.И.",
-      "initials": "КО",
       "rank": "МСМК",
       "discipline": "Катер · прыжки с трамплина",
       "group": "женщины",
-      "best_result": "ЧР - 3м",
-      "photo": "assets/team/kashitsina-olga-igorevna.webp",
+      "best_result": "ЧР - 3м"
+    },
+    {
+      "person_id": "fvls-moscow-387195",
+      "name": "Комарова Ксения Александровна",
+      "short_name": "Комарова К.А.",
+      "initials": "КК",
+      "photo": "https://msra.mossport.ru/data/img_photos/387195.jpg?v=1793416433",
+      "photo_local": "assets/team/komarova-kseniya-aleksandrovna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/387195.jpg?v=1793416433",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "rusina-polina-evgenevna",
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
+      "achievements": "2025 Чемпионат России: 1 место (катер - слалом)",
+      "id": "komarova-kseniya-aleksandrovna",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Русина Полина Евгеньевна",
-      "short_name": "Русина П.Е.",
-      "initials": "РП",
-      "rank": "МС",
-      "discipline": "Катер · прыжки с трамплина",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
       "group": "женщины",
-      "best_result": "ЧР - 1м",
-      "photo": "assets/team/rusina-polina-evgenevna.webp",
+      "best_result": "ЧР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-404536",
+      "name": "Липатов Сергей Сергеевич",
+      "short_name": "Липатов С.С.",
+      "initials": "ЛС",
+      "photo": "assets/team/lipatov-sergey-sergeevich.webp",
+      "photo_local": "assets/team/lipatov-sergey-sergeevich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 2 место (катер - фигурное катание)",
+      "id": "lipatov-sergey-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МС",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ЧР - 2м"
     },
     {
+      "person_id": "fvls-moscow-573896",
+      "name": "Мартынов Денис Станиславович",
+      "short_name": "Мартынов Д.С.",
+      "initials": "МД",
+      "photo": "assets/team/martynov-denis-stanislavovich.webp",
+      "photo_local": "assets/team/martynov-denis-stanislavovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 1 место (катер - слалом); 2025 Первенство России: 2 место (катер - слалом)",
+      "id": "martynov-denis-stanislavovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-615997",
+      "name": "Михайлов Максим Константинович",
+      "short_name": "Михайлов М.К.",
+      "initials": "ММ",
+      "photo": "assets/team/mihaylov-maksim-konstantinovich.webp",
+      "photo_local": "assets/team/mihaylov-maksim-konstantinovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МС.",
+      "achievements": "",
       "id": "mihaylov-maksim-konstantinovich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Михайлов Максим Константинович",
-      "short_name": "Михайлов М.К.",
-      "initials": "ММ",
       "rank": "МС",
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
-      "best_result": "ЧМос - 3м",
-      "photo": "assets/team/mihaylov-maksim-konstantinovich.webp",
+      "best_result": "ЧМос - 3м"
+    },
+    {
+      "person_id": "fvls-moscow-404405",
+      "name": "Политова Варвара Олеговна",
+      "short_name": "Политова В.О.",
+      "initials": "ПВ",
+      "photo": "assets/team/politova-varvara-olegovna.webp",
+      "photo_local": "assets/team/politova-varvara-olegovna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "ryanzin-vladimir-yurevich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Рянзин Владимир Юрьевич",
-      "short_name": "Рянзин В.Ю.",
-      "initials": "РВ",
-      "rank": "ЗМС",
-      "discipline": "Катер · прыжки с трамплина",
-      "group": "мужчины",
-      "best_result": "ЧР - 1м",
-      "photo": "assets/team/ryanzin-vladimir-yurevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "sheleshnev-dmitriy-olegovich",
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
+      "achievements": "",
+      "id": "politova-varvara-olegovna",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Шелешнев Дмитрий Олегович",
-      "short_name": "Шелешнев Д.О.",
-      "initials": "ШД",
-      "rank": "2",
-      "discipline": "Катер · прыжки с трамплина",
-      "group": "мужчины",
-      "best_result": "ВС - 1м",
-      "photo": "assets/team/sheleshnev-dmitriy-olegovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "ryazantsev-boris-sergeevich",
-      "kind": "athlete",
-      "composition": "main",
-      "composition_title": "Основной состав",
-      "name": "Рязанцев Борис Сергеевич",
-      "short_name": "Рязанцев Б.С.",
-      "initials": "РБ",
       "rank": "МС",
-      "discipline": "Вейкборд · электротяга",
-      "group": "мужчины",
-      "best_result": "ЧР - 1м",
-      "photo": "assets/team/ryazantsev-boris-sergeevich.webp",
+      "discipline": "Катер · фигурное катание",
+      "group": "женщины",
+      "best_result": "ЧР - 4м"
+    },
+    {
+      "person_id": "fvls-moscow-710882",
+      "name": "Преснов Никита Денисович",
+      "short_name": "Преснов Н.Д.",
+      "initials": "ПН",
+      "photo": "assets/team/presnov-nikita-denisovich.webp",
+      "photo_local": "assets/team/presnov-nikita-denisovich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "solomkin-gleb-sergeevich",
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: КМС.",
+      "achievements": "",
+      "id": "presnov-nikita-denisovich",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Соломкин Глеб Сергеевич",
-      "short_name": "Соломкин Г.С.",
-      "initials": "СГ",
       "rank": "КМС",
-      "discipline": "Вейкборд · электротяга",
+      "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ЧР - 7м",
-      "photo": "assets/team/solomkin-gleb-sergeevich.webp",
+      "best_result": "ВС - 3м"
+    },
+    {
+      "person_id": "fvls-moscow-418696",
+      "name": "Ренард-Коктыш Анна Витальевна",
+      "short_name": "Ренард-Коктыш А.В.",
+      "initials": "РК",
+      "photo": "assets/team/renard-koktysh-anna-vitalevna.webp",
+      "photo_local": "assets/team/renard-koktysh-anna-vitalevna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 4,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
+      "achievements": "",
+      "id": "renard-koktysh-anna-vitalevna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ЧР - 4м"
     },
     {
+      "person_id": "fvls-moscow-710874",
+      "name": "Русина Полина Евгеньевна",
+      "short_name": "Русина П.Е.",
+      "initials": "РП",
+      "photo": "assets/team/rusina-polina-evgenevna.webp",
+      "photo_local": "assets/team/rusina-polina-evgenevna.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 3 место (катер - слалом); 2025 Чемпионат России: 1 место (катер - прыжки с трамплина); 2025 Чемпионат России: 3 место (катер - фигурное катание)",
+      "id": "rusina-polina-evgenevna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МС",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "женщины",
+      "best_result": "ЧР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-670821",
+      "name": "Рыжова Ирина Михайловна",
+      "short_name": "Рыжова И.М.",
+      "initials": "РИ",
+      "photo": "https://msra.mossport.ru/data/img_photos/670821.jpg?v=1793762016",
+      "photo_local": "assets/team/ryzhova-irina-mihaylovna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/670821.jpg?v=1793762016",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "https://ems.iwwf.sport/Athletes/Profile/IWF100300012",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": 42,
+        "world_note": "Open Ladies",
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: МСМК.",
+      "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 7 место (вейкборд - электротяга); 2024 Чемпионат мира IWWF: 3 место (вейкборд - электротяга); 2019 Чемпионат Европы и Африки IWWF: 2 место (вейкборд - электротяга); 2025 Чемпионат России: 3 место (вейкборд - электротяга); 2024 Чемпионат России: 2 место (вейкбор",
       "id": "ryzhova-irina-mihaylovna",
       "kind": "athlete",
       "composition": "main",
       "composition_title": "Основной состав",
-      "name": "Рыжова Ирина Михайловна",
-      "short_name": "Рыжова И.М.",
-      "initials": "РИ",
       "rank": "МСМК",
       "discipline": "Вейкборд · электротяга",
       "group": "женщины",
-      "best_result": "ЧР - 3м",
-      "photo": "assets/team/ryzhova-irina-mihaylovna.webp",
+      "best_result": "ЧР - 3м"
+    },
+    {
+      "person_id": "fvls-moscow-374464",
+      "name": "Рязанцев Борис Сергеевич",
+      "short_name": "Рязанцев Б.С.",
+      "initials": "РБ",
+      "photo": "assets/team/ryazantsev-boris-sergeevich.webp",
+      "photo_local": "assets/team/ryazantsev-boris-sergeevich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "https://ems.iwwf.sport/Athletes/Profile/IWF100300078",
+        "wakebase": "https://wakebase.ru/profiles/47"
+      },
+      "ranking": {
+        "world": 66,
+        "world_note": "Open Men",
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: МС.",
+      "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 9 место (вейкборд - электротяга); 2017 Чемпионат Европы и Африки IWWF: 2 место (вейкборд - электротяга); 2019 Первенство мира IWWF: 4 место (вейкборд - электротяга); 2025 Чемпионат России: 1 место (вейкборд - электротяга)",
+      "id": "ryazantsev-boris-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МС",
+      "discipline": "Вейкборд · электротяга",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-169692",
+      "name": "Рянзин Владимир Юрьевич",
+      "short_name": "Рянзин В.Ю.",
+      "initials": "РВ",
+      "photo": "https://msra.mossport.ru/data/img_photos/169692.jpg?v=1793416431",
+      "photo_local": "assets/team/ryanzin-vladimir-yurevich.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/169692.jpg?v=1793416431",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: ЗМС.",
+      "achievements": "2025 Чемпионат России: 1 место (катер - прыжки с трамплина); 2025 Moscow Region Istra: 1 место (катер - прыжки с трамплина)",
+      "id": "ryanzin-vladimir-yurevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "ЗМС",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м"
     },
     {
+      "person_id": "fvls-moscow-1311045",
+      "name": "Соломкин Глеб Сергеевич",
+      "short_name": "Соломкин Г.С.",
+      "initials": "СГ",
+      "photo": "assets/team/solomkin-gleb-sergeevich.webp",
+      "photo_local": "assets/team/solomkin-gleb-sergeevich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "https://ems.iwwf.sport/Athletes/Profile/IWF100300010",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": 167,
+        "world_note": "Open Men",
+        "europe": null,
+        "russia": 24,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: КМС.",
+      "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 19 место (вейкборд - электротяга); 2018 Russian Nationals: 1 место (вейкборд - электротяга); 2024 Чемпионат России: 3 место (вейкборд - электротяга)",
+      "id": "solomkin-gleb-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "КМС",
+      "discipline": "Вейкборд · электротяга",
+      "group": "мужчины",
+      "best_result": "ЧР - 7м"
+    },
+    {
+      "person_id": "fvls-moscow-417305",
+      "name": "Чураков Данила Владимирович",
+      "short_name": "Чураков Д.В.",
+      "initials": "ЧД",
+      "photo": "assets/team/churakov-danila-vladimirovich.webp",
+      "photo_local": "assets/team/churakov-danila-vladimirovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 9,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: 2.",
+      "achievements": "",
+      "id": "churakov-danila-vladimirovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "2",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ВС - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-384075",
+      "name": "Чуракова Татьяна Вячеславовна",
+      "short_name": "Чуракова Т.В.",
+      "initials": "ЧТ",
+      "photo": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "photo_local": "assets/team/churakova-tatyana-vyacheslavovna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: ЗМС. Также указан в тренерском составе; стаж — 12 лет.",
+      "achievements": "",
+      "id": "churakova-tatyana-vyacheslavovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "ЗМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "женщины",
+      "best_result": "ЧР - 5м"
+    },
+    {
+      "person_id": "fvls-moscow-404411",
+      "name": "Шевкунова Алиса Эдуардовна",
+      "short_name": "Шевкунова А.Э.",
+      "initials": "ША",
+      "photo": "assets/team/shevkunova-alisa-eduardovna.webp",
+      "photo_local": "assets/team/shevkunova-alisa-eduardovna.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
+      "achievements": "",
+      "id": "shevkunova-alisa-eduardovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ВС - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-179543",
+      "name": "Шелешнев Дмитрий Олегович",
+      "short_name": "Шелешнев Д.О.",
+      "initials": "ШД",
+      "photo": "assets/team/sheleshnev-dmitriy-olegovich.webp",
+      "photo_local": "assets/team/sheleshnev-dmitriy-olegovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 6,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: 2.",
+      "achievements": "2025 Moscow Region Istra: 2 место (катер - прыжки с трамплина)",
+      "id": "sheleshnev-dmitriy-olegovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "rank": "2",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "мужчины",
+      "best_result": "ВС - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-1700117",
+      "name": "Айрапетов Константин Петрович",
+      "short_name": "Айрапетов К.П.",
+      "initials": "АК",
+      "photo": "assets/team/ayrapetov-konstantin-petrovich.webp",
+      "photo_local": "assets/team/ayrapetov-konstantin-petrovich.webp",
+      "photo_source": "",
+      "minor": true,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": 215,
+        "world_note": "Under 18 Men",
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: юниорский. Квалификация: 1.",
+      "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 31 место (вейкборд - электротяга)",
       "id": "ayrapetov-konstantin-petrovich",
       "kind": "athlete",
       "composition": "junior",
       "composition_title": "Юниорский состав",
-      "name": "Айрапетов Константин Петрович",
-      "short_name": "Айрапетов К.П.",
-      "initials": "АК",
       "rank": "1",
       "discipline": "Вейкборд · электротяга",
       "group": "юниоры до 19",
-      "best_result": "ПМос - 1м",
-      "photo": "assets/team/ayrapetov-konstantin-petrovich.webp",
+      "best_result": "ПМос - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-614786",
+      "name": "Батанова Виктория Артемовна",
+      "short_name": "Батанова В.А.",
+      "initials": "БВ",
+      "photo": "assets/team/batanova-viktoriya-artemovna.webp",
+      "photo_local": "assets/team/batanova-viktoriya-artemovna.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "larin-nikolay-sergeevich",
-      "kind": "athlete",
-      "composition": "junior",
-      "composition_title": "Юниорский состав",
-      "name": "Ларин Николай Сергеевич",
-      "short_name": "Ларин Н.С.",
-      "initials": "ЛН",
-      "rank": "3",
-      "discipline": "Вейкборд · электротяга",
-      "group": "юниоры до 19",
-      "best_result": "ПМос - 4м",
-      "photo": "assets/team/larin-nikolay-sergeevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "markizov-arseniy-denisovich",
-      "kind": "athlete",
-      "composition": "junior",
-      "composition_title": "Юниорский состав",
-      "name": "Маркизов Арсений Денисович",
-      "short_name": "Маркизов А.Д.",
-      "initials": "МА",
-      "rank": "МС",
-      "discipline": "Катер · слалом",
-      "group": "юниоры до 22",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/markizov-arseniy-denisovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "filipenko-artem-igorevich",
-      "kind": "athlete",
-      "composition": "junior",
-      "composition_title": "Юниорский состав",
-      "name": "Филипенко Артём Игоревич",
-      "short_name": "Филипенко А.И.",
-      "initials": "ФА",
-      "rank": "КМС",
-      "discipline": "Катер · слалом",
-      "group": "юниоры до 22",
-      "best_result": "ПР - 5м",
-      "photo": "assets/team/filipenko-artem-igorevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "sinitsyn-kirill-igorevich",
-      "kind": "athlete",
-      "composition": "junior",
-      "composition_title": "Юниорский состав",
-      "name": "Синицын Кирилл Игоревич",
-      "short_name": "Синицын К.И.",
-      "initials": "СК",
-      "rank": "МС",
-      "discipline": "Катер · многоборье",
-      "group": "юниоры до 22",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/sinitsyn-kirill-igorevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "shevyahov-gennadiy-vadimovich",
-      "kind": "athlete",
-      "composition": "junior",
-      "composition_title": "Юниорский состав",
-      "name": "Шевяхов Геннадий Вадимович",
-      "short_name": "Шевяхов Г.В.",
-      "initials": "ШГ",
-      "rank": "КМС",
-      "discipline": "Катер · многоборье",
-      "group": "юниоры до 22",
-      "best_result": "ПР - 2м",
-      "photo": "assets/team/shevyahov-gennadiy-vadimovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: МС.",
+      "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
       "id": "batanova-viktoriya-artemovna",
       "kind": "athlete",
       "composition": "junior",
       "composition_title": "Юниорский состав",
-      "name": "Батанова Виктория Артемовна",
-      "short_name": "Батанова В.А.",
-      "initials": "БВ",
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "юниорки до 22",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/batanova-viktoriya-artemovna.webp",
+      "best_result": "ПР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-733707",
+      "name": "Ильин Константин Александрович",
+      "short_name": "Ильин К.А.",
+      "initials": "ИК",
+      "photo": "assets/team/ilin-konstantin-aleksandrovich.webp",
+      "photo_local": "assets/team/ilin-konstantin-aleksandrovich.webp",
+      "photo_source": "",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юниорский. Квалификация: КМС.",
+      "achievements": "",
       "id": "ilin-konstantin-aleksandrovich",
       "kind": "athlete",
       "composition": "junior",
       "composition_title": "Юниорский состав",
-      "name": "Ильин Константин Александрович",
-      "short_name": "Ильин К.А.",
-      "initials": "ИК",
       "rank": "КМС",
       "discipline": "Катер · фигурное катание",
       "group": "юниоры до 22",
-      "best_result": "ПР - 5м",
-      "photo": "assets/team/ilin-konstantin-aleksandrovich.webp",
+      "best_result": "ПР - 5м"
+    },
+    {
+      "person_id": "fvls-moscow-1700198",
+      "name": "Ларин Николай Сергеевич",
+      "short_name": "Ларин Н.С.",
+      "initials": "ЛН",
+      "photo": "assets/team/larin-nikolay-sergeevich.webp",
+      "photo_local": "assets/team/larin-nikolay-sergeevich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: юниорский. Квалификация: 3.",
+      "achievements": "",
+      "id": "larin-nikolay-sergeevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "rank": "3",
+      "discipline": "Вейкборд · электротяга",
+      "group": "юниоры до 19",
+      "best_result": "ПМос - 4м"
     },
     {
+      "person_id": "fvls-moscow-362526",
+      "name": "Маркизов Арсений Денисович",
+      "short_name": "Маркизов А.Д.",
+      "initials": "МА",
+      "photo": "assets/team/markizov-arseniy-denisovich.webp",
+      "photo_local": "assets/team/markizov-arseniy-denisovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: МС.",
+      "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Moscow Region Istra: 2 место (катер - слалом)",
+      "id": "markizov-arseniy-denisovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-1415649",
+      "name": "Синицын Кирилл Игоревич",
+      "short_name": "Синицын К.И.",
+      "initials": "СК",
+      "photo": "assets/team/sinitsyn-kirill-igorevich.webp",
+      "photo_local": "assets/team/sinitsyn-kirill-igorevich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - многоборье. Состав: юниорский. Квалификация: МС.",
+      "achievements": "2025 Чемпионат России: 3 место (катер - слалом); 2025 Чемпионат России: 3 место (катер - прыжки с трамплина); 2025 Первенство России: 3 место (катер - слалом); 2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 2 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер",
+      "id": "sinitsyn-kirill-igorevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "rank": "МС",
+      "discipline": "Катер · многоборье",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-422241",
+      "name": "Филипенко Артём Игоревич",
+      "short_name": "Филипенко А.И.",
+      "initials": "ФА",
+      "photo": "assets/team/filipenko-artem-igorevich.webp",
+      "photo_local": "assets/team/filipenko-artem-igorevich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 2,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: КМС.",
+      "achievements": "",
+      "id": "filipenko-artem-igorevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 5м"
+    },
+    {
+      "person_id": "fvls-moscow-733740",
+      "name": "Шевяхов Геннадий Вадимович",
+      "short_name": "Шевяхов Г.В.",
+      "initials": "ШГ",
+      "photo": "assets/team/shevyahov-gennadiy-vadimovich.webp",
+      "photo_local": "assets/team/shevyahov-gennadiy-vadimovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - многоборье. Состав: юниорский. Квалификация: КМС.",
+      "achievements": "2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 3 место (катер - многоборье)",
+      "id": "shevyahov-gennadiy-vadimovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "rank": "КМС",
+      "discipline": "Катер · многоборье",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-968571",
+      "name": "Батанова Снежана Артемовна",
+      "short_name": "Батанова С.А.",
+      "initials": "БС",
+      "photo": "assets/team/batanova-snezhana-artemovna.webp",
+      "photo_local": "assets/team/batanova-snezhana-artemovna.webp",
+      "photo_source": "",
+      "minor": true,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
+      "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Первенство России: 1 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
       "id": "batanova-snezhana-artemovna",
       "kind": "athlete",
       "composition": "youth",
       "composition_title": "Юношеский состав",
-      "name": "Батанова Снежана Артемовна",
-      "short_name": "Батанова С.А.",
-      "initials": "БС",
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "девушки до 15",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/batanova-snezhana-artemovna.webp",
+      "best_result": "ПР - 1м"
+    },
+    {
+      "person_id": "fvls-moscow-695116",
+      "name": "Бобкова Александра Романовна",
+      "short_name": "Бобкова А.Р.",
+      "initials": "БА",
+      "photo": "assets/team/bobkova-aleksandra-romanovna.webp",
+      "photo_local": "assets/team/bobkova-aleksandra-romanovna.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "gens-leyya-ulyana-igorevna",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Генс Лейя-Ульяна Игоревна",
-      "short_name": "Генс Л.И.",
-      "initials": "ГЛ",
-      "rank": "1",
-      "discipline": "Катер · слалом",
-      "group": "девушки до 15",
-      "best_result": "ВС - 2м",
-      "photo": "assets/team/gens-leyya-ulyana-igorevna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "zhohov-valeriy-sergeevich",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Жохов Валерий Сергеевич",
-      "short_name": "Жохов В.С.",
-      "initials": "ЖВ",
-      "rank": "КМС",
-      "discipline": "Катер · слалом",
-      "group": "юноши до 15",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/zhohov-valeriy-sergeevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
+      "achievements": "2025 Первенство России: 3 место (катер - фигурное катание); 2025 Первенство России: 2 место (катер - прыжки с трамплина); 2025 Первенство России: 2 место (катер - многоборье)",
       "id": "bobkova-aleksandra-romanovna",
       "kind": "athlete",
       "composition": "youth",
       "composition_title": "Юношеский состав",
-      "name": "Бобкова Александра Романовна",
-      "short_name": "Бобкова А.Р.",
-      "initials": "БА",
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "девушки до 18",
-      "best_result": "ПР - 4м",
-      "photo": "assets/team/bobkova-aleksandra-romanovna.webp",
+      "best_result": "ПР - 4м"
+    },
+    {
+      "person_id": "fvls-moscow-2416965",
+      "name": "Генс Лейя-Ульяна Игоревна",
+      "short_name": "Генс Л.И.",
+      "initials": "ГЛ",
+      "photo": "assets/team/gens-leyya-ulyana-igorevna.webp",
+      "photo_local": "assets/team/gens-leyya-ulyana-igorevna.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: 1.",
+      "achievements": "",
+      "id": "gens-leyya-ulyana-igorevna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "1",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 15",
+      "best_result": "ВС - 2м"
     },
     {
+      "person_id": "fvls-moscow-1297979",
+      "name": "Генс Мария Игоревна",
+      "short_name": "Генс М.И.",
+      "initials": "ГМ",
+      "photo": "assets/team/gens-mariya-igorevna.webp",
+      "photo_local": "assets/team/gens-mariya-igorevna.webp",
+      "photo_source": "",
+      "minor": true,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
+      "achievements": "",
       "id": "gens-mariya-igorevna",
       "kind": "athlete",
       "composition": "youth",
       "composition_title": "Юношеский состав",
-      "name": "Генс Мария Игоревна",
-      "short_name": "Генс М.И.",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 18",
+      "best_result": "ПР - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-1555810",
+      "name": "Годунов Михаил Сергеевич",
+      "short_name": "Годунов М.С.",
       "initials": "ГМ",
-      "rank": "КМС",
-      "discipline": "Катер · слалом",
-      "group": "девушки до 18",
-      "best_result": "ПР - 2м",
-      "photo": "assets/team/gens-mariya-igorevna.webp",
+      "photo": "assets/team/godunov-mihail-sergeevich.webp",
+      "photo_local": "assets/team/godunov-mihail-sergeevich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "hushkadamova-aglaya-davlatkadamovna",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Хушкадамова Аглая Давлаткадамовна",
-      "short_name": "Хушкадамова А.Д.",
-      "initials": "ХА",
-      "rank": "1",
-      "discipline": "Катер · фигурное катание",
-      "group": "девушки до 15",
-      "best_result": "ПР - 2м",
-      "photo": "assets/team/hushkadamova-aglaya-davlatkadamovna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "goncharova-tatyana-alekseevna",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Гончарова Татьяна Алексеевна",
-      "short_name": "Гончарова Т.А.",
-      "initials": "ГТ",
-      "rank": "2",
-      "discipline": "Катер · фигурное катание",
-      "group": "девушки до 18",
-      "best_result": "ПР - 6м",
-      "photo": "assets/team/goncharova-tatyana-alekseevna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "shevyahov-vladimir-vadimovich",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Шевяхов Владимир Вадимович",
-      "short_name": "Шевяхов В.В.",
-      "initials": "ШВ",
-      "rank": "КМС",
-      "discipline": "Катер · фигурное катание",
-      "group": "юноши до 18",
-      "best_result": "ПР - 1м",
-      "photo": "assets/team/shevyahov-vladimir-vadimovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "shtraus-matvey-nikolaevich",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Штраус Матвей Николаевич",
-      "short_name": "Штраус М.Н.",
-      "initials": "ШМ",
-      "rank": "1 юн",
-      "discipline": "Катер · прыжки с трамплина",
-      "group": "юноши до 15",
-      "best_result": "ВС - 2м",
-      "photo": "assets/team/shtraus-matvey-nikolaevich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "kacheev-maksim-aleksandrovich",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Качеев Максим Александрович",
-      "short_name": "Качеев М.А.",
-      "initials": "КМ",
-      "rank": "1",
-      "discipline": "Вейкборд · электротяга",
-      "group": "юноши до 15",
-      "best_result": "ПР - 4м",
-      "photo": "assets/team/kacheev-maksim-aleksandrovich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "simakov-ivan-dmitrievich",
-      "kind": "athlete",
-      "composition": "youth",
-      "composition_title": "Юношеский состав",
-      "name": "Симаков Иван Дмитриевич",
-      "short_name": "Симаков И.Д.",
-      "initials": "СИ",
-      "rank": "1",
-      "discipline": "Катер · слалом",
-      "group": "юноши до 18",
-      "best_result": "ПР - 6м",
-      "photo": "assets/team/simakov-ivan-dmitrievich.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
-      },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: 1 юн.",
+      "achievements": "",
       "id": "godunov-mihail-sergeevich",
       "kind": "athlete",
       "composition": "youth",
       "composition_title": "Юношеский состав",
-      "name": "Годунов Михаил Сергеевич",
-      "short_name": "Годунов М.С.",
-      "initials": "ГМ",
       "rank": "1 юн",
       "discipline": "Катер · фигурное катание",
       "group": "мальчики до 13",
-      "best_result": "ПМос - 2м",
-      "photo": "assets/team/godunov-mihail-sergeevich.webp",
+      "best_result": "ПМос - 2м"
+    },
+    {
+      "person_id": "fvls-moscow-872170",
+      "name": "Гончарова Татьяна Алексеевна",
+      "short_name": "Гончарова Т.А.",
+      "initials": "ГТ",
+      "photo": "assets/team/goncharova-tatyana-alekseevna.webp",
+      "photo_local": "assets/team/goncharova-tatyana-alekseevna.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 4,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: 2.",
+      "achievements": "",
+      "id": "goncharova-tatyana-alekseevna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "2",
+      "discipline": "Катер · фигурное катание",
+      "group": "девушки до 18",
+      "best_result": "ПР - 6м"
     },
     {
-      "id": "iogansen-tatyana-igorevna",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Иогансен Татьяна Игоревна",
-      "short_name": "Иогансен Т.И.",
-      "initials": "ИТ",
-      "rank": "МС СССР",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 12 лет",
-      "best_result": "",
-      "photo": "assets/team/iogansen-tatyana-igorevna.webp",
+      "person_id": "fvls-moscow-1496641",
+      "name": "Жохов Валерий Сергеевич",
+      "short_name": "Жохов В.С.",
+      "initials": "ЖВ",
+      "photo": "assets/team/zhohov-valeriy-sergeevich.webp",
+      "photo_local": "assets/team/zhohov-valeriy-sergeevich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
+      "achievements": "2025 Первенство России: 1 место (катер - слалом)",
+      "id": "zhohov-valeriy-sergeevich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "юноши до 15",
+      "best_result": "ПР - 1м"
     },
     {
-      "id": "kacheev-aleksandr-vladimirovich",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Качеев Александр Владимирович",
-      "short_name": "Качеев А.В.",
-      "initials": "КА",
-      "rank": "МС, в/к",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 8 лет",
-      "best_result": "",
-      "photo": "assets/team/kacheev-aleksandr-vladimirovich.webp",
+      "person_id": "fvls-moscow-1125102",
+      "name": "Качеев Максим Александрович",
+      "short_name": "Качеев М.А.",
+      "initials": "КМ",
+      "photo": "assets/team/kacheev-maksim-aleksandrovich.webp",
+      "photo_local": "assets/team/kacheev-maksim-aleksandrovich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: юношеский. Квалификация: 1.",
+      "achievements": "",
+      "id": "kacheev-maksim-aleksandrovich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "1",
+      "discipline": "Вейкборд · электротяга",
+      "group": "юноши до 15",
+      "best_result": "ПР - 4м"
     },
     {
-      "id": "krinetskaya-svetlana-mihaylovna",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Кринецкая Светлана Михайловна",
-      "short_name": "Кринецкая С.М.",
-      "initials": "КС",
-      "rank": "МС СССР, в/к",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 18 лет",
-      "best_result": "",
-      "photo": "assets/team/krinetskaya-svetlana-mihaylovna.webp",
+      "person_id": "fvls-moscow-1045310",
+      "name": "Симаков Иван Дмитриевич",
+      "short_name": "Симаков И.Д.",
+      "initials": "СИ",
+      "photo": "assets/team/simakov-ivan-dmitrievich.webp",
+      "photo_local": "assets/team/simakov-ivan-dmitrievich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: 1.",
+      "achievements": "2025 Первенство России: 3 место (катер - фигурное катание); 2025 Первенство России: 3 место (катер - многоборье)",
+      "id": "simakov-ivan-dmitrievich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "1",
+      "discipline": "Катер · слалом",
+      "group": "юноши до 18",
+      "best_result": "ПР - 6м"
     },
     {
-      "id": "morozov-andrey-mihaylovich",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Морозов Андрей Михайлович",
-      "short_name": "Морозов А.М.",
-      "initials": "МА",
-      "rank": "ЗТР, в/к",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 23 лет",
-      "best_result": "",
-      "photo": "assets/team/morozov-andrey-mihaylovich.webp",
+      "person_id": "fvls-moscow-1342226",
+      "name": "Хушкадамова Аглая Давлаткадамовна",
+      "short_name": "Хушкадамова А.Д.",
+      "initials": "ХА",
+      "photo": "assets/team/hushkadamova-aglaya-davlatkadamovna.webp",
+      "photo_local": "assets/team/hushkadamova-aglaya-davlatkadamovna.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: 1.",
+      "achievements": "2025 Первенство России: 2 место (катер - фигурное катание)",
+      "id": "hushkadamova-aglaya-davlatkadamovna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "1",
+      "discipline": "Катер · фигурное катание",
+      "group": "девушки до 15",
+      "best_result": "ПР - 2м"
     },
     {
-      "id": "politova-tatyana-zakievna",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Политова Татьяна Закиевна",
-      "short_name": "Политова Т.З.",
-      "initials": "ПТ",
-      "rank": "МС, в/к",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 19 лет",
-      "best_result": "",
-      "photo": "assets/team/politova-tatyana-zakievna.webp",
+      "person_id": "fvls-moscow-872181",
+      "name": "Шевяхов Владимир Вадимович",
+      "short_name": "Шевяхов В.В.",
+      "initials": "ШВ",
+      "photo": "assets/team/shevyahov-vladimir-vadimovich.webp",
+      "photo_local": "assets/team/shevyahov-vladimir-vadimovich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": 3,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: КМС.",
+      "achievements": "2025 Первенство России: 2 место (катер - слалом); 2025 Первенство России: 1 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
+      "id": "shevyahov-vladimir-vadimovich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "КМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "юноши до 18",
+      "best_result": "ПР - 1м"
     },
     {
-      "id": "sorokin-dmitriy-vladimirovich",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Сорокин Дмитрий Владимирович",
-      "short_name": "Сорокин Д.В.",
-      "initials": "СД",
-      "rank": "МС",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 6 лет",
-      "best_result": "",
-      "photo": "assets/team/sorokin-dmitriy-vladimirovich.webp",
+      "person_id": "fvls-moscow-1321075",
+      "name": "Штраус Матвей Николаевич",
+      "short_name": "Штраус М.Н.",
+      "initials": "ШМ",
+      "photo": "assets/team/shtraus-matvey-nikolaevich.webp",
+      "photo_local": "assets/team/shtraus-matvey-nikolaevich.webp",
+      "photo_source": "",
+      "minor": true,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: юношеский. Квалификация: 1 юн.",
+      "achievements": "",
+      "id": "shtraus-matvey-nikolaevich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "rank": "1 юн",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "юноши до 15",
+      "best_result": "ВС - 2м"
     },
     {
-      "id": "turkin-sergey-gennadevich",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Туркин Сергей Геннадьевич",
-      "short_name": "Туркин С.Г.",
-      "initials": "ТС",
-      "rank": "МС",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 13 лет",
-      "best_result": "",
-      "photo": "assets/team/turkin-sergey-gennadevich.webp",
+      "person_id": "fvls-moscow-1457553",
+      "name": "Горюнов Василий Евгеньевич",
+      "short_name": "Горюнов В.Е.",
+      "initials": "ГВ",
+      "photo": "https://msra.mossport.ru/data/img_photos/1457553.jpg?v=1793416428",
+      "photo_local": "assets/team/goryunov-vasiliy-evgenevich.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/1457553.jpg?v=1793416428",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "churakova-tatyana-vyacheslavovna",
-      "kind": "coach",
-      "composition": "staff",
-      "composition_title": "Тренеры и специалисты",
-      "name": "Чуракова Татьяна Вячеславовна",
-      "short_name": "Чуракова Т.В.",
-      "initials": "ЧТ",
-      "rank": "ЗМСР, МСМК",
-      "discipline": "Тренер",
-      "group": "Стаж в сборной: 12 лет",
-      "best_result": "",
-      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
-      "social": {
-        "instagram": "",
-        "telegram": "",
-        "vk": ""
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
       },
-      "ranking": {
-        "world": null,
-        "russia": null
-      }
-    },
-    {
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 31 лет.",
+      "achievements": "",
       "id": "goryunov-vasiliy-evgenevich",
       "kind": "coach",
       "composition": "staff",
       "composition_title": "Тренеры и специалисты",
-      "name": "Горюнов Василий Евгеньевич",
-      "short_name": "Горюнов В.Е.",
-      "initials": "ГВ",
       "rank": "МС СССР, ЗТР",
       "discipline": "Старший тренер",
       "group": "Стаж в сборной: 31 лет",
-      "best_result": "",
-      "photo": "assets/team/goryunov-vasiliy-evgenevich.webp",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-404395",
+      "name": "Иогансен Татьяна Игоревна",
+      "short_name": "Иогансен Т.И.",
+      "initials": "ИТ",
+      "photo": "https://msra.mossport.ru/data/img_photos/404395.jpg?v=1793762011",
+      "photo_local": "assets/team/iogansen-tatyana-igorevna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/404395.jpg?v=1793762011",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
-    },
-    {
-      "id": "smirnova-tatyana-vladimirovna",
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 12 лет.",
+      "achievements": "",
+      "id": "iogansen-tatyana-igorevna",
       "kind": "coach",
       "composition": "staff",
       "composition_title": "Тренеры и специалисты",
-      "name": "Смирнова Татьяна Владимировна",
-      "short_name": "Смирнова Т.В.",
-      "initials": "СТ",
-      "rank": "",
-      "discipline": "Специалист сборной",
-      "group": "Стаж в сборной: 1 лет",
-      "best_result": "",
-      "photo": "assets/team/smirnova-tatyana-vladimirovna.webp",
+      "rank": "МС СССР",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 12 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-711759",
+      "name": "Качеев Александр Владимирович",
+      "short_name": "Качеев А.В.",
+      "initials": "КА",
+      "photo": "https://msra.mossport.ru/data/img_photos/711759.jpg?v=1794366815",
+      "photo_local": "assets/team/kacheev-aleksandr-vladimirovich.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/711759.jpg?v=1794366815",
+      "minor": false,
       "social": {
         "instagram": "",
         "telegram": "",
-        "vk": ""
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
       },
       "ranking": {
         "world": null,
-        "russia": null
-      }
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 8 лет.",
+      "achievements": "",
+      "id": "kacheev-aleksandr-vladimirovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "МС, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 8 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-404396",
+      "name": "Кринецкая Светлана Михайловна",
+      "short_name": "Кринецкая С.М.",
+      "initials": "КС",
+      "photo": "https://msra.mossport.ru/data/img_photos/404396.jpg?v=1793762011",
+      "photo_local": "assets/team/krinetskaya-svetlana-mihaylovna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/404396.jpg?v=1793762011",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 18 лет.",
+      "achievements": "",
+      "id": "krinetskaya-svetlana-mihaylovna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "МС СССР, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 18 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-384058",
+      "name": "Морозов Андрей Михайлович",
+      "short_name": "Морозов А.М.",
+      "initials": "МА",
+      "photo": "https://msra.mossport.ru/data/img_photos/384058.jpg?v=1794021215",
+      "photo_local": "assets/team/morozov-andrey-mihaylovich.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/384058.jpg?v=1794021215",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 23 лет.",
+      "achievements": "",
+      "id": "morozov-andrey-mihaylovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "ЗТР, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 23 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-204125",
+      "name": "Политова Татьяна Закиевна",
+      "short_name": "Политова Т.З.",
+      "initials": "ПТ",
+      "photo": "https://msra.mossport.ru/data/img_photos/204125.jpg?v=1793416425",
+      "photo_local": "assets/team/politova-tatyana-zakievna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/204125.jpg?v=1793416425",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 19 лет.",
+      "achievements": "",
+      "id": "politova-tatyana-zakievna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "МС, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 19 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-197318",
+      "name": "Смирнова Татьяна Владимировна",
+      "short_name": "Смирнова Т.В.",
+      "initials": "СТ",
+      "photo": "assets/team/smirnova-tatyana-vladimirovna.webp",
+      "photo_local": "assets/team/smirnova-tatyana-vladimirovna.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 1 лет.",
+      "achievements": "",
+      "id": "smirnova-tatyana-vladimirovna",
+      "kind": "specialist",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "",
+      "discipline": "Специалист сборной",
+      "group": "Стаж в сборной: 1 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-673110",
+      "name": "Сорокин Дмитрий Владимирович",
+      "short_name": "Сорокин Д.В.",
+      "initials": "СД",
+      "photo": "assets/team/sorokin-dmitriy-vladimirovich.webp",
+      "photo_local": "assets/team/sorokin-dmitriy-vladimirovich.webp",
+      "photo_source": "",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 6 лет.",
+      "achievements": "",
+      "id": "sorokin-dmitriy-vladimirovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "МС",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 6 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-204208",
+      "name": "Туркин Сергей Геннадьевич",
+      "short_name": "Туркин С.Г.",
+      "initials": "ТС",
+      "photo": "https://msra.mossport.ru/data/img_photos/204208.jpg?v=1793934890",
+      "photo_local": "assets/team/turkin-sergey-gennadevich.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/204208.jpg?v=1793934890",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": null,
+        "russia_season": null
+      },
+      "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 13 лет.",
+      "achievements": "",
+      "id": "turkin-sergey-gennadevich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "МС",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 13 лет",
+      "best_result": ""
+    },
+    {
+      "person_id": "fvls-moscow-384075",
+      "name": "Чуракова Татьяна Вячеславовна",
+      "short_name": "Чуракова Т.В.",
+      "initials": "ЧТ",
+      "photo": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "photo_local": "assets/team/churakova-tatyana-vyacheslavovna.webp",
+      "photo_source": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "minor": false,
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": "",
+        "ems": "",
+        "wakebase": ""
+      },
+      "ranking": {
+        "world": null,
+        "world_note": null,
+        "europe": null,
+        "russia": 1,
+        "russia_season": "2023"
+      },
+      "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: ЗМС. Также указан в тренерском составе; стаж — 12 лет.",
+      "achievements": "",
+      "id": "churakova-tatyana-vyacheslavovna-staff",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "rank": "ЗМС",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 12 лет",
+      "best_result": ""
     }
-  ],
-  "counts": {
-    "athletes": 44,
-    "coaches": 10,
-    "main": 24,
-    "junior": 8,
-    "youth": 12
-  }
+  ]
 }
