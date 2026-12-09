@@ -2,7 +2,7 @@
   "season": 2026,
   "updated": "2026-12-09",
   "source": "website_database_v0.4 + audit_research_supplement",
-  "note": "Результаты 2024–2026 из audit_research_supplement. Архивный рейтинг РФ 2023 снят с витрины (в аудите: Россия актуально = нет). WakeBase 2025/2026 и IWWF сохранены. Сам supplement помечен «НЕ ВЫПУСКАТЬ» как полный импорт карточек — используем только проверенные результаты/IWWF.",
+  "note": "Результаты 2024–2026 из audit_research_supplement. Архивный рейтинг РФ 2023 снят с витрины (в аудите: Россия актуально = нет). WakeBase 2025/2026 и IWWF сохранены. Сам supplement помечен «НЕ ВЫПУСКАТЬ» как полный импорт карточек — используем только проверенные результаты/IWWF. Фото: официальные msra в assets/team; доп. публичные портреты взрослых по разрешению владельца 09.12; несовершеннолетние без фото.",
   "stats": {
     "athletes": 44,
     "coaches": 10,
@@ -19,6 +19,13 @@
       "world_from_iwwf": 6,
       "europe_from_iwwf": 1,
       "supplement_release": "НЕ ВЫПУСКАТЬ (полный импорт)"
+    },
+    "photos_local": 15,
+    "photos_report": {
+      "msra": 11,
+      "social": 3,
+      "failed_or_missing": 25,
+      "minors_hidden": 14
     }
   },
   "filters": [
@@ -79,7 +86,8 @@
       "discipline": "Катер · слалом",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1415643",
@@ -88,7 +96,7 @@
       "initials": "БМ",
       "photo": "assets/team/balashova-mila-aleksandrovna.webp",
       "photo_local": "assets/team/balashova-mila-aleksandrovna.webp",
-      "photo_source": "",
+      "photo_source": "ems:https://ems.iwwf.sport/Athletes/Profile/IWF100300016",
       "minor": false,
       "social": {
         "instagram": "",
@@ -116,7 +124,8 @@
       "discipline": "Катер · слалом",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-1628018",
@@ -153,7 +162,8 @@
       "discipline": "Катер · слалом",
       "group": "мужчины",
       "best_result": "Istra 2025 · 4м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-404491",
@@ -190,7 +200,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-404522",
@@ -227,7 +238,8 @@
       "discipline": "Катер · слалом",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 10м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-404399",
@@ -264,7 +276,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-404480",
@@ -301,7 +314,8 @@
       "discipline": "Катер · слалом",
       "group": "мужчины",
       "best_result": "Istra 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-730653",
@@ -338,14 +352,15 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-387195",
       "name": "Комарова Ксения Александровна",
       "short_name": "Комарова К.А.",
       "initials": "КК",
-      "photo": "https://msra.mossport.ru/data/img_photos/387195.jpg?v=1793416433",
+      "photo": "assets/team/komarova-kseniya-aleksandrovna.webp",
       "photo_local": "assets/team/komarova-kseniya-aleksandrovna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/387195.jpg?v=1793416433",
       "minor": false,
@@ -375,7 +390,8 @@
       "discipline": "Катер · слалом",
       "group": "женщины",
       "best_result": "Istra 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-404536",
@@ -412,7 +428,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-573896",
@@ -452,7 +469,8 @@
       "discipline": "Катер · слалом",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-615997",
@@ -489,7 +507,8 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-404405",
@@ -526,7 +545,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-710882",
@@ -563,7 +583,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
       "best_result": "Istra 2025 · 6м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-418696",
@@ -600,7 +621,8 @@
       "discipline": "Катер · слалом",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 6м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-710874",
@@ -637,14 +659,15 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-670821",
       "name": "Рыжова Ирина Михайловна",
       "short_name": "Рыжова И.М.",
       "initials": "РИ",
-      "photo": "https://msra.mossport.ru/data/img_photos/670821.jpg?v=1793762016",
+      "photo": "assets/team/ryzhova-irina-mihaylovna.webp",
       "photo_local": "assets/team/ryzhova-irina-mihaylovna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/670821.jpg?v=1793762016",
       "minor": false,
@@ -675,7 +698,8 @@
       "discipline": "Вейкборд · электротяга",
       "group": "женщины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-374464",
@@ -684,7 +708,7 @@
       "initials": "РБ",
       "photo": "assets/team/ryazantsev-boris-sergeevich.webp",
       "photo_local": "assets/team/ryazantsev-boris-sergeevich.webp",
-      "photo_source": "",
+      "photo_source": "wakebase:https://wakebase.ru/profiles/47",
       "minor": false,
       "social": {
         "instagram": "https://www.instagram.com/barrbariska__/",
@@ -713,14 +737,15 @@
       "discipline": "Вейкборд · электротяга",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-169692",
       "name": "Рянзин Владимир Юрьевич",
       "short_name": "Рянзин В.Ю.",
       "initials": "РВ",
-      "photo": "https://msra.mossport.ru/data/img_photos/169692.jpg?v=1793416431",
+      "photo": "assets/team/ryanzin-vladimir-yurevich.webp",
       "photo_local": "assets/team/ryanzin-vladimir-yurevich.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/169692.jpg?v=1793416431",
       "minor": false,
@@ -750,7 +775,8 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-1311045",
@@ -759,7 +785,7 @@
       "initials": "СГ",
       "photo": "assets/team/solomkin-gleb-sergeevich.webp",
       "photo_local": "assets/team/solomkin-gleb-sergeevich.webp",
-      "photo_source": "",
+      "photo_source": "wakebase:https://wakebase.ru/profiles/696",
       "minor": false,
       "social": {
         "instagram": "",
@@ -788,7 +814,8 @@
       "discipline": "Вейкборд · электротяга",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-417305",
@@ -825,14 +852,15 @@
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
       "best_result": "ЧМос 2025 · 6м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-384075",
       "name": "Чуракова Татьяна Вячеславовна",
       "short_name": "Чуракова Т.В.",
       "initials": "ЧТ",
-      "photo": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
       "photo_local": "assets/team/churakova-tatyana-vyacheslavovna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
       "minor": false,
@@ -862,7 +890,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
       "best_result": "Istra 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-404411",
@@ -899,7 +928,8 @@
       "discipline": "Катер · слалом",
       "group": "женщины",
       "best_result": "Istra 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-179543",
@@ -936,7 +966,8 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
       "best_result": "Istra 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1700117",
@@ -974,7 +1005,8 @@
       "discipline": "Вейкборд · электротяга",
       "group": "юниоры до 19",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-614786",
@@ -1011,7 +1043,8 @@
       "discipline": "Катер · слалом",
       "group": "юниорки до 22",
       "best_result": "ЧМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-733707",
@@ -1048,7 +1081,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "юниоры до 22",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1700198",
@@ -1085,7 +1119,8 @@
       "discipline": "Вейкборд · электротяга",
       "group": "юниоры до 19",
       "best_result": "ПМос 2025 · 4м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-362526",
@@ -1122,7 +1157,8 @@
       "discipline": "Катер · слалом",
       "group": "юниоры до 22",
       "best_result": "Istra 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1415649",
@@ -1159,7 +1195,8 @@
       "discipline": "Катер · многоборье",
       "group": "юниоры до 22",
       "best_result": "ЧМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-422241",
@@ -1196,7 +1233,8 @@
       "discipline": "Катер · слалом",
       "group": "юниоры до 22",
       "best_result": "Istra 2025 · 3м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-733740",
@@ -1233,7 +1271,8 @@
       "discipline": "Катер · многоборье",
       "group": "юниоры до 22",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-968571",
@@ -1270,7 +1309,8 @@
       "discipline": "Катер · слалом",
       "group": "девушки до 15",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-695116",
@@ -1307,7 +1347,8 @@
       "discipline": "Катер · слалом",
       "group": "девушки до 18",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-2416965",
@@ -1344,7 +1385,8 @@
       "discipline": "Катер · слалом",
       "group": "девушки до 15",
       "best_result": "ВС Вега 2026 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1297979",
@@ -1381,7 +1423,8 @@
       "discipline": "Катер · слалом",
       "group": "девушки до 18",
       "best_result": "ЧМос 2025 · 7м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1555810",
@@ -1418,7 +1461,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "мальчики до 13",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-872170",
@@ -1455,7 +1499,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "девушки до 18",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1496641",
@@ -1492,7 +1537,8 @@
       "discipline": "Катер · слалом",
       "group": "юноши до 15",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1125102",
@@ -1530,7 +1576,8 @@
       "discipline": "Вейкборд · электротяга",
       "group": "юноши до 15",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1045310",
@@ -1567,7 +1614,8 @@
       "discipline": "Катер · слалом",
       "group": "юноши до 18",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1342226",
@@ -1604,7 +1652,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "девушки до 15",
       "best_result": "ПМос 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-872181",
@@ -1641,7 +1690,8 @@
       "discipline": "Катер · фигурное катание",
       "group": "юноши до 18",
       "best_result": "ПМос 2025 · 1м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1321075",
@@ -1678,14 +1728,15 @@
       "discipline": "Катер · прыжки с трамплина",
       "group": "юноши до 15",
       "best_result": "Istra 2025 · 7м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-1457553",
       "name": "Горюнов Василий Евгеньевич",
       "short_name": "Горюнов В.Е.",
       "initials": "ГВ",
-      "photo": "https://msra.mossport.ru/data/img_photos/1457553.jpg?v=1793416428",
+      "photo": "assets/team/goryunov-vasiliy-evgenevich.webp",
       "photo_local": "assets/team/goryunov-vasiliy-evgenevich.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/1457553.jpg?v=1793416428",
       "minor": false,
@@ -1714,14 +1765,15 @@
       "rank": "МС СССР, ЗТР",
       "discipline": "Старший тренер",
       "group": "Стаж в сборной: 31 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-404395",
       "name": "Иогансен Татьяна Игоревна",
       "short_name": "Иогансен Т.И.",
       "initials": "ИТ",
-      "photo": "https://msra.mossport.ru/data/img_photos/404395.jpg?v=1793762011",
+      "photo": "assets/team/iogansen-tatyana-igorevna.webp",
       "photo_local": "assets/team/iogansen-tatyana-igorevna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/404395.jpg?v=1793762011",
       "minor": false,
@@ -1750,14 +1802,15 @@
       "rank": "МС СССР",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 12 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-711759",
       "name": "Качеев Александр Владимирович",
       "short_name": "Качеев А.В.",
       "initials": "КА",
-      "photo": "https://msra.mossport.ru/data/img_photos/711759.jpg?v=1794366815",
+      "photo": "assets/team/kacheev-aleksandr-vladimirovich.webp",
       "photo_local": "assets/team/kacheev-aleksandr-vladimirovich.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/711759.jpg?v=1794366815",
       "minor": false,
@@ -1786,14 +1839,15 @@
       "rank": "МС, в/к",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 8 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-404396",
       "name": "Кринецкая Светлана Михайловна",
       "short_name": "Кринецкая С.М.",
       "initials": "КС",
-      "photo": "https://msra.mossport.ru/data/img_photos/404396.jpg?v=1793762011",
+      "photo": "assets/team/krinetskaya-svetlana-mihaylovna.webp",
       "photo_local": "assets/team/krinetskaya-svetlana-mihaylovna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/404396.jpg?v=1793762011",
       "minor": false,
@@ -1822,14 +1876,15 @@
       "rank": "МС СССР, в/к",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 18 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-384058",
       "name": "Морозов Андрей Михайлович",
       "short_name": "Морозов А.М.",
       "initials": "МА",
-      "photo": "https://msra.mossport.ru/data/img_photos/384058.jpg?v=1794021215",
+      "photo": "assets/team/morozov-andrey-mihaylovich.webp",
       "photo_local": "assets/team/morozov-andrey-mihaylovich.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/384058.jpg?v=1794021215",
       "minor": false,
@@ -1858,14 +1913,15 @@
       "rank": "ЗТР, в/к",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 23 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-204125",
       "name": "Политова Татьяна Закиевна",
       "short_name": "Политова Т.З.",
       "initials": "ПТ",
-      "photo": "https://msra.mossport.ru/data/img_photos/204125.jpg?v=1793416425",
+      "photo": "assets/team/politova-tatyana-zakievna.webp",
       "photo_local": "assets/team/politova-tatyana-zakievna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/204125.jpg?v=1793416425",
       "minor": false,
@@ -1894,7 +1950,8 @@
       "rank": "МС, в/к",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 19 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-197318",
@@ -1930,7 +1987,8 @@
       "rank": "",
       "discipline": "Специалист сборной",
       "group": "Стаж в сборной: 1 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-673110",
@@ -1966,14 +2024,15 @@
       "rank": "МС",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 6 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": false
     },
     {
       "person_id": "fvls-moscow-204208",
       "name": "Туркин Сергей Геннадьевич",
       "short_name": "Туркин С.Г.",
       "initials": "ТС",
-      "photo": "https://msra.mossport.ru/data/img_photos/204208.jpg?v=1793934890",
+      "photo": "assets/team/turkin-sergey-gennadevich.webp",
       "photo_local": "assets/team/turkin-sergey-gennadevich.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/204208.jpg?v=1793934890",
       "minor": false,
@@ -2002,14 +2061,15 @@
       "rank": "МС",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 13 лет",
-      "best_result": ""
+      "best_result": "",
+      "photo_local_ready": true
     },
     {
       "person_id": "fvls-moscow-384075",
       "name": "Чуракова Татьяна Вячеславовна",
       "short_name": "Чуракова Т.В.",
       "initials": "ЧТ",
-      "photo": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
+      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
       "photo_local": "assets/team/churakova-tatyana-vyacheslavovna.webp",
       "photo_source": "https://msra.mossport.ru/data/img_photos/384075.jpg?v=1795662847",
       "minor": false,
@@ -2039,7 +2099,8 @@
       "discipline": "Тренер",
       "group": "Стаж в сборной: 12 лет",
       "best_result": "Istra 2025 · 2м",
-      "best_result_source": "audit_research_supplement"
+      "best_result_source": "audit_research_supplement",
+      "photo_local_ready": true
     }
   ]
 }
