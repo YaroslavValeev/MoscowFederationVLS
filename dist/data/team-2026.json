@@ -1,0 +1,1278 @@
+{
+  "season": 2026,
+  "updated": "2026-12-09",
+  "note": "Фото, соцсети и рейтинги — слоты для наполнения; без DOB/ID.",
+  "filters": [
+    {
+      "id": "all",
+      "label": "Все"
+    },
+    {
+      "id": "main",
+      "label": "Основной"
+    },
+    {
+      "id": "junior",
+      "label": "Юниоры"
+    },
+    {
+      "id": "youth",
+      "label": "Юноши"
+    },
+    {
+      "id": "staff",
+      "label": "Тренеры"
+    }
+  ],
+  "members": [
+    {
+      "id": "balashova-mila-aleksandrovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Балашова Мила Александровна",
+      "short_name": "Балашова М.А.",
+      "initials": "БМ",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ЧР - 2м",
+      "photo": "assets/team/balashova-mila-aleksandrovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "komarova-kseniya-aleksandrovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Комарова Ксения Александровна",
+      "short_name": "Комарова К.А.",
+      "initials": "КК",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ЧР - 1м",
+      "photo": "assets/team/komarova-kseniya-aleksandrovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "renard-koktysh-anna-vitalevna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Ренард-Коктыш Анна Витальевна",
+      "short_name": "Ренард-Коктыш А.В.",
+      "initials": "РК",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ЧР - 4м",
+      "photo": "assets/team/renard-koktysh-anna-vitalevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "shevkunova-alisa-eduardovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Шевкунова Алиса Эдуардовна",
+      "short_name": "Шевкунова А.Э.",
+      "initials": "ША",
+      "rank": "МСМК",
+      "discipline": "Катер · слалом",
+      "group": "женщины",
+      "best_result": "ВС - 2м",
+      "photo": "assets/team/shevkunova-alisa-eduardovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "arinushkin-danila-mihaylovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Аринушкин Данила Михайлович",
+      "short_name": "Аринушкин Д.М.",
+      "initials": "АД",
+      "rank": "2",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ВС - 4м",
+      "photo": "assets/team/arinushkin-danila-mihaylovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "gorscharuk-dmitriy-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Горщарук Дмитрий Сергеевич",
+      "short_name": "Горщарук Д.С.",
+      "initials": "ГД",
+      "rank": "2",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ВС - 2м",
+      "photo": "assets/team/gorscharuk-dmitriy-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ezerov-evgeniy-alekseevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Езеров Евгений Алексеевич",
+      "short_name": "Езеров Е.А.",
+      "initials": "ЕЕ",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ЧР - 9м",
+      "photo": "assets/team/ezerov-evgeniy-alekseevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "kamyshenko-sergey-alekseevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Камышенко Сергей Алексеевич",
+      "short_name": "Камышенко С.А.",
+      "initials": "КС",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ЧР - 2м",
+      "photo": "assets/team/kamyshenko-sergey-alekseevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "martynov-denis-stanislavovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Мартынов Денис Станиславович",
+      "short_name": "Мартынов Д.С.",
+      "initials": "МД",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м",
+      "photo": "assets/team/martynov-denis-stanislavovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "groznova-olga-leonidovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Грознова Ольга Леонидовна",
+      "short_name": "Грознова О.Л.",
+      "initials": "ГО",
+      "rank": "МС",
+      "discipline": "Катер · фигурное катание",
+      "group": "женщины",
+      "best_result": "ЧР - 2м",
+      "photo": "assets/team/groznova-olga-leonidovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "politova-varvara-olegovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Политова Варвара Олеговна",
+      "short_name": "Политова В.О.",
+      "initials": "ПВ",
+      "rank": "МС",
+      "discipline": "Катер · фигурное катание",
+      "group": "женщины",
+      "best_result": "ЧР - 4м",
+      "photo": "assets/team/politova-varvara-olegovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "churakova-tatyana-vyacheslavovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Чуракова Татьяна Вячеславовна",
+      "short_name": "Чуракова Т.В.",
+      "initials": "ЧТ",
+      "rank": "ЗМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "женщины",
+      "best_result": "ЧР - 5м",
+      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "zhirkov-ivan-alekseevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Жирков Иван Алексеевич",
+      "short_name": "Жирков И.А.",
+      "initials": "ЖИ",
+      "rank": "МС",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ЧР - 5м",
+      "photo": "assets/team/zhirkov-ivan-alekseevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "lipatov-sergey-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Липатов Сергей Сергеевич",
+      "short_name": "Липатов С.С.",
+      "initials": "ЛС",
+      "rank": "МС",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ЧР - 2м",
+      "photo": "assets/team/lipatov-sergey-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "presnov-nikita-denisovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Преснов Никита Денисович",
+      "short_name": "Преснов Н.Д.",
+      "initials": "ПН",
+      "rank": "КМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ВС - 3м",
+      "photo": "assets/team/presnov-nikita-denisovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "churakov-danila-vladimirovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Чураков Данила Владимирович",
+      "short_name": "Чураков Д.В.",
+      "initials": "ЧД",
+      "rank": "2",
+      "discipline": "Катер · фигурное катание",
+      "group": "мужчины",
+      "best_result": "ВС - 2м",
+      "photo": "assets/team/churakov-danila-vladimirovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "kashitsina-olga-igorevna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Кашицина Ольга Игоревна",
+      "short_name": "Кашицина О.И.",
+      "initials": "КО",
+      "rank": "МСМК",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "женщины",
+      "best_result": "ЧР - 3м",
+      "photo": "assets/team/kashitsina-olga-igorevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "rusina-polina-evgenevna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Русина Полина Евгеньевна",
+      "short_name": "Русина П.Е.",
+      "initials": "РП",
+      "rank": "МС",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "женщины",
+      "best_result": "ЧР - 1м",
+      "photo": "assets/team/rusina-polina-evgenevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "mihaylov-maksim-konstantinovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Михайлов Максим Константинович",
+      "short_name": "Михайлов М.К.",
+      "initials": "ММ",
+      "rank": "МС",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "мужчины",
+      "best_result": "ЧМос - 3м",
+      "photo": "assets/team/mihaylov-maksim-konstantinovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ryanzin-vladimir-yurevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Рянзин Владимир Юрьевич",
+      "short_name": "Рянзин В.Ю.",
+      "initials": "РВ",
+      "rank": "ЗМС",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м",
+      "photo": "assets/team/ryanzin-vladimir-yurevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "sheleshnev-dmitriy-olegovich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Шелешнев Дмитрий Олегович",
+      "short_name": "Шелешнев Д.О.",
+      "initials": "ШД",
+      "rank": "2",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "мужчины",
+      "best_result": "ВС - 1м",
+      "photo": "assets/team/sheleshnev-dmitriy-olegovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ryazantsev-boris-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Рязанцев Борис Сергеевич",
+      "short_name": "Рязанцев Б.С.",
+      "initials": "РБ",
+      "rank": "МС",
+      "discipline": "Вейкборд · электротяга",
+      "group": "мужчины",
+      "best_result": "ЧР - 1м",
+      "photo": "assets/team/ryazantsev-boris-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "solomkin-gleb-sergeevich",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Соломкин Глеб Сергеевич",
+      "short_name": "Соломкин Г.С.",
+      "initials": "СГ",
+      "rank": "КМС",
+      "discipline": "Вейкборд · электротяга",
+      "group": "мужчины",
+      "best_result": "ЧР - 7м",
+      "photo": "assets/team/solomkin-gleb-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ryzhova-irina-mihaylovna",
+      "kind": "athlete",
+      "composition": "main",
+      "composition_title": "Основной состав",
+      "name": "Рыжова Ирина Михайловна",
+      "short_name": "Рыжова И.М.",
+      "initials": "РИ",
+      "rank": "МСМК",
+      "discipline": "Вейкборд · электротяга",
+      "group": "женщины",
+      "best_result": "ЧР - 3м",
+      "photo": "assets/team/ryzhova-irina-mihaylovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ayrapetov-konstantin-petrovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Айрапетов Константин Петрович",
+      "short_name": "Айрапетов К.П.",
+      "initials": "АК",
+      "rank": "1",
+      "discipline": "Вейкборд · электротяга",
+      "group": "юниоры до 19",
+      "best_result": "ПМос - 1м",
+      "photo": "assets/team/ayrapetov-konstantin-petrovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "larin-nikolay-sergeevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Ларин Николай Сергеевич",
+      "short_name": "Ларин Н.С.",
+      "initials": "ЛН",
+      "rank": "3",
+      "discipline": "Вейкборд · электротяга",
+      "group": "юниоры до 19",
+      "best_result": "ПМос - 4м",
+      "photo": "assets/team/larin-nikolay-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "markizov-arseniy-denisovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Маркизов Арсений Денисович",
+      "short_name": "Маркизов А.Д.",
+      "initials": "МА",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/markizov-arseniy-denisovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "filipenko-artem-igorevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Филипенко Артём Игоревич",
+      "short_name": "Филипенко А.И.",
+      "initials": "ФА",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 5м",
+      "photo": "assets/team/filipenko-artem-igorevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "sinitsyn-kirill-igorevich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Синицын Кирилл Игоревич",
+      "short_name": "Синицын К.И.",
+      "initials": "СК",
+      "rank": "МС",
+      "discipline": "Катер · многоборье",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/sinitsyn-kirill-igorevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "shevyahov-gennadiy-vadimovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Шевяхов Геннадий Вадимович",
+      "short_name": "Шевяхов Г.В.",
+      "initials": "ШГ",
+      "rank": "КМС",
+      "discipline": "Катер · многоборье",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 2м",
+      "photo": "assets/team/shevyahov-gennadiy-vadimovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "batanova-viktoriya-artemovna",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Батанова Виктория Артемовна",
+      "short_name": "Батанова В.А.",
+      "initials": "БВ",
+      "rank": "МС",
+      "discipline": "Катер · слалом",
+      "group": "юниорки до 22",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/batanova-viktoriya-artemovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "ilin-konstantin-aleksandrovich",
+      "kind": "athlete",
+      "composition": "junior",
+      "composition_title": "Юниорский состав",
+      "name": "Ильин Константин Александрович",
+      "short_name": "Ильин К.А.",
+      "initials": "ИК",
+      "rank": "КМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "юниоры до 22",
+      "best_result": "ПР - 5м",
+      "photo": "assets/team/ilin-konstantin-aleksandrovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "batanova-snezhana-artemovna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Батанова Снежана Артемовна",
+      "short_name": "Батанова С.А.",
+      "initials": "БС",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 15",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/batanova-snezhana-artemovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "gens-leyya-ulyana-igorevna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Генс Лейя-Ульяна Игоревна",
+      "short_name": "Генс Л.И.",
+      "initials": "ГЛ",
+      "rank": "1",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 15",
+      "best_result": "ВС - 2м",
+      "photo": "assets/team/gens-leyya-ulyana-igorevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "zhohov-valeriy-sergeevich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Жохов Валерий Сергеевич",
+      "short_name": "Жохов В.С.",
+      "initials": "ЖВ",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "юноши до 15",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/zhohov-valeriy-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "bobkova-aleksandra-romanovna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Бобкова Александра Романовна",
+      "short_name": "Бобкова А.Р.",
+      "initials": "БА",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 18",
+      "best_result": "ПР - 4м",
+      "photo": "assets/team/bobkova-aleksandra-romanovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "gens-mariya-igorevna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Генс Мария Игоревна",
+      "short_name": "Генс М.И.",
+      "initials": "ГМ",
+      "rank": "КМС",
+      "discipline": "Катер · слалом",
+      "group": "девушки до 18",
+      "best_result": "ПР - 2м",
+      "photo": "assets/team/gens-mariya-igorevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "hushkadamova-aglaya-davlatkadamovna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Хушкадамова Аглая Давлаткадамовна",
+      "short_name": "Хушкадамова А.Д.",
+      "initials": "ХА",
+      "rank": "1",
+      "discipline": "Катер · фигурное катание",
+      "group": "девушки до 15",
+      "best_result": "ПР - 2м",
+      "photo": "assets/team/hushkadamova-aglaya-davlatkadamovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "goncharova-tatyana-alekseevna",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Гончарова Татьяна Алексеевна",
+      "short_name": "Гончарова Т.А.",
+      "initials": "ГТ",
+      "rank": "2",
+      "discipline": "Катер · фигурное катание",
+      "group": "девушки до 18",
+      "best_result": "ПР - 6м",
+      "photo": "assets/team/goncharova-tatyana-alekseevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "shevyahov-vladimir-vadimovich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Шевяхов Владимир Вадимович",
+      "short_name": "Шевяхов В.В.",
+      "initials": "ШВ",
+      "rank": "КМС",
+      "discipline": "Катер · фигурное катание",
+      "group": "юноши до 18",
+      "best_result": "ПР - 1м",
+      "photo": "assets/team/shevyahov-vladimir-vadimovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "shtraus-matvey-nikolaevich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Штраус Матвей Николаевич",
+      "short_name": "Штраус М.Н.",
+      "initials": "ШМ",
+      "rank": "1 юн",
+      "discipline": "Катер · прыжки с трамплина",
+      "group": "юноши до 15",
+      "best_result": "ВС - 2м",
+      "photo": "assets/team/shtraus-matvey-nikolaevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "kacheev-maksim-aleksandrovich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Качеев Максим Александрович",
+      "short_name": "Качеев М.А.",
+      "initials": "КМ",
+      "rank": "1",
+      "discipline": "Вейкборд · электротяга",
+      "group": "юноши до 15",
+      "best_result": "ПР - 4м",
+      "photo": "assets/team/kacheev-maksim-aleksandrovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "simakov-ivan-dmitrievich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Симаков Иван Дмитриевич",
+      "short_name": "Симаков И.Д.",
+      "initials": "СИ",
+      "rank": "1",
+      "discipline": "Катер · слалом",
+      "group": "юноши до 18",
+      "best_result": "ПР - 6м",
+      "photo": "assets/team/simakov-ivan-dmitrievich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "godunov-mihail-sergeevich",
+      "kind": "athlete",
+      "composition": "youth",
+      "composition_title": "Юношеский состав",
+      "name": "Годунов Михаил Сергеевич",
+      "short_name": "Годунов М.С.",
+      "initials": "ГМ",
+      "rank": "1 юн",
+      "discipline": "Катер · фигурное катание",
+      "group": "мальчики до 13",
+      "best_result": "ПМос - 2м",
+      "photo": "assets/team/godunov-mihail-sergeevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "iogansen-tatyana-igorevna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Иогансен Татьяна Игоревна",
+      "short_name": "Иогансен Т.И.",
+      "initials": "ИТ",
+      "rank": "МС СССР",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 12 лет",
+      "best_result": "",
+      "photo": "assets/team/iogansen-tatyana-igorevna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "kacheev-aleksandr-vladimirovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Качеев Александр Владимирович",
+      "short_name": "Качеев А.В.",
+      "initials": "КА",
+      "rank": "МС, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 8 лет",
+      "best_result": "",
+      "photo": "assets/team/kacheev-aleksandr-vladimirovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "krinetskaya-svetlana-mihaylovna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Кринецкая Светлана Михайловна",
+      "short_name": "Кринецкая С.М.",
+      "initials": "КС",
+      "rank": "МС СССР, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 18 лет",
+      "best_result": "",
+      "photo": "assets/team/krinetskaya-svetlana-mihaylovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "morozov-andrey-mihaylovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Морозов Андрей Михайлович",
+      "short_name": "Морозов А.М.",
+      "initials": "МА",
+      "rank": "ЗТР, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 23 лет",
+      "best_result": "",
+      "photo": "assets/team/morozov-andrey-mihaylovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "politova-tatyana-zakievna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Политова Татьяна Закиевна",
+      "short_name": "Политова Т.З.",
+      "initials": "ПТ",
+      "rank": "МС, в/к",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 19 лет",
+      "best_result": "",
+      "photo": "assets/team/politova-tatyana-zakievna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "sorokin-dmitriy-vladimirovich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Сорокин Дмитрий Владимирович",
+      "short_name": "Сорокин Д.В.",
+      "initials": "СД",
+      "rank": "МС",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 6 лет",
+      "best_result": "",
+      "photo": "assets/team/sorokin-dmitriy-vladimirovich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "turkin-sergey-gennadevich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Туркин Сергей Геннадьевич",
+      "short_name": "Туркин С.Г.",
+      "initials": "ТС",
+      "rank": "МС",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 13 лет",
+      "best_result": "",
+      "photo": "assets/team/turkin-sergey-gennadevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "churakova-tatyana-vyacheslavovna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Чуракова Татьяна Вячеславовна",
+      "short_name": "Чуракова Т.В.",
+      "initials": "ЧТ",
+      "rank": "ЗМСР, МСМК",
+      "discipline": "Тренер",
+      "group": "Стаж в сборной: 12 лет",
+      "best_result": "",
+      "photo": "assets/team/churakova-tatyana-vyacheslavovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "goryunov-vasiliy-evgenevich",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Горюнов Василий Евгеньевич",
+      "short_name": "Горюнов В.Е.",
+      "initials": "ГВ",
+      "rank": "МС СССР, ЗТР",
+      "discipline": "Старший тренер",
+      "group": "Стаж в сборной: 31 лет",
+      "best_result": "",
+      "photo": "assets/team/goryunov-vasiliy-evgenevich.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    },
+    {
+      "id": "smirnova-tatyana-vladimirovna",
+      "kind": "coach",
+      "composition": "staff",
+      "composition_title": "Тренеры и специалисты",
+      "name": "Смирнова Татьяна Владимировна",
+      "short_name": "Смирнова Т.В.",
+      "initials": "СТ",
+      "rank": "",
+      "discipline": "Специалист сборной",
+      "group": "Стаж в сборной: 1 лет",
+      "best_result": "",
+      "photo": "assets/team/smirnova-tatyana-vladimirovna.webp",
+      "social": {
+        "instagram": "",
+        "telegram": "",
+        "vk": ""
+      },
+      "ranking": {
+        "world": null,
+        "russia": null
+      }
+    }
+  ],
+  "counts": {
+    "athletes": 44,
+    "coaches": 10,
+    "main": 24,
+    "junior": 8,
+    "youth": 12
+  }
+}
