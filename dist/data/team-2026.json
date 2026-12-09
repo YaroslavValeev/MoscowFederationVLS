@@ -1,18 +1,25 @@
 {
   "season": 2026,
   "updated": "2026-12-09",
-  "source": "FVLS_Moscow_2026_website_database_v0.4",
-  "note": "Без DOB/ID. Фото msra — permission_required в базе; у несовершеннолетних скрыты. Рейтинг РФ: самый свежий сезон; для вейкборда приоритет WakeBase при более новой дате.",
+  "source": "website_database_v0.4 + audit_research_supplement",
+  "note": "Результаты 2024–2026 из audit_research_supplement. Архивный рейтинг РФ 2023 снят с витрины (в аудите: Россия актуально = нет). WakeBase 2025/2026 и IWWF сохранены. Сам supplement помечен «НЕ ВЫПУСКАТЬ» как полный импорт карточек — используем только проверенные результаты/IWWF.",
   "stats": {
     "athletes": 44,
     "coaches": 10,
     "with_photo": 11,
-    "with_russia": 36,
-    "with_world": 4,
+    "with_russia": 6,
+    "with_world": 6,
     "with_social": 8,
     "with_wakebase_rank": 6,
     "minors_no_photo": 0,
-    "source": "v0.4"
+    "source": "v0.4",
+    "overlay": {
+      "results_updated": 16,
+      "archive_ru_cleared": 0,
+      "world_from_iwwf": 6,
+      "europe_from_iwwf": 1,
+      "supplement_release": "НЕ ВЫПУСКАТЬ (полный импорт)"
+    }
   },
   "filters": [
     {
@@ -58,9 +65,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 10,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: 2.",
       "achievements": "2023 Чемпионат России: 3 место (катер - многоборье); 2025 Moscow Region Istra: 3 место (катер - слалом)",
@@ -71,7 +78,8 @@
       "rank": "2",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ВС - 4м"
+      "best_result": "ЧМос 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1415643",
@@ -94,9 +102,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
       "achievements": "2025 Чемпионат России: 2 место (катер - слалом); 2026 IWWF E&A Waterski Open Championships: 10 место (катер - слалом)",
@@ -107,7 +115,8 @@
       "rank": "МСМК",
       "discipline": "Катер · слалом",
       "group": "женщины",
-      "best_result": "ЧР - 2м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1628018",
@@ -130,9 +139,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 13,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: 2.",
       "achievements": "",
@@ -143,7 +152,8 @@
       "rank": "2",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ВС - 2м"
+      "best_result": "Istra 2025 · 4м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404491",
@@ -166,9 +176,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 2 место (катер - прыжки с трамплина); 2025 Чемпионат России: 2 место (катер - фигурное катание)",
@@ -179,7 +189,8 @@
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
-      "best_result": "ЧР - 2м"
+      "best_result": "ЧМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404522",
@@ -215,7 +226,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ЧР - 9м"
+      "best_result": "ЧМос 2025 · 10м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404399",
@@ -238,9 +250,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
       "achievements": "",
@@ -251,7 +263,8 @@
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ЧР - 5м"
+      "best_result": "ЧМос 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404480",
@@ -274,9 +287,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 2 место (катер - слалом); 2025 Moscow Region Istra: 1 место (катер - слалом)",
@@ -287,7 +300,8 @@
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ЧР - 2м"
+      "best_result": "Istra 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-730653",
@@ -310,9 +324,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МСМК.",
       "achievements": "2026 Чемпионат России: 1 место (катер - прыжки с трамплина)",
@@ -323,7 +337,8 @@
       "rank": "МСМК",
       "discipline": "Катер · прыжки с трамплина",
       "group": "женщины",
-      "best_result": "ЧР - 3м"
+      "best_result": "ЧМос 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-387195",
@@ -346,9 +361,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
       "achievements": "2025 Чемпионат России: 1 место (катер - слалом)",
@@ -359,7 +374,8 @@
       "rank": "МСМК",
       "discipline": "Катер · слалом",
       "group": "женщины",
-      "best_result": "ЧР - 1м"
+      "best_result": "Istra 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404536",
@@ -382,9 +398,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 2 место (катер - фигурное катание)",
@@ -395,7 +411,8 @@
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ЧР - 2м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-573896",
@@ -415,12 +432,15 @@
         "website": ""
       },
       "ranking": {
-        "world": null,
-        "world_note": null,
-        "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "world": 196,
+        "world_note": "Open Men",
+        "europe": 90,
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null,
+        "world_date": "2026-12",
+        "europe_note": "Open Men",
+        "europe_date": "2026-12"
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 1 место (катер - слалом); 2025 Первенство России: 2 место (катер - слалом)",
@@ -431,7 +451,8 @@
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "мужчины",
-      "best_result": "ЧР - 1м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-615997",
@@ -454,9 +475,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МС.",
       "achievements": "",
@@ -467,7 +488,8 @@
       "rank": "МС",
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
-      "best_result": "ЧМос - 3м"
+      "best_result": "ЧМос 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404405",
@@ -490,9 +512,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: МС.",
       "achievements": "",
@@ -503,7 +525,8 @@
       "rank": "МС",
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
-      "best_result": "ЧР - 4м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-710882",
@@ -539,7 +562,8 @@
       "rank": "КМС",
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ВС - 3м"
+      "best_result": "Istra 2025 · 6м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-418696",
@@ -562,9 +586,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 4,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МС.",
       "achievements": "",
@@ -575,7 +599,8 @@
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "женщины",
-      "best_result": "ЧР - 4м"
+      "best_result": "ЧМос 2025 · 6м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-710874",
@@ -598,9 +623,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 3 место (катер - слалом); 2025 Чемпионат России: 1 место (катер - прыжки с трамплина); 2025 Чемпионат России: 3 место (катер - фигурное катание)",
@@ -611,7 +636,8 @@
       "rank": "МС",
       "discipline": "Катер · прыжки с трамплина",
       "group": "женщины",
-      "best_result": "ЧР - 1м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-670821",
@@ -636,7 +662,8 @@
         "europe": null,
         "russia": 3,
         "russia_season": "2026",
-        "russia_source": "WakeBase"
+        "russia_source": "WakeBase",
+        "world_date": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: МСМК.",
       "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 7 место (вейкборд - электротяга); 2024 Чемпионат мира IWWF: 3 место (вейкборд - электротяга); 2019 Чемпионат Европы и Африки IWWF: 2 место (вейкборд - электротяга); 2025 Чемпионат России: 3 место (вейкборд - электротяга); 2024 Чемпионат России: 2 место (вейкбор",
@@ -647,7 +674,8 @@
       "rank": "МСМК",
       "discipline": "Вейкборд · электротяга",
       "group": "женщины",
-      "best_result": "ЧР - 3м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-374464",
@@ -672,7 +700,8 @@
         "europe": null,
         "russia": 2,
         "russia_season": "2026",
-        "russia_source": "WakeBase"
+        "russia_source": "WakeBase",
+        "world_date": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: МС.",
       "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 9 место (вейкборд - электротяга); 2017 Чемпионат Европы и Африки IWWF: 2 место (вейкборд - электротяга); 2019 Первенство мира IWWF: 4 место (вейкборд - электротяга); 2025 Чемпионат России: 1 место (вейкборд - электротяга); 2025 Первенство и чемпионат Москвы '25",
@@ -683,7 +712,8 @@
       "rank": "МС",
       "discipline": "Вейкборд · электротяга",
       "group": "мужчины",
-      "best_result": "ЧР - 1м"
+      "best_result": "ЧМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-169692",
@@ -706,9 +736,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: ЗМС.",
       "achievements": "2025 Чемпионат России: 1 место (катер - прыжки с трамплина); 2025 Moscow Region Istra: 1 место (катер - прыжки с трамплина)",
@@ -719,7 +749,8 @@
       "rank": "ЗМС",
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
-      "best_result": "ЧР - 1м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1311045",
@@ -744,7 +775,8 @@
         "europe": null,
         "russia": 10,
         "russia_season": "2026",
-        "russia_source": "WakeBase"
+        "russia_source": "WakeBase",
+        "world_date": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: основной. Квалификация: КМС.",
       "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 19 место (вейкборд - электротяга); 2018 Russian Nationals: 1 место (вейкборд - электротяга); 2024 Чемпионат России: 3 место (вейкборд - электротяга); 2025 Первенство и чемпионат Москвы '25: 1 место (Open Men); 2026 SS Winter Cup'26: 2 место (Open Men)",
@@ -755,7 +787,8 @@
       "rank": "КМС",
       "discipline": "Вейкборд · электротяга",
       "group": "мужчины",
-      "best_result": "ЧР - 7м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-417305",
@@ -778,9 +811,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 9,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: 2.",
       "achievements": "",
@@ -791,7 +824,8 @@
       "rank": "2",
       "discipline": "Катер · фигурное катание",
       "group": "мужчины",
-      "best_result": "ВС - 2м"
+      "best_result": "ЧМос 2025 · 6м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-384075",
@@ -814,9 +848,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: ЗМС. Также указан в тренерском составе; стаж — 12 лет.",
       "achievements": "",
@@ -827,7 +861,8 @@
       "rank": "ЗМС",
       "discipline": "Катер · фигурное катание",
       "group": "женщины",
-      "best_result": "ЧР - 5м"
+      "best_result": "Istra 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-404411",
@@ -850,9 +885,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: основной. Квалификация: МСМК.",
       "achievements": "",
@@ -863,7 +898,8 @@
       "rank": "МСМК",
       "discipline": "Катер · слалом",
       "group": "женщины",
-      "best_result": "ВС - 2м"
+      "best_result": "Istra 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-179543",
@@ -886,9 +922,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 6,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - прыжки с трамплина. Состав: основной. Квалификация: 2.",
       "achievements": "2025 Moscow Region Istra: 2 место (катер - прыжки с трамплина)",
@@ -899,7 +935,8 @@
       "rank": "2",
       "discipline": "Катер · прыжки с трамплина",
       "group": "мужчины",
-      "best_result": "ВС - 1м"
+      "best_result": "Istra 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1700117",
@@ -920,11 +957,12 @@
       },
       "ranking": {
         "world": 215,
-        "world_note": "Under 18 Men",
+        "world_note": "U18 Men",
         "europe": null,
         "russia": 6,
         "russia_season": "2026",
-        "russia_source": "WakeBase"
+        "russia_source": "WakeBase",
+        "world_date": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: юниорский. Квалификация: 1.",
       "achievements": "2026 IWWF World Cable Wakeboard & Wakeskate Championships: 31 место (вейкборд - электротяга); 2025 Первенство и чемпионат Москвы '25: 1 место (Junior Men - U18); 2026 SS Winter Cup'26: 2 место (Junior Men - U18)",
@@ -935,7 +973,8 @@
       "rank": "1",
       "discipline": "Вейкборд · электротяга",
       "group": "юниоры до 19",
-      "best_result": "ПМос - 1м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-614786",
@@ -958,9 +997,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: МС.",
       "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
@@ -971,7 +1010,8 @@
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "юниорки до 22",
-      "best_result": "ПР - 1м"
+      "best_result": "ЧМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-733707",
@@ -1007,7 +1047,8 @@
       "rank": "КМС",
       "discipline": "Катер · фигурное катание",
       "group": "юниоры до 22",
-      "best_result": "ПР - 5м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1700198",
@@ -1043,7 +1084,8 @@
       "rank": "3",
       "discipline": "Вейкборд · электротяга",
       "group": "юниоры до 19",
-      "best_result": "ПМос - 4м"
+      "best_result": "ПМос 2025 · 4м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-362526",
@@ -1066,9 +1108,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: МС.",
       "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Moscow Region Istra: 2 место (катер - слалом)",
@@ -1079,7 +1121,8 @@
       "rank": "МС",
       "discipline": "Катер · слалом",
       "group": "юниоры до 22",
-      "best_result": "ПР - 1м"
+      "best_result": "Istra 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1415649",
@@ -1102,9 +1145,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - многоборье. Состав: юниорский. Квалификация: МС.",
       "achievements": "2025 Чемпионат России: 3 место (катер - слалом); 2025 Чемпионат России: 3 место (катер - прыжки с трамплина); 2025 Первенство России: 3 место (катер - слалом); 2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 2 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер",
@@ -1115,7 +1158,8 @@
       "rank": "МС",
       "discipline": "Катер · многоборье",
       "group": "юниоры до 22",
-      "best_result": "ПР - 1м"
+      "best_result": "ЧМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-422241",
@@ -1138,9 +1182,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 2,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юниорский. Квалификация: КМС.",
       "achievements": "",
@@ -1151,7 +1195,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "юниоры до 22",
-      "best_result": "ПР - 5м"
+      "best_result": "Istra 2025 · 3м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-733740",
@@ -1174,9 +1219,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - многоборье. Состав: юниорский. Квалификация: КМС.",
       "achievements": "2025 Первенство России: 2 место (катер - фигурное катание); 2025 Первенство России: 3 место (катер - многоборье)",
@@ -1187,7 +1232,8 @@
       "rank": "КМС",
       "discipline": "Катер · многоборье",
       "group": "юниоры до 22",
-      "best_result": "ПР - 2м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-968571",
@@ -1210,9 +1256,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
       "achievements": "2025 Первенство России: 1 место (катер - слалом); 2025 Первенство России: 1 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
@@ -1223,7 +1269,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "девушки до 15",
-      "best_result": "ПР - 1м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-695116",
@@ -1246,9 +1293,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
       "achievements": "2025 Первенство России: 3 место (катер - фигурное катание); 2025 Первенство России: 2 место (катер - прыжки с трамплина); 2025 Первенство России: 2 место (катер - многоборье)",
@@ -1259,7 +1306,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "девушки до 18",
-      "best_result": "ПР - 4м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-2416965",
@@ -1295,7 +1343,8 @@
       "rank": "1",
       "discipline": "Катер · слалом",
       "group": "девушки до 15",
-      "best_result": "ВС - 2м"
+      "best_result": "ВС Вега 2026 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1297979",
@@ -1331,7 +1380,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "девушки до 18",
-      "best_result": "ПР - 2м"
+      "best_result": "ЧМос 2025 · 7м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1555810",
@@ -1367,7 +1417,8 @@
       "rank": "1 юн",
       "discipline": "Катер · фигурное катание",
       "group": "мальчики до 13",
-      "best_result": "ПМос - 2м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-872170",
@@ -1390,9 +1441,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 4,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: 2.",
       "achievements": "",
@@ -1403,7 +1454,8 @@
       "rank": "2",
       "discipline": "Катер · фигурное катание",
       "group": "девушки до 18",
-      "best_result": "ПР - 6м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1496641",
@@ -1426,9 +1478,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - слалом. Состав: юношеский. Квалификация: КМС.",
       "achievements": "2025 Первенство России: 1 место (катер - слалом)",
@@ -1439,7 +1491,8 @@
       "rank": "КМС",
       "discipline": "Катер · слалом",
       "group": "юноши до 15",
-      "best_result": "ПР - 1м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1125102",
@@ -1459,12 +1512,13 @@
         "website": ""
       },
       "ranking": {
-        "world": null,
-        "world_note": null,
+        "world": 45,
+        "world_note": "U14 Men",
         "europe": null,
         "russia": 3,
         "russia_season": "2026",
-        "russia_source": "WakeBase"
+        "russia_source": "WakeBase",
+        "world_date": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: вейкборд - электротяга. Состав: юношеский. Квалификация: 1.",
       "achievements": "2025 Первенство и чемпионат Москвы '25: 2 место (Junior Men - U18); 2026 SS Winter Cup'26: 3 место (Junior Men - U18)",
@@ -1475,7 +1529,8 @@
       "rank": "1",
       "discipline": "Вейкборд · электротяга",
       "group": "юноши до 15",
-      "best_result": "ПР - 4м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1045310",
@@ -1511,7 +1566,8 @@
       "rank": "1",
       "discipline": "Катер · слалом",
       "group": "юноши до 18",
-      "best_result": "ПР - 6м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1342226",
@@ -1547,7 +1603,8 @@
       "rank": "1",
       "discipline": "Катер · фигурное катание",
       "group": "девушки до 15",
-      "best_result": "ПР - 2м"
+      "best_result": "ПМос 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-872181",
@@ -1570,9 +1627,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 3,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: юношеский. Квалификация: КМС.",
       "achievements": "2025 Первенство России: 2 место (катер - слалом); 2025 Первенство России: 1 место (катер - фигурное катание); 2025 Первенство России: 1 место (катер - прыжки с трамплина); 2025 Первенство России: 1 место (катер - многоборье)",
@@ -1583,7 +1640,8 @@
       "rank": "КМС",
       "discipline": "Катер · фигурное катание",
       "group": "юноши до 18",
-      "best_result": "ПР - 1м"
+      "best_result": "ПМос 2025 · 1м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1321075",
@@ -1619,7 +1677,8 @@
       "rank": "1 юн",
       "discipline": "Катер · прыжки с трамплина",
       "group": "юноши до 15",
-      "best_result": "ВС - 2м"
+      "best_result": "Istra 2025 · 7м",
+      "best_result_source": "audit_research_supplement"
     },
     {
       "person_id": "fvls-moscow-1457553",
@@ -1714,9 +1773,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 89,
-        "russia_season": "2026",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "В списке кандидатов в сборную Москвы на 2026 год указан в составе тренеров и специалистов. Стаж работы в сборной — 8 лет.",
       "achievements": "2026 SS Winter Cup'26: 7 место (Masters Men - O30)",
@@ -1966,9 +2025,9 @@
         "world": null,
         "world_note": null,
         "europe": null,
-        "russia": 1,
-        "russia_season": "2023",
-        "russia_source": "waterski.su"
+        "russia": null,
+        "russia_season": null,
+        "russia_source": null
       },
       "bio": "Кандидат в сборную Москвы по воднолыжному спорту на 2026 год. Дисциплина: катер - фигурное катание. Состав: основной. Квалификация: ЗМС. Также указан в тренерском составе; стаж — 12 лет.",
       "achievements": "",
@@ -1979,7 +2038,8 @@
       "rank": "ЗМС",
       "discipline": "Тренер",
       "group": "Стаж в сборной: 12 лет",
-      "best_result": ""
+      "best_result": "Istra 2025 · 2м",
+      "best_result_source": "audit_research_supplement"
     }
   ]
 }
