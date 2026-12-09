@@ -9,6 +9,7 @@
     vk: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.8 17.5h-1.5c-3.5 0-5.7-2.4-5.8-6.4h1.6c.1 2.9 1.3 4.1 2.3 4.3V8h1.6v2.9c1-.1 2-1.3 2.4-2.9h1.5c-.3 1.8-1.5 3.1-2.1 3.6.7.4 2 1.6 2.5 3.9H14c-.4-1.5-1.4-2.5-2.4-2.7v2.7Z"/></svg>`,
     ems: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 7.5h16v11H4z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 7.5 12 13l8-5.5"/><circle cx="12" cy="5" r="2" fill="currentColor"/></svg>`,
     wakebase: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 16c2.5-3 5-4.5 8-4.5S17.5 13 20 16"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M7 10.5c1.2-2 2.8-3 5-3s3.8 1 5 3"/><circle cx="12" cy="18.5" r="1.3" fill="currentColor"/></svg>`,
+    website: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 12h15M12 3.8c2.2 2.4 2.2 13.9 0 16.4M12 3.8c-2.2 2.4-2.2 13.9 0 16.4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>`,
   };
 
   const SOCIAL_ORDER = [
@@ -17,6 +18,7 @@
     ["vk", "VK"],
     ["ems", "IWWF EMS"],
     ["wakebase", "Wakebase"],
+    ["website", "Сайт"],
   ];
 
   const grid = document.querySelector("[data-team-grid]");
@@ -42,12 +44,15 @@
     return { surname: parts[0], given: parts.slice(1).join(" ") };
   }
 
-  function rankValue(v, season) {
+  function rankValue(v, season, source) {
     if (v === null || v === undefined || v === "") {
       return `<span class="pcard__rank-value is-empty">—</span>`;
     }
-    const seasonHtml = season
-      ? `<span class="pcard__rank-season">${escapeHtml(season)}</span>`
+    const bits = [];
+    if (season) bits.push(String(season));
+    if (source && String(source).toLowerCase() === "wakebase") bits.push("WakeBase");
+    const seasonHtml = bits.length
+      ? `<span class="pcard__rank-season">${escapeHtml(bits.join(" · "))}</span>`
       : "";
     return `<span class="pcard__rank-value">#${escapeHtml(v)}</span>${seasonHtml}`;
   }
@@ -95,7 +100,7 @@
             <span class="pcard__rank-icon">${ICONS.russia}</span>
             <span class="pcard__rank-copy">
               <span class="pcard__rank-label">Россия</span>
-              ${rankValue(ranking.russia, ranking.russia_season)}
+              ${rankValue(ranking.russia, ranking.russia_season, ranking.russia_source)}
             </span>
           </div>
         </div>`;
