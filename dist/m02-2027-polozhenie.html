@@ -7,17 +7,37 @@
   <meta name="description" content="Рабочая редакция положения Чемпионата и Первенства Москвы 26–27 июня 2027. Возможна модерация ближе к событию.">
   <link rel="stylesheet" href="styles.css">
   <style>
-    .reg-wrap { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-    .reg-wrap h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin: 0 0 0.75rem; }
+    html, body { background: #edf4f8; color: #102940; }
+    .reg-wrap {
+      max-width: 49rem; margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem;
+      background: #fff; line-height: 1.6; overflow-wrap: anywhere;
+      border-top: 5px solid #08788a;
+    }
+    .reg-wrap h1 { font-size: clamp(1.55rem, 4vw, 2.1rem); line-height: 1.2; margin: 0 0 1.25rem; text-wrap: balance; }
     .reg-note {
       border: 1px solid #c8d7e7; background: #f3f7ff; padding: 0.9rem 1rem; border-radius: 12px;
       margin: 0 0 1.5rem; color: #16273e;
     }
-    .reg-wrap h2 { font-size: 1.15rem; margin: 1.6rem 0 0.6rem; }
+    .reg-wrap h2 { font-size: 1.2rem; line-height: 1.3; margin: 1.75rem 0 0.65rem; color: #075982; }
     .reg-wrap table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; }
     .reg-wrap th, .reg-wrap td { text-align: left; vertical-align: top; padding: 0.45rem 0.5rem; border-bottom: 1px solid #dce6ef; }
     .reg-wrap ul { margin: 0.4rem 0 1rem; padding-left: 1.2rem; }
-    .reg-back { display: inline-block; margin-bottom: 1.25rem; }
+    .reg-wrap th { width: 30%; }
+    .reg-wrap li + li { margin-top: 0.5rem; }
+    .reg-back { display: inline-block; margin-bottom: 1.25rem; color: #075982; text-decoration: underline; text-underline-offset: 0.22em; }
+    .reg-back:focus-visible { outline: 3px solid #075982; outline-offset: 4px; }
+    @media (max-width: 35rem) {
+      .reg-wrap { padding-top: 1rem; }
+      .reg-wrap tr { display: block; border-bottom: 1px solid #dce6ef; padding: 0.6rem 0; }
+      .reg-wrap th, .reg-wrap td { display: block; width: auto; padding: 0; border: 0; }
+    }
+    @media print {
+      html, body { background: #fff; }
+      .reg-wrap { padding: 0; max-width: none; border: 0; font-size: 11pt; }
+      .reg-back { display: none; }
+      .reg-wrap h2 { break-after: avoid; }
+      .reg-wrap tr, .reg-note { break-inside: avoid; }
+    }
   </style>
 </head>
 <body>
