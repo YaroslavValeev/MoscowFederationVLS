@@ -1,80 +1,95 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Положение · Чемпионат и Первенство Москвы 2027 · ФВЛС Москвы</title>
-  <meta name="description" content="Рабочая редакция положения Чемпионата и Первенства Москвы 26–27 июня 2027. Возможна модерация ближе к событию.">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    html, body { background: #edf4f8; color: #102940; }
-    .reg-wrap {
-      max-width: 49rem; margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem;
-      background: #fff; line-height: 1.6; overflow-wrap: anywhere;
-      border-top: 5px solid #08788a;
-    }
-    .reg-wrap h1 { font-size: clamp(1.55rem, 4vw, 2.1rem); line-height: 1.2; margin: 0 0 1.25rem; text-wrap: balance; }
-    .reg-note {
-      border: 1px solid #c8d7e7; background: #f3f7ff; padding: 0.9rem 1rem; border-radius: 12px;
-      margin: 0 0 1.5rem; color: #16273e;
-    }
-    .reg-wrap h2 { font-size: 1.2rem; line-height: 1.3; margin: 1.75rem 0 0.65rem; color: #075982; }
-    .reg-wrap table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; }
-    .reg-wrap th, .reg-wrap td { text-align: left; vertical-align: top; padding: 0.45rem 0.5rem; border-bottom: 1px solid #dce6ef; }
-    .reg-wrap ul { margin: 0.4rem 0 1rem; padding-left: 1.2rem; }
-    .reg-wrap th { width: 30%; }
-    .reg-wrap li + li { margin-top: 0.5rem; }
-    .reg-back { display: inline-block; margin-bottom: 1.25rem; color: #075982; text-decoration: underline; text-underline-offset: 0.22em; }
-    .reg-back:focus-visible { outline: 3px solid #075982; outline-offset: 4px; }
-    @media (max-width: 35rem) {
-      .reg-wrap { padding-top: 1rem; }
-      .reg-wrap tr { display: block; border-bottom: 1px solid #dce6ef; padding: 0.6rem 0; }
-      .reg-wrap th, .reg-wrap td { display: block; width: auto; padding: 0; border: 0; }
-    }
-    @media print {
-      html, body { background: #fff; }
-      .reg-wrap { padding: 0; max-width: none; border: 0; font-size: 11pt; }
-      .reg-back { display: none; }
-      .reg-wrap h2 { break-after: avoid; }
-      .reg-wrap tr, .reg-note { break-inside: avoid; }
-    }
-  </style>
-</head>
-<body>
-  <main class="reg-wrap">
-    <a class="reg-back" href="/">← На главную</a>
-    <h1>Положение · Чемпионат и Первенство Москвы</h1>
-    <p class="reg-note"><strong>Рабочая редакция</strong> от 09.12.2026. Возможна модерация и уточнение формулировок ближе к событию. Основные параметры (даты, место, дисциплины) сохраняются.</p>
-
-    <h2>1. Общие сведения</h2>
-    <table>
-      <tbody>
-        <tr><th>Мероприятие</th><td>Чемпионат и Первенство Москвы</td></tr>
-        <tr><th>Даты</th><td>26–27 июня 2027</td></tr>
-        <tr><th>Место</th><td>Аксаково, Московская область · Loaded р. Уча</td></tr>
-        <tr><th>Организатор</th><td>Федерация воднолыжного спорта Москвы</td></tr>
-        <tr><th>Дисциплины</th><td>вейкборд (катер), вейксерф, вейкским</td></tr>
-        <tr><th>Итоги</th><td>утверждает уполномоченное лицо ФВЛС Москвы</td></tr>
-      </tbody>
-    </table>
-
-    <h2>2. Возрастные группы</h2>
-    <ul>
-      <li><strong>Чемпионат</strong> — взрослые; точные границы возрастов уточняются ближе к событию.</li>
-      <li><strong>Первенство</strong> — юноши и юниоры; точные границы уточняются ближе к событию.</li>
-    </ul>
-
-    <h2>3. Допуск и заявка</h2>
-    <p>Состав документов, сроки подачи и квоты публикуются дополнительно и могут быть уточнены ближе к событию.</p>
-
-    <h2>4. Судейство и программа</h2>
-    <p>Состав судейской коллегии и программа по дисциплинам — отдельным приложением; возможна модерация ближе к событию.</p>
-
-    <h2>5. Медицина и страхование</h2>
-    <p>Требования публикуются без персональных данных участников в открытых приложениях на сайте.</p>
-
-    <h2>6. Площадка</h2>
-    <p>Публичная подпись: <strong>Аксаково · Loaded р. Уча</strong>. Карточка SpotMap подтверждена; штатная цифровая привязка события к объекту — после появления proposal API/UI SpotMap.</p>
-  </main>
-</body>
-</html>
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>М02 · Положение о чемпионате и первенстве Москвы 2027 · Проект</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light;background:#eaf1f5;color:#142e44;font:17px/1.53 "Segoe UI",Arial,sans-serif}
+body{margin:0}main{max-width:850px;margin:auto;background:white}
+article{padding:36px clamp(18px,5vw,58px);border-top:5px solid #096976}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.81em;font-weight:650;color:#31546c}
+header b{color:#09616a;letter-spacing:.07em}
+h1,.title{font-size:clamp(1.7rem,4vw,2.24rem);line-height:1.13;color:#102940;letter-spacing:-.02em;margin:.6em 0 .35em;text-wrap:balance}
+h2{font-size:1.23em;line-height:1.23;color:#095975;margin:1.2em 0 .45em}
+p{margin:.5em 0}strong{font-weight:700}
+.notice{background:#e8f6f5;border-left:4px solid #087378;padding:.7em 1em;margin:1em 0}
+.lead{font-size:1.05em;color:#34546a;margin:0 0 1em}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-size:.95em;margin:.85em 0}
+th,td{text-align:left;padding:.6em .7em;border-bottom:1px solid #c8d8df;vertical-align:top}
+thead th{color:white;background:#12384e;font-weight:600}
+tbody th{color:#12435c}
+tbody tr:nth-child(even){background:#f1f6f9}
+small{display:block;color:#38586b;font-size:.92em;font-weight:400}
+a{color:#075983;text-underline-offset:.18em}
+.sources{font-size:.87em;line-height:1.6}
+footer{border-top:1px solid #ccdce2;padding-top:.7em;margin-top:1.4em}
+@media screen{
+article + article{border-top:0;padding-top:0}
+article + article header,article footer{display:none}
+}
+@media screen and (max-width:570px){
+html{font-size:16px}article{padding-top:22px}
+.groups,.groups tbody,.groups tr,.groups th,.groups td{display:block}
+.groups thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+.groups tr{padding:.7em;border-bottom:1px solid #c8d8df}
+.groups th,.groups td{padding:.08em 0;border:none}
+.groups td:nth-child(2)::before{content:"Возраст — "}
+.groups td:nth-child(3)::before{content:"Год рождения — "}
+.ranks{font-size:.89em}.ranks th,.ranks td{padding:.55em .3em}
+}
+@page{size:A4;margin:0}
+@media print{
+html{font:11pt/1.31 Arial,sans-serif;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{max-width:none}article{break-after:page;padding:13mm 16mm 18mm;position:relative;min-height:296mm;border-top:2mm solid #096976}
+article:last-child{break-after:auto}
+h1,.title{font-size:23pt;margin:.58em 0 .32em}
+h2{margin:1em 0 .4em;font-size:14pt}
+p{margin:.45em 0}table{margin:.7em 0}td,th{padding:.48em .62em}
+footer{position:absolute;bottom:10mm;left:16mm;right:16mm}
+}
+</style></head>
+<body><main>
+<nav aria-label="Навигация" style="padding:1rem clamp(18px,5vw,58px) 0"><a href="/">← На главную</a></nav>
+<article>
+<header><b>ФВЛС МОСКВЫ &nbsp; / &nbsp; M02</b><span>Проект от 14 декабря 2026 года</span></header>
+<h1>Положение о чемпионате и первенстве Москвы по воднолыжному спорту</h1>
+<p class="lead">26–27 июня 2027 года · Аксаково, Московская область · Loaded, р. Уча</p>
+<p class="notice"><strong>На согласовании.</strong> Организатор ещё не утвердил эту редакцию. Она не открывает приём заявок и не подтверждает допуск к старту.</p>
+<h2>1. Организатор и программа</h2>
+<p>Федерация воднолыжного спорта Москвы проводит личные соревнования в трёх дисциплинах за катером. В программу входят вейкборд, вейксерф (длинная доска) и вейкским (короткая доска). По каждой дисциплине ведутся раздельные мужские и женские протоколы.</p>
+<h2>2. Возрастные группы и выбор зачёта</h2>
+<p>Возраст определяется на 31 декабря 2027 года. Из 2027 вычитают год рождения. Если день рождения приходится на период после старта, он учитывается в этом же году.</p>
+<table class="groups" aria-label="Возрастные границы для трёх дисциплин"><thead><tr><th>Группа</th><th>Возраст включительно</th><th>Год рождения</th></tr></thead><tbody>
+<tr><th scope="row">Открытая<small>Чемпионат, мужчины и женщины</small></th><td>От 11 лет</td><td>2016 и ранее</td></tr>
+<tr><th scope="row">Мастерс (О30)<small>Дополнительный зачёт</small></th><td>От 30 лет</td><td>1997 и ранее</td></tr>
+<tr><th scope="row">Ветеранс (О40)<small>Дополнительный зачёт</small></th><td>От 40 лет</td><td>1987 и ранее</td></tr>
+</tbody></table>
+<p>Проект предусматривает О30 и О40 как отдельные дополнительные зачёты по образцу IWWF. Организатор должен согласовать их проведение вне официальных зачётов чемпионата и первенства. Верхней возрастной границы для трёх групп нет.</p>
+<p><strong>Один спортсмен выбирает одну подходящую группу</strong> для всех дисциплин в рамках одного соревнования. Например, спортсмен 1987 года рождения подходит по возрасту для всех трёх групп. Он указывает одну из них в заявке. Повторный старт в другой группе и перенос места между группами не предусмотрены.</p>
+<p><strong>Первенство Москвы.</strong> Юноши и девушки до 15 лет — 2013 года рождения и младше. Юниоры и юниорки до 19 лет — 2009 года рождения и младше. Нижний возраст допуска уточняется в утверждённой программе. Возраст для разряда указан в разделе 5.</p>
+<h2>3. Заявка и допуск</h2>
+<p>В заявке указывают дисциплины и выбранную группу. Комиссия проверяет возраст, право участия, медицинский допуск на весь срок соревнований, полис ОМС и оригинал договора страхования от несчастных случаев с покрытием воднолыжного спорта. Сроки подачи, квоты и полный перечень документов организатор объявит отдельно.</p>
+<footer><span>M02 &nbsp; / &nbsp; Проект для согласования</span><span>1 из 2</span></footer>
+</article>
+<article>
+<header><b>ФВЛС МОСКВЫ &nbsp; / &nbsp; M02</b><span>Проект от 14 декабря 2026 года</span></header>
+<h2 class="title">Результаты и спортивные разряды</h2>
+<h2>4. Судейство и подведение итогов</h2>
+<p>Организатор утверждает расписание заездов, порядок прохождения кругов и состав судейской коллегии отдельным приложением. Для каждой дисциплины назначаются судьи с соответствующей подготовкой. Секретарь фиксирует фактический состав бригады и замены по каждому заезду.</p>
+<p>Судейская коллегия определяет места по правилам дисциплины. Уполномоченное лицо ФВЛС Москвы утверждает итоги. Результаты О30 и О40 оформляются отдельно от официальных протоколов чемпионата и первенства.</p>
+<h2>5. Проверка требований ЕВСК по занятому месту</h2>
+<p>Таблица действует для трёх дисциплин при подтверждённом статусе чемпионата или первенства субъекта РФ. Для I–III разрядов на 31 декабря 2027 года спортсмену должно быть не менее 9 лет. Для Открытой группы сохраняется порог 11 лет.</p>
+<table class="ranks" aria-label="Места для предварительной проверки разрядов"><thead><tr><th>Официальный зачёт</th><th>I разряд</th><th>II разряд</th><th>III разряд</th></tr></thead><tbody>
+<tr><th scope="row">Чемпионат · Открытая</th><td>1–5</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">Первенство · до 19 лет</th><td>1–3</td><td>4–5</td><td>6–7</td></tr>
+<tr><th scope="row">Первенство · до 15 лет</th><td>1–2</td><td>3–4</td><td>5–6</td></tr>
+</tbody></table>
+<small>Прочерк означает, что для этого разряда в данной строке ЕВСК нет места. При ином статусе соревнования применяют соответствующую ему строку.</small>
+<p class="notice"><strong>Мастерс и Ветеранс.</strong> Приложение № 13 не предусматривает разряд по месту в О30 или О40. Если спортсмен в возрасте 30 лет и старше выбрал Открытую группу, учитывается только его место в официальном зачёте мужчин или женщин.</p>
+<p><strong>Судейские категории.</strong> Для I разряда нужны минимум два судьи не ниже первой категории и ещё один не ниже второй. Для II и III разрядов нужен минимум один судья не ниже первой категории и ещё два не ниже второй. Эти минимумы не определяют полный состав бригады.</p>
+<p><strong>Проверка протокола.</strong> Секретарь сверяет статус старта, дисциплину, пол, возраст, число выступивших, место и фактическое судейство. Если положение ограничивает участие членов сборных России или регионов, применяется снижение на один разряд по п. 39.2 Положения о ЕВСК. Спорные случаи передаются на рассмотрение. Баллы и место не гарантируют присвоения разряда. Решение принимает уполномоченный орган.</p>
+<h2>6. Основания и утверждение</h2>
+<p class="sources"><a href="https://fvls.mywavewake.ru/assets/documents/rules-808.pdf#page=17">Правила № 808 от 01.10.2025</a>, пп. 1.5, 4.2–4.4, таблица 2 · <a href="https://fvls.mywavewake.ru/assets/documents/evsk-waterski-299.pdf#page=7">Приказ № 299 от 09.04.2026</a>, приложение № 13, раздел 3, с. 196–198 · <a href="https://www.consultant.ru/document/cons_doc_LAW_502955/c08867a273c89bcc1de52afaeaecb6c852e922b9/">Положение о ЕВСК № 173</a>, пп. 22–25, 39, 40.2.<br>Для дополнительных групп — <a href="https://iwwf.sport/wp-content/uploads/2026/03/2026-IWWF-Wakeboard-Boat-Rules-FINAL.pdf#page=11">IWWF Wakeboard Boat 2026, § 2.4</a> и <a href="https://iwwf.sport/wp-content/uploads/2026/07/2026-OFFICIAL-IWWF-WAKESURF-RULES-FINAL.pdf#page=4">IWWF Wakesurf 2026, правило 4</a>.</p>
+<p class="sources">До утверждения и повторно перед стартом организатор сверяет действующие редакции правил, статус соревнований и условия проведения дополнительных зачётов.</p>
+<footer><span>M02 &nbsp; / &nbsp; Проект для согласования</span><span>2 из 2</span></footer>
+</article></main></body></html>
