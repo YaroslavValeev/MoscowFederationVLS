@@ -111,13 +111,14 @@
     ).join("");
 
     const watermark = (m.initials || surname.slice(0, 2)).toUpperCase();
-    const photoSrc = m.photo || "";
+    // A minor's picture requires an explicit recorded consent flag.
+    const photoSrc = m.minor && m.photo_consent !== true ? "" : (m.photo || "");
 
     return `<article class="pcard${isStaff ? " pcard--staff" : ""}" data-id="${escapeHtml(m.id)}" data-filter="${escapeHtml(isStaff ? "staff" : m.composition)}">
       <div class="pcard__media">
         ${badge}
         <span class="pcard__monogram" aria-hidden="true">${escapeHtml(m.initials || "?")}</span>
-        <img class="pcard__photo" src="${escapeHtml(photoSrc)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" hidden data-photo>
+        ${photoSrc ? `<img class="pcard__photo" src="${escapeHtml(photoSrc)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" hidden data-photo>` : ""}
         <span class="pcard__watermark" aria-hidden="true">${escapeHtml(watermark)}</span>
       </div>
       <div class="pcard__body">
