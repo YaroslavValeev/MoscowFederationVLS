@@ -134,7 +134,7 @@ function initCalendar() {
       detail: main.dataset.detail ?? '',
       kind: clean(event.item.querySelector('.event-kind')?.textContent ?? ''),
       date: time.getAttribute('aria-label') || clean(time.textContent),
-      href: main.querySelector('a')?.href ?? ''
+      href: event.item.dataset.cardHref || main.querySelector('a')?.href || ''
     };
   }
 
