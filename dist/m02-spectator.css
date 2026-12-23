@@ -1,0 +1,191 @@
+/* Зрительская карточка M02 — гостевая страница, без кабинета и медполей */
+
+.spectator-page {
+  background: #edf4f8;
+  color: #102940;
+  min-height: 100vh;
+}
+
+.spectator-page .site-header {
+  background: rgba(8, 26, 44, 0.92);
+}
+
+.spectator-wrap {
+  width: min(100% - 2rem, 46rem);
+  margin: 0 auto;
+  padding: 1.5rem 0 3.5rem;
+}
+
+.spectator-back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #075982;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.spectator-kicker {
+  margin: 0 0 0.4rem;
+  color: #075982;
+  font-size: 0.82rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.spectator-page h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.55rem, 5vw, 2.15rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.spectator-status {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: #fff4d6;
+  color: #6a4b00;
+  font-size: 0.9rem;
+  font-weight: 750;
+}
+
+.spectator-lead {
+  margin: 0 0 1.25rem;
+  line-height: 1.55;
+  color: #2c4660;
+}
+
+.spectator-card {
+  background: #fff;
+  border: 1px solid #d4e3ed;
+  border-top: 5px solid #08788a;
+  border-radius: 0 0 14px 14px;
+  padding: 1.1rem 1.15rem 1.25rem;
+  margin: 0 0 1rem;
+}
+
+.spectator-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  color: #075982;
+}
+
+.spectator-facts {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+}
+
+.spectator-facts div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.spectator-facts dt {
+  color: #5a7288;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+
+.spectator-facts dd {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.spectator-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.9rem 0 0;
+}
+
+.spectator-page .button {
+  --button-border: #118294;
+  --button-text: #102940;
+  --button-hover: #076575;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.45rem;
+  text-decoration: none;
+}
+
+.spectator-page .button-primary {
+  background: #08788a;
+  border-color: #08788a;
+  color: #fff;
+}
+
+.spectator-page .button-primary:hover,
+.spectator-page .button-primary:focus-visible {
+  background: #076575;
+  border-color: #076575;
+  color: #fff;
+}
+
+.spectator-note {
+  margin: 0.75rem 0 0;
+  color: #425870;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.spectator-sub form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.spectator-sub label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 650;
+}
+
+.spectator-sub input,
+.spectator-sub select {
+  min-height: 2.6rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #b7c9d6;
+  border-radius: 0.4rem;
+  background: #fff;
+}
+
+.spectator-sub-list {
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.spectator-sub-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.55rem 0;
+  border-top: 1px solid #e3edf3;
+}
+
+.spectator-msg {
+  margin: 0.7rem 0 0;
+  font-weight: 650;
+}
+
+.spectator-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.1rem;
+}
+
+.spectator-nav a {
+  color: #e8f4fb;
+}
+
+@media (max-width: 24.5rem) {
+  .spectator-wrap { width: min(100% - 1.25rem, 46rem); }
+  .spectator-actions .button { width: 100%; }
+  .spectator-sub-list li { flex-direction: column; align-items: stretch; }
+}

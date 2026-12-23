@@ -1,6 +1,6 @@
 # ФВЛС Москвы
 
-Статический сайт ФВЛС Москвы, подготовленный для `fvls.mywavewake.ru`. Содержимое `dist/` соответствует версии Sites 46 и коммиту `c9c03395c325359e680419171dafaeab6f55af99` исходного проекта. Состав сборной и резерв пока обозначены без персональных данных и фотографий.
+Статический сайт ФВЛС Москвы, подготовленный для `fvls.mywavewake.ru`. Содержимое `dist/` соответствует версии Sites 47 и коммиту `464f11f79248aaddbceec369d924cfaf57dc2742` исходного проекта. На странице сборной представлен состав за 2026 год; резерв ожидает публикации.
 
 ## Развёртывание на сервере
 
@@ -35,6 +35,7 @@ sudo python3 /opt/fvls-moskva/deploy/nginx_switch.py --rollback
 
 ```sh
 python3 -m unittest discover -s deploy/tests -v
+node --test deploy/tests/site-interactions.test.cjs
 docker compose up -d --build
 curl -fsSI http://127.0.0.1:18765/
 curl -fsSI http://127.0.0.1:18765/school

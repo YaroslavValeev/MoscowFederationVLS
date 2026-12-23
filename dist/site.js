@@ -115,8 +115,9 @@ function initCalendar() {
   const plan = calendar.querySelector('[data-calendar-plan]');
   const events = [...eventList.querySelectorAll('.event')].map(item => {
     const start = item.querySelector('time').dateTime;
-    return { item, start, end: item.dataset.eventEnd || start };
+    return { item, start, end: item.dataset.eventEnd || start, dated: item.dataset.datePrecision !== 'period' };
   });
+  const datedEvents = events.filter(event => event.dated);
   const detailDialog = document.querySelector('#event-detail');
   const canShowDetail = typeof detailDialog?.showModal === 'function';
   const clean = text => text.replace(/\s+/g, ' ').trim();
@@ -133,7 +134,7 @@ function initCalendar() {
       detail: main.dataset.detail ?? '',
       kind: clean(event.item.querySelector('.event-kind')?.textContent ?? ''),
       date: time.getAttribute('aria-label') || clean(time.textContent),
-      href: main.querySelector('a')?.href ?? ''
+      href: event.item.dataset.cardHref || main.querySelector('a')?.href || ''
     };
   }
 
@@ -203,7 +204,7 @@ function initCalendar() {
     if (tipButton === button) return;
     hideTip();
     const key = button.dataset.calendarDate;
-    const dayEvents = events
+    const dayEvents = datedEvents
       .filter(event => event.start <= key && event.end >= key)
       .sort((a, b) => span(a) - span(b));
     if (!dayEvents.length) return;
@@ -266,7 +267,7 @@ function initCalendar() {
     const end = selectedDay || dateKey(monthEnd);
     let count = 0;
     for (const event of events) {
-      event.item.hidden = event.start > end || event.end < start;
+      event.item.hidden = (selectedDay && !event.dated) || event.start > end || event.end < start;
       if (!event.item.hidden) count += 1;
     }
     eventList.hidden = count === 0;
@@ -304,7 +305,7 @@ function initCalendar() {
 
         const date = new Date(Date.UTC(year, index, number));
         const key = dateKey(date);
-        const count = events.filter(event => event.start <= key && event.end >= key).length;
+        const count = datedEvents.filter(event => event.start <= key && event.end >= key).length;
         const day = document.createElement(count ? 'button' : 'span');
         day.className = 'calendar-day';
         day.textContent = String(number);
@@ -324,15 +325,14 @@ function initCalendar() {
     const start = `${year}-01-01`;
     const end = `${year}-12-31`;
     const inSeason = events.filter(event => event.start <= end && event.end >= start);
-    // Открываем ближайший месяц с событиями (сегодня или начало сезона), а не месяц самого позднего окончания:
-    // годовые программы заканчиваются 31 декабря и иначе уводили календарь в декабрь.
+    const datedInSeason = inSeason.filter(event => event.dated);
+    // При выборе сезона сначала показываем ближайшее событие с конкретными датами.
     const today = dateKey(new Date());
-    const upcoming = inSeason
-      .filter(event => event.end >= today)
+    const upcoming = list => list.filter(event => event.end >= today)
       .map(event => [event.start, today, start].sort().at(-1))
-      .sort().at(0);
-    const latest = inSeason.map(event => event.end < end ? event.end : end).sort().at(-1);
-    const focus = upcoming && upcoming <= end ? upcoming : latest;
+      .filter(date => date <= end).sort().at(0);
+    const latest = list => list.map(event => event.end < end ? event.end : end).sort().at(-1);
+    const focus = upcoming(datedInSeason) || upcoming(inSeason) || latest(datedInSeason) || latest(inSeason);
     showMonth(year, focus ? Number(focus.slice(5, 7)) - 1 : 0);
   }
 

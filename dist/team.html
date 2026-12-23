@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081a2c">
-  <meta name="description" content="Сборная Москвы по воднолыжному спорту: основной состав, резерв и порядок отбора.">
+  <meta name="description" content="Сборная Москвы по воднолыжному спорту: спортсмены и тренеры 2026. Профили, рейтинги, дисциплины.">
   <link rel="icon" type="image/png" href="assets/mark.png">
-  <link rel="stylesheet" href="styles.css?v=38">
-  <link rel="stylesheet" href="team.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=43">
+  <link rel="stylesheet" href="team.css?v=7">
+  <script src="team.js?v=8" defer></script>
   <title>Сборная Москвы · ФВЛС Москвы</title>
 </head>
 <body class="team-page" id="top">
@@ -32,7 +33,12 @@
         <a class="team-back" href="index.html#athlete-path">← Путь спортсмена</a>
         <p class="team-eyebrow">ФЕДЕРАЦИЯ ВОДНОЛЫЖНОГО СПОРТА МОСКВЫ</p>
         <h1 id="team-title">Сборная <span>Москвы</span></h1>
-        <p>Спортсмены, представляющие город на соревнованиях по воднолыжному спорту.</p>
+        <p>Официальный состав 2026: спортсмены и тренерский штаб. Профили с фото, дисциплиной, рейтингом России / мира и ссылками на официальные карточки.</p>
+        <dl class="team-hero-stats" aria-label="Сводка состава">
+          <div><dt data-stat="athletes">—</dt><dd>спортсменов</dd></div>
+          <div><dt data-stat="coaches">—</dt><dd>тренеров</dd></div>
+          <div><dt>2026</dt><dd>сезон</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -40,25 +46,25 @@
       <div class="container">
         <div class="team-section-heading">
           <div>
-            <p class="team-kicker">КОМАНДА И РЕЗЕРВ</p>
-            <h2 id="roster-title">Состав сборной</h2>
+            <p class="team-kicker">СОСТАВ 2026</p>
+            <h2 id="roster-title">Профили сборной</h2>
           </div>
-          <p>Информация о спортсменах будет опубликована после подтверждения состава.</p>
+          <p>Основной, юниорский и юношеский составы плюс тренерский штаб. Резерв — отдельной публикацией.</p>
         </div>
-        <div class="team-roster-grid">
-          <article class="team-roster-card">
-            <span class="team-card-number">01</span>
-            <h3>Основной состав</h3>
-            <p>Имена, дисциплины, возрастные категории и фотографии спортсменов появятся здесь после подтверждения.</p>
-            <span class="team-status">Состав уточняется</span>
-          </article>
-          <article class="team-roster-card">
-            <span class="team-card-number">02</span>
-            <h3>Резерв</h3>
-            <p>Предусмотрим по одному спортсмену резерва для каждой подтверждённой дисциплины, возрастной и половой группы.</p>
-            <span class="team-status">Состав уточняется</span>
-          </article>
+
+        <div class="team-filters" role="tablist" aria-label="Фильтр состава" data-team-filters></div>
+        <p class="team-count" data-team-count hidden></p>
+        <div class="team-grid" data-team-grid aria-live="polite">
+          <p class="team-loading">Загрузка состава…</p>
         </div>
+
+        <article class="team-reserve-card">
+          <span class="team-card-number">Резерв</span>
+          <h3>Резервный состав</h3>
+          <p>Публикация резерва — отдельным шагом. Сейчас на странице только подтверждённые основной, юниорский, юношеский составы и тренерский штаб.</p>
+          <span class="team-status">Позже</span>
+        </article>
+
         <div class="team-info">
           <div>
             <h3>Как попасть в сборную</h3>
@@ -69,6 +75,10 @@
             <h3>Документы</h3>
             <p>Порядок формирования и обеспечения спортивных сборных команд города Москвы.</p>
             <a class="team-link" href="assets/documents/moscow-team-146.pdf#page=2">Положение о сборных Москвы · PDF</a>
+          </div>
+          <div>
+            <h3>Фото и рейтинги</h3>
+            <p>Свежие результаты 2024–2026, рейтинги WakeBase/IWWF где есть. Фото взрослых — из официальных и публичных источников; у несовершеннолетних без согласия фото скрыты.</p>
           </div>
         </div>
       </div>

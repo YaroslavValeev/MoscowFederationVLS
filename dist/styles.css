@@ -1916,6 +1916,8 @@ span.calendar-day { color: #c7dce9; }
 
 .event-date b { font-size: 1.45rem; line-height: 1; letter-spacing: -.06em; }
 .event-date span { font-size: .875rem; line-height: 1; font-weight: 750; }
+.event-date--period { padding: .4rem; }
+.event-date--period b { font-size: .85rem; line-height: 1.15; letter-spacing: 0; }
 
 .event-main h3 { font-size: clamp(1rem, 1.55vw, 1.22rem); line-height: 1.3; font-weight: 800; }
 .event-main a { text-decoration: underline; text-underline-offset: .18em; }
