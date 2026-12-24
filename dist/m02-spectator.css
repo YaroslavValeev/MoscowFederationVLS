@@ -184,6 +184,17 @@
   color: #e8f4fb;
 }
 
+.spectator-article p,
+.spectator-article li {
+  line-height: 1.55;
+  color: #2c4660;
+}
+
+.spectator-article ul {
+  margin: 0.4rem 0 0.9rem;
+  padding-left: 1.2rem;
+}
+
 @media (max-width: 24.5rem) {
   .spectator-wrap { width: min(100% - 1.25rem, 46rem); }
   .spectator-actions .button { width: 100%; }
