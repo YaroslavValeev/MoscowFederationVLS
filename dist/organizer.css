@@ -2,6 +2,9 @@
 
 .organizer-page {
   --org-glow: rgba(114, 221, 247, 0.14);
+  --button-border: #63d3e3;
+  --button-text: #e5f5fb;
+  --button-hover: #aff1fc;
   background:
     radial-gradient(1200px 480px at 12% -10%, rgba(28, 154, 214, 0.22), transparent 60%),
     radial-gradient(900px 420px at 88% 8%, rgba(7, 89, 130, 0.35), transparent 55%),
@@ -106,6 +109,34 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
+}
+
+.organizer-page .button,
+.organizer-page .button-primary {
+  color: #e5f5fb;
+  border-color: #63d3e3;
+  background: rgba(8, 26, 44, 0.45);
+  text-decoration: none;
+}
+
+.organizer-page .button-primary {
+  background: #08788a;
+  border-color: #72ddf7;
+  color: #ffffff;
+}
+
+.organizer-page .button:hover,
+.organizer-page .button:focus-visible {
+  color: #061422;
+  border-color: #aff1fc;
+  background: #72ddf7;
+}
+
+.organizer-page .button-primary:hover,
+.organizer-page .button-primary:focus-visible {
+  color: #ffffff;
+  border-color: #aff1fc;
+  background: #076575;
 }
 
 .org-section {
