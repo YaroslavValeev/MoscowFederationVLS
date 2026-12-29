@@ -26,7 +26,7 @@ Optional existing Playwright + browser installation only, no new deps in this wo
 ```sh
 python docs/mobile-redesign/check_preview.py --chromium /path/to/installed/chromium --output /absolute/path/evidence
 ```
-The runner freezes date, blocks external requests, checks actual clicks, captures pairs at 360×800, 390×844, 430×932, 1280×800, reports horizontal overflow, compares business results and tests synthetic email input without submitting. Existing photos hosted externally will remain unavailable during this offline run. Runner is prepared, not yet executed successfully on the source computer.
+The runner freezes date, blocks external requests, checks actual clicks, captures pairs at 360×800, 390×844, 430×932, 1280×800, reports horizontal overflow, compares business results and tests synthetic email input without submitting. Existing photos hosted externally will remain unavailable during this offline run. The first cloud run was blocked by browser absence; Windows Edge verification subsequently completed using a compatible bounded runner. See QA-REPORT.md for current results and exact limitations.
 
 ## Source handoff
 After finding editable Sites source, apply equivalent declarations LAST to that project's own styles (only mobile breakpoint ≤767 px), maintain page scopes and existing component classes. Do not replace or publish dist by hand. Compare current GitHub calendar and M02 additions to Sites original before building. The source must stay authoritative for future exports and retain M02's post-v47 changes. User approval required for merging, release creation or production publication. 
@@ -37,7 +37,11 @@ After finding editable Sites source, apply equivalent declarations LAST to that 
 - `python -m unittest discover -s deploy/tests -v`: **13 PASS** (existing tests).
 - `node --test deploy/tests/site-interactions.test.cjs`: **2 PASS** (calendar separates dated events from plans; minor photo consent remains mandatory).
 - Python runner and server syntax checks, referenced original assets, CSS brace balance: PASS.
-- Browser comparison: **NOT RUN**. Cloud Playwright package exists, but OS Chromium binary absent behind the installed wrapper (`/usr/lib/chromium/chromium: not found`). Cloud local preview server starts but separate browser reports connection refused. Desktop connection retried twice; PowerShell returns no output, so editable local source and installed browser are unconfirmed. No screenshot faked. No package installed. 
-- 44×44 touch coverage, exact WCAG contrasts over real photo, zoom 200%, keyboard, visual overflow at all four sizes, full behavior equivalence after injection: **NOT VERIFIED**. Use provided runner and visual inspection on a working local browser; fix findings before acceptance.
+- Initial cloud browser comparison (superseded by Windows QA in QA-REPORT.md): **NOT RUN**. Cloud Playwright package exists, but OS Chromium binary absent behind the installed wrapper (`/usr/lib/chromium/chromium: not found`). Cloud local preview server starts but separate browser reports connection refused. Desktop connection retried twice; PowerShell returns no output, so editable local source and installed browser are unconfirmed. No screenshot faked. No package installed. 
+- Initial cloud status (superseded): touch coverage, zoom and visual overflow NOT VERIFIED in cloud. Use provided runner and visual inspection on a working local browser; fix findings before acceptance.
 - Media standalone: **not confirmed**; only existing news and M02 articles treated.
 - Production/staging: **NOT TOUCHED**.
+
+
+## Windows Edge update
+See QA-REPORT.md: final mobile smoke checks passed at 360, 390, 430 in 100% and 200% text size; 1280 desktop unchanged by mobile breakpoint. The overlay remains a local mockup and is not deployed.

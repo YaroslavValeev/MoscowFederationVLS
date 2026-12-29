@@ -16,12 +16,12 @@ def run_page(p, after, origin, shot, size):
     p.route('**/*', lambda r: r.continue_() if r.request.url.startswith(origin) else r.abort())
     p.on('pageerror', lambda e: errors.append(str(e)))
     # Freeze browser Date for identical calendar month and public data in both versions.
-    p.clock.install(time=datetime.datetime(2026,12,29,10,tzinfo=datetime.timezone.utc))
+    p.add_init_script("""(() => { const NativeDate = Date; const fixed = NativeDate.parse('2026-12-29T10:00:00Z'); class TestDate extends NativeDate { constructor(...args) { super(...(args.length ? args : [fixed])); } static now() { return fixed; } } globalThis.Date = TestDate; })();""")
     p.goto(origin+'/index.html', wait_until='domcontentloaded')
     if after:
         # Served stylesheet path relative to dist; rewrite only its two asset URLs for this in-browser injection.
         p.add_style_tag(content=OVERLAY.read_text().replace('url("assets/',f'url("{origin}/assets/'))
-    p.evaluate("document.fonts.ready")
+    p.evaluate("""async (href)=>{await document.fonts.ready; if(href){const img=new Image();img.src=href;try{await img.decode()}catch(e){}}}""",origin+"/assets/slalom-mobile.webp" if after else None)
     p.screenshot(path=str(shot/'home.png'),animations='disabled')
     def widths():
         return p.evaluate("""() => ({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth})""")

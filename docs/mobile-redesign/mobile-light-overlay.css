@@ -11,7 +11,7 @@
     --fv-teal: #116C72;
     --fv-accent: #35C0CD;
     --fv-shadow: 0 4px 18px rgb(23 43 64 / 7%);
-    --gutter: 1rem;
+    --gutter: 16px;
   }
 
   /* 01: Shared public header and first impression. */
@@ -44,7 +44,7 @@
   .hero-copy {
     margin-inline: calc(-1 * var(--gutter));
     padding: 1.5rem 1rem 2.75rem;
-    background: linear-gradient(90deg, rgb(12 29 46 / 87%), rgb(12 29 46 / 66%)), url("assets/slalom-mobile.webp") center / cover;
+    background: linear-gradient(90deg, rgb(12 29 46 / 87%), rgb(12 29 46 / 66%)), url("assets/slalom-mobile.webp") center 22% / cover;
     color: var(--fv-white);
   }
   .hero .hero-eyebrow { color: #E7F7F9; font-size: .79rem; line-height: 1.45; margin-bottom: .875rem; letter-spacing: .04em; }
@@ -91,6 +91,8 @@
   #disciplines .discipline-card:is(:hover, :focus-visible, :target) { background: #F2F8F8; border-color: var(--fv-teal); }
   #disciplines :is(.discipline-copy > span, .discipline-register-content, .discipline-register-content p) { color: var(--fv-muted); }
   #disciplines :is(.discipline-card strong, .discipline-copy > span > strong, .discipline-register-content h3) { color: var(--fv-navy); }
+  #disciplines .discipline-icon { filter: brightness(.47) saturate(1.2); }
+  #disciplines .discipline-document::before { filter: brightness(0) saturate(100%); }
   #disciplines .discipline-document { top: .5rem; right: .5rem; border-radius: 12px; border-color: var(--fv-line); color: var(--fv-navy); background: var(--fv-soft); }
   #disciplines .discipline-document:focus-visible, .discipline-register > summary:focus-visible { outline-color: var(--fv-teal); }
   #disciplines .discipline-register { border-color: var(--fv-line); border-radius: 16px; background: var(--fv-white); }
@@ -238,6 +240,25 @@
   .spectator-sub :is(input,select) { min-height: 44px; min-width: 0; max-width: 100%; font-size: 1rem; }
   .spectator-article p + p { margin-top: .75rem; }
 
+  /* Reflow at enlarged text: bounded intrinsic widths, do not clip content. */
+  .brand { min-width: 0; max-width: 100%; flex: 0 1 auto; white-space: normal; }
+  .brand img { max-width: 44px; max-height: 44px; object-fit: contain; }
+  .brand span { min-width: 0; overflow-wrap: anywhere; }
+  .school-app-previews, .school-app-sessions { grid-template-columns: repeat(auto-fit, minmax(min(100%,9rem),1fr)); }
+  :is(.school-app-preview,.school-app-sessions li,.school-app-sessions li strong,.school-app-sessions li span,.school-app-screen-brand) { min-width: 0; overflow-wrap: anywhere; }
+  .athlete-path :is(strong,span,p,li,summary,button,a) { min-width: 0; overflow-wrap: anywhere; }
+  :is(.hero h1,.section-heading h2,.trial-inner h2,.discipline-heading) { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+  .school-app-brand { min-width: 0; flex-wrap: wrap; }
+  .school-app-brand h4 { min-width: 0; overflow-wrap: anywhere; }
+  :is(.athlete-ranks-toggle,.athlete-step-toggle,.athlete-disclosure-toggle,.athlete-sub-toggle) { min-width: 0; gap: 8px; }
+  .athlete-ranks-toggle { padding: 12px; }
+  :is(.athlete-ranks-toggle .athlete-branch-title,.athlete-step-toggle strong,.athlete-sub-toggle h5) { min-width: 0; overflow-wrap: anywhere; }
+  :is(.athlete-ranks-toggle .athlete-branch-title img,.athlete-step-toggle img) { width: 32px; height: 32px; flex: none; }
+  :is(.athlete-step,.athlete-step-content,.athlete-step-content .button) { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .section-calendar .event-categories { grid-template-columns: minmax(0,1fr); }
+  .section-calendar :is(.event-categories li,.event-categories strong,.event-categories span) { min-width: 0; overflow-wrap: anywhere; }
+  /* Existing script keeps tooltip's top offset; fixed mobile side insets avoid stale inline x at zoom. */
+  .section-calendar .calendar-tooltip { left: 4px !important; right: 4px; width: auto; max-width: calc(100% - 8px); overflow-wrap: anywhere; }
   /* Let user text scale / long labels flow rather than clipping. */
   :is(.event-main, .pcard__body, .spectator-card, .news-item, .discipline-card) { overflow-wrap: anywhere; }
   @media (max-width: 360px) {
