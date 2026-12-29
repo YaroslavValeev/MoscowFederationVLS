@@ -1,0 +1,268 @@
+/* Local visual prototype for Sites v47 export; apply AFTER existing styles.
+   Desktop untouched. All controls, content and handlers remain in the original HTML/JS. */
+@media (max-width: 767px) {
+  :root {
+    --fv-warm: #FAF7F2;
+    --fv-white: #fff;
+    --fv-navy: #172B40;
+    --fv-muted: #485C6B;
+    --fv-line: #D9DFE1;
+    --fv-soft: #F2EAE0;
+    --fv-teal: #116C72;
+    --fv-accent: #35C0CD;
+    --fv-shadow: 0 4px 18px rgb(23 43 64 / 7%);
+    --gutter: 16px;
+  }
+
+  /* 01: Shared public header and first impression. */
+  .site-header,
+  .spectator-page .site-header {
+    color: var(--fv-navy);
+    background: var(--fv-white);
+    border-bottom: 1px solid var(--fv-line);
+    --button-border: var(--fv-navy);
+    --button-text: var(--fv-navy);
+    --button-hover: var(--fv-teal);
+  }
+  .brand { min-height: 44px; }
+  .site-header .brand strong { color: var(--fv-teal); }
+  .site-header :is(.main-nav, .team-nav, .spectator-nav) a:not(.button) {
+    color: var(--fv-navy);
+    white-space: normal;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .site-header .main-nav.is-collapsible { background: var(--fv-white); border-color: var(--fv-line); box-shadow: var(--fv-shadow); }
+  .site-header :focus-visible,
+  .section-calendar :focus-visible,
+  .team-page :focus-visible,
+  .spectator-page :focus-visible { outline-color: var(--fv-teal); }
+
+  .hero { background: var(--fv-warm); color: var(--fv-navy); }
+  .hero-inner { padding: 0 0 1.5rem; gap: 0; }
+  .hero-copy {
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 1.5rem 1rem 2.75rem;
+    background: linear-gradient(90deg, rgb(12 29 46 / 87%), rgb(12 29 46 / 66%)), url("assets/slalom-mobile.webp") center 22% / cover;
+    color: var(--fv-white);
+  }
+  .hero .hero-eyebrow { color: #E7F7F9; font-size: .79rem; line-height: 1.45; margin-bottom: .875rem; letter-spacing: .04em; }
+  .hero-eyebrow::before { background: var(--fv-accent); }
+  .hero h1 { font-size: clamp(1.75rem, 7.4vw, 2rem); line-height: 1.14; letter-spacing: -.035em; }
+  .hero h1 span { color: inherit; }
+  .hero-intro { font-size: 1rem; font-weight: 600; color: #fff; line-height: 1.55; margin-top: .75rem; }
+  .hero-actions { margin-top: 1rem; }
+  .hero-actions .button {
+    min-height: 48px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    background: var(--fv-navy);
+    color: var(--fv-white);
+    font-size: .95rem;
+  }
+  .hero-actions .button:hover,
+  .hero-actions .button:focus-visible { background: #28465F; color: var(--fv-white); }
+  #disciplines {
+    position: relative;
+    margin: -1.5rem calc(-1 * var(--gutter)) 0;
+    padding: 1.5rem var(--gutter);
+    border-radius: 28px 28px 0 0;
+    background: var(--fv-warm);
+  }
+  .discipline-title-row { text-align: start; margin-bottom: .875rem; }
+  .discipline-heading { font-size: clamp(1.5rem, 6.5vw, 1.75rem); line-height: 1.25; letter-spacing: -.035em; }
+  #disciplines .discipline-grid,
+  #disciplines .discipline-extra-grid { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  #disciplines :is(.discipline-adaptive, .discipline-wide) { grid-column: auto; }
+  #disciplines .discipline-card {
+    background: var(--fv-white);
+    color: var(--fv-navy);
+    border: 1px solid var(--fv-line);
+    border-radius: 16px;
+    min-height: 60px;
+    padding: .75rem 3.75rem .75rem .75rem;
+    flex-direction: row;
+    align-items: center;
+    gap: .75rem;
+    box-shadow: var(--fv-shadow);
+    min-width: 0;
+  }
+  #disciplines .discipline-card:is(:hover, :focus-visible, :target) { background: #F2F8F8; border-color: var(--fv-teal); }
+  #disciplines :is(.discipline-copy > span, .discipline-register-content, .discipline-register-content p) { color: var(--fv-muted); }
+  #disciplines :is(.discipline-card strong, .discipline-copy > span > strong, .discipline-register-content h3) { color: var(--fv-navy); }
+  #disciplines .discipline-icon { filter: brightness(.47) saturate(1.2); }
+  #disciplines .discipline-document::before { filter: brightness(0) saturate(100%); }
+  #disciplines .discipline-document { top: .5rem; right: .5rem; border-radius: 12px; border-color: var(--fv-line); color: var(--fv-navy); background: var(--fv-soft); }
+  #disciplines .discipline-document:focus-visible, .discipline-register > summary:focus-visible { outline-color: var(--fv-teal); }
+  #disciplines .discipline-register { border-color: var(--fv-line); border-radius: 16px; background: var(--fv-white); }
+  #disciplines .discipline-register > summary { color: var(--fv-navy); min-height: 44px; }
+  #disciplines .discipline-register > summary::after { color: var(--fv-teal); }
+  #disciplines .discipline-extras { border-color: var(--fv-line); }
+
+  /* 02: Existing calendar only. Date semantics, source links and order untouched. */
+  .section-calendar {
+    color: var(--fv-navy);
+    background: var(--fv-warm);
+    padding-block: 2rem;
+    --button-border: var(--fv-navy);
+    --button-text: var(--fv-navy);
+    --button-hover: var(--fv-teal);
+  }
+  .section-calendar .calendar-layout { grid-template-columns: minmax(0,1fr); grid-template-areas: "heading" "widget" "schedule" "actions"; gap: 1rem; }
+  .section-calendar .section-heading h2,
+  .section-news .section-heading h2 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.04em; }
+  .section-calendar .section-heading > p { font-size: 1rem; color: var(--fv-muted); line-height: 1.55; }
+  .section-calendar .calendar-widget { width: 100%; min-width: 0; }
+  .section-calendar .season-controls .chip {
+    min-height: 44px; padding: .5rem .8rem; font-size: .88rem; border: 1px solid var(--fv-line);
+    border-radius: 999px; background: var(--fv-white);
+  }
+  .section-calendar .season-controls .chip[aria-pressed="true"] { border: 2px solid var(--fv-navy); font-weight: 800; text-decoration: none; background: var(--fv-soft); color: var(--fv-navy); }
+  .section-calendar :is(.calendar-month, .calendar-disclosure, .calendar-plan) { background: var(--fv-white); border-color: var(--fv-line); border-radius: 16px; box-shadow: var(--fv-shadow); }
+  .section-calendar .calendar-month { padding: .25rem; }
+  .section-calendar .calendar-month-nav { grid-template-columns: 44px minmax(0,1fr) 44px; margin-bottom: .5rem; gap: .25rem; }
+  .section-calendar .calendar-month-nav button { min-height: 44px; min-width: 44px; border-radius: 10px; }
+  .section-calendar .calendar-month-nav h3 { font-size: 1rem; }
+  .section-calendar .calendar-grid { border-spacing: 0; }
+  .section-calendar .calendar-grid th { color: var(--fv-muted); }
+  .section-calendar .calendar-day { min-height: 44px; font-size: .875rem; line-height: 1.15; border-radius: 8px; }
+  .section-calendar span.calendar-day { color: var(--fv-muted); }
+  .section-calendar .calendar-day[data-calendar-date] { color: var(--fv-teal); }
+  .section-calendar .calendar-day[aria-pressed="true"] { color: var(--fv-navy); background: var(--fv-soft); outline: 2px solid var(--fv-navy); outline-offset: -2px; font-weight: 800; }
+  .section-calendar :is(.calendar-empty, .calendar-actions p, [data-calendar-count]) { color: var(--fv-muted); }
+  .section-calendar :is(.text-link, .event-main a:hover) { color: var(--fv-teal); }
+  .section-calendar .calendar-disclosure { padding: .5rem .75rem; }
+  .section-calendar .calendar-disclosure-toggle { min-height: 44px; display: flex; align-items: center; }
+  .section-calendar .calendar-disclosure-toggle::after { color: var(--fv-teal); }
+  .section-calendar .event-list { gap: .5rem; }
+  .section-calendar .event {
+    display: grid;
+    grid-template-columns: 64px minmax(0,1fr);
+    align-items: start;
+    gap: .5rem .75rem;
+    padding: .75rem;
+    background: var(--fv-white);
+    border: 1px solid var(--fv-line);
+    border-radius: 16px;
+    min-width: 0;
+  }
+  .section-calendar .event-date { min-width: 0; min-height: 64px; padding: .35rem; background: var(--fv-soft); color: var(--fv-navy); border-radius: 12px; font-variant-numeric: tabular-nums; }
+  .section-calendar .event-date b { font-size: 1.35rem; }
+  .section-calendar .event-date--period b { font-size: .84rem; line-height: 1.2; }
+  .section-calendar .event-date span { font-size: .79rem; line-height: 1.2; }
+  .section-calendar .event-main { min-width: 0; overflow-wrap: anywhere; }
+  .section-calendar .event-main h3 { font-size: 1rem; line-height: 1.4; }
+  .section-calendar .event-main p { color: var(--fv-muted); font-size: .9rem; line-height: 1.5; }
+  .section-calendar .event-main p.event-age { color: var(--fv-navy); }
+  .section-calendar .event-kind {
+    display: block; grid-column: 2; justify-self: start; margin: 0;
+    color: var(--fv-navy); border-color: var(--fv-line); background: #F2F7F7; border-radius: 999px;
+    font-size: .78rem; max-width: 100%; overflow-wrap: anywhere;
+  }
+  .section-calendar .event-more { grid-column: 1/-1; justify-content: center; width: 100%; margin: 0; min-height: 44px; color: var(--fv-navy); border-color: var(--fv-navy); border-radius: 999px; }
+  .section-calendar .event-more:is(:hover, :focus-visible) { background: var(--fv-soft); }
+  .section-calendar :is(.calendar-tooltip, .event-categories li) { background: var(--fv-white); color: var(--fv-navy); border-color: var(--fv-line); }
+  .section-calendar .calendar-tooltip { box-shadow: var(--fv-shadow); }
+  .section-calendar :is(.calendar-tooltip strong, .calendar-tooltip small, .calendar-tooltip span, .calendar-tooltip-more, .calendar-tooltip .calendar-tooltip-age, .event-categories span) { color: var(--fv-muted); }
+  .section-calendar .calendar-tooltip-item + .calendar-tooltip-item { border-color: var(--fv-line); }
+
+  /* 01: Confirmed roster. No changes to name/photo permission, filters, order or data. */
+  .team-page { background: var(--fv-warm); color: var(--fv-navy); }
+  .team-page .team-nav { gap: .2rem .65rem; }
+  .team-page .team-hero { background: var(--fv-navy); padding: 1.5rem 0 2rem; }
+  .team-page .team-hero::after { background: none; }
+  .team-page .team-back { color: #fff; min-height: 44px; display: inline-flex; align-items: center; margin-bottom: .5rem; }
+  .team-page .team-eyebrow { color: #E8F6F8; font-size: .79rem; }
+  .team-page .team-hero h1 { font-size: 2rem; line-height: 1.12; margin: .5rem 0 .75rem; }
+  .team-page .team-hero h1 span { color: #fff; }
+  .team-page .team-hero-inner > p { color: #F6FBFC; font-size: 1rem; }
+  .team-page .team-hero-stats { margin: 1rem 0 0; gap: .75rem 1rem; }
+  .team-page .team-hero-stats dd { color: #D8E6EA; }
+  .team-page .team-section { position: relative; margin-top: -1rem; background: var(--fv-warm); border-radius: 24px 24px 0 0; padding-top: 1.5rem; }
+  .team-page .team-section-heading h2 { font-size: 1.75rem; }
+  .team-page :is(.team-kicker, .team-link, .team-status) { color: var(--fv-teal); }
+  .team-page :is(.team-section-heading > p, .team-count, .team-reserve-card p, .team-info p) { color: var(--fv-muted); font-size: 1rem; }
+  .team-page .team-filter { min-height: 44px; padding: .45rem .75rem; border-color: var(--fv-line); color: var(--fv-navy); background: #fff; }
+  .team-page .team-filter.is-active { border: 2px solid var(--fv-navy); box-shadow: none; color: var(--fv-navy); background: var(--fv-soft); }
+  .team-page .team-grid { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .team-page .pcard { padding: .5rem; border: 1px solid var(--fv-line); border-radius: 20px; background: var(--fv-white); color: var(--fv-navy); box-shadow: var(--fv-shadow); }
+  .team-page .pcard:hover { transform: none; box-shadow: var(--fv-shadow); }
+  .team-page .pcard__media { aspect-ratio: 4/3; border-radius: 14px; background: #E9EBE8; }
+  .team-page .pcard__photo { object-fit: contain; object-position: center; }
+  .team-page .pcard__badge { max-width: calc(100% - 1.5rem); overflow-wrap: anywhere; background: #fff; color: var(--fv-navy); border: 1px solid var(--fv-line); border-radius: 999px; }
+  .team-page .pcard__monogram { color: #738692; }
+  .team-page .pcard__watermark { color: #172B401F; }
+  .team-page .pcard__body { margin-top: -.75rem; border-radius: 16px 16px 0 0; background: var(--fv-white); padding: .9rem .75rem .75rem; }
+  .team-page .pcard__surname { font-size: 1.3rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .team-page .pcard__given { font-size: .95rem; color: var(--fv-muted); overflow-wrap: anywhere; }
+  .team-page .pcard__chip { background: #F2F5F2; color: var(--fv-navy); font-size: .78rem; }
+  .team-page .pcard__chip--rank { background: var(--fv-soft); }
+  .team-page :is(.pcard__result, .pcard__tenure, .pcard__rank-label, .pcard__rank-season, .pcard__rank-value.is-empty) { color: var(--fv-muted); }
+  .team-page .pcard__rank { background: #F5F6F4; border-color: var(--fv-line); min-width: 0; align-items: start; }
+  .team-page .pcard__rank-icon { color: var(--fv-teal) !important; }
+  .team-page .pcard__rank-value { color: var(--fv-navy); overflow-wrap: anywhere; }
+  .team-page .pcard__rank-label { font-size: .72rem; }
+  .team-page .pcard__rank-season { font-size: .66rem; }
+  .team-page .pcard__social { flex-wrap: wrap; }
+  .team-page .pcard__social a, .team-page .pcard__social span { width: 44px; height: 44px; background: #F2F5F2; border-radius: 12px; color: var(--fv-navy); }
+  .team-page .pcard__social a:hover { background: var(--fv-soft); color: var(--fv-navy); }
+  .team-page .team-reserve-card { border-color: var(--fv-line); background: #fff; border-radius: 16px; }
+
+  /* 08: Existing news and M02 spectator materials. No additional media product or player. */
+  .section-news { background: var(--fv-warm); padding-block: 2rem; }
+  .news-feature { display: grid; min-height: 0; background: var(--fv-white); color: var(--fv-navy); border: 1px solid var(--fv-line); box-shadow: var(--fv-shadow); border-radius: 20px; padding: .5rem; }
+  .news-feature::before { position: relative; z-index: auto; inset: auto; display: block; min-height: 170px; border-radius: 14px; background: url("assets/cup-water.webp") center 59% / cover; }
+  .news-feature-inner { position: relative; z-index: 1; margin-top: -.75rem; padding: 1rem .75rem; border-radius: 16px 16px 0 0; background: #fff; }
+  .news-feature .news-meta, .news-meta { color: var(--fv-teal); font-size: .875rem; }
+  .news-feature h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -.035em; }
+  .news-feature h3 + p { color: var(--fv-muted); }
+  .news-feature :is(.text-link, h3 a:hover) { color: var(--fv-teal); }
+  .news-feature :focus-visible { outline-color: var(--fv-teal); }
+  .news-list { border-radius: 16px; background: #fff; border-color: var(--fv-line); box-shadow: var(--fv-shadow); }
+  .news-item h3 { overflow-wrap: anywhere; }
+  .spectator-page { background: var(--fv-warm); color: var(--fv-navy); }
+  .spectator-page .header-inner { gap: .25rem; padding-block: .5rem; }
+  .spectator-page .spectator-nav { gap: .25rem .8rem; }
+  .spectator-wrap { width: calc(100% - 2rem); padding-block: 1rem 2rem; }
+  .spectator-back { color: var(--fv-teal); min-height: 44px; display: inline-flex; align-items: center; margin-bottom: .5rem; }
+  .spectator-kicker { color: var(--fv-teal); }
+  .spectator-page h1 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.035em; }
+  .spectator-lead { color: var(--fv-muted); }
+  .spectator-card { border: 1px solid var(--fv-line); border-radius: 18px; padding: 1rem; box-shadow: var(--fv-shadow); }
+  .spectator-card h2 { color: var(--fv-navy); font-size: 1.2rem; }
+  .spectator-facts { gap: .75rem; }
+  .spectator-facts dt { color: var(--fv-muted); }
+  .spectator-facts dd { color: var(--fv-navy); overflow-wrap: anywhere; }
+  .spectator-page .button { min-height: 44px; border-radius: 999px; border-color: var(--fv-navy); color: var(--fv-navy); }
+  .spectator-page .button-primary { background: var(--fv-navy); color: #fff; border-color: var(--fv-navy); }
+  .spectator-page .button-primary:is(:hover,:focus-visible) { background: #28465F; border-color: #28465F; color: #fff; }
+  .spectator-sub :is(input,select) { min-height: 44px; min-width: 0; max-width: 100%; font-size: 1rem; }
+  .spectator-article p + p { margin-top: .75rem; }
+
+  /* Reflow at enlarged text: bounded intrinsic widths, do not clip content. */
+  .brand { min-width: 0; max-width: 100%; flex: 0 1 auto; white-space: normal; }
+  .brand img { max-width: 44px; max-height: 44px; object-fit: contain; }
+  .brand span { min-width: 0; overflow-wrap: anywhere; }
+  .school-app-previews, .school-app-sessions { grid-template-columns: repeat(auto-fit, minmax(min(100%,9rem),1fr)); }
+  :is(.school-app-preview,.school-app-sessions li,.school-app-sessions li strong,.school-app-sessions li span,.school-app-screen-brand) { min-width: 0; overflow-wrap: anywhere; }
+  .athlete-path :is(strong,span,p,li,summary,button,a) { min-width: 0; overflow-wrap: anywhere; }
+  :is(.hero h1,.section-heading h2,.trial-inner h2,.discipline-heading) { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+  .school-app-brand { min-width: 0; flex-wrap: wrap; }
+  .school-app-brand h4 { min-width: 0; overflow-wrap: anywhere; }
+  :is(.athlete-ranks-toggle,.athlete-step-toggle,.athlete-disclosure-toggle,.athlete-sub-toggle) { min-width: 0; gap: 8px; }
+  .athlete-ranks-toggle { padding: 12px; }
+  :is(.athlete-ranks-toggle .athlete-branch-title,.athlete-step-toggle strong,.athlete-sub-toggle h5) { min-width: 0; overflow-wrap: anywhere; }
+  :is(.athlete-ranks-toggle .athlete-branch-title img,.athlete-step-toggle img) { width: 32px; height: 32px; flex: none; }
+  :is(.athlete-step,.athlete-step-content,.athlete-step-content .button) { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .section-calendar .event-categories { grid-template-columns: minmax(0,1fr); }
+  .section-calendar :is(.event-categories li,.event-categories strong,.event-categories span) { min-width: 0; overflow-wrap: anywhere; }
+  /* Existing script keeps tooltip's top offset; fixed mobile side insets avoid stale inline x at zoom. */
+  .section-calendar .calendar-tooltip { left: 4px !important; right: 4px; width: auto; max-width: calc(100% - 8px); overflow-wrap: anywhere; }
+  /* Let user text scale / long labels flow rather than clipping. */
+  :is(.event-main, .pcard__body, .spectator-card, .news-item, .discipline-card) { overflow-wrap: anywhere; }
+  @media (max-width: 360px) {
+    .section-calendar .calendar-disclosure { padding-inline: .5rem; }
+    .section-calendar .event { grid-template-columns: 56px minmax(0,1fr); gap: .5rem; padding: .6rem; }
+  }
+}
