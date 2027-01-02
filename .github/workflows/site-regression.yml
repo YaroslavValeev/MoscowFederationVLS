@@ -1,0 +1,29 @@
+name: Site regression tests
+
+on:
+  push:
+    branches:
+      - media/official-max-link
+  pull_request:
+    paths:
+      - 'dist/**'
+      - 'deploy/**'
+      - '.github/workflows/site-regression.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Python regression tests
+        run: python3 -m unittest discover -s deploy/tests -v
+      - name: JavaScript regression tests
+        if: always()
+        run: node --test deploy/tests/site-interactions.test.cjs

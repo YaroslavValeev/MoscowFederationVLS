@@ -155,3 +155,12 @@ test('minor photo is displayed only with explicit consent', async () => {
   assert.match(await renderTeam({ ...minor, photo_consent: true }), /example\.webp/);
   assert.match(await renderTeam({ ...minor, minor: false }), /example\.webp/);
 });
+
+
+test('footer exposes the official MAX channel but no private Telegram invitations', () => {
+  const footer = html.match(/<footer\b[^>]*id="contacts"[^>]*>[\s\S]*?<\/footer>/)?.[0];
+  assert.ok(footer, 'contacts footer exists');
+  assert.equal((footer.match(/href="https:\/\/max\.ru\/channel_moscow_fvls"/g) || []).length, 1);
+  assert.ok(footer.includes('Официальный канал ФВЛС Москвы в MAX'));
+  assert.doesNotMatch(footer, /(?:https?:\/\/)?t\.me\/(?:\+|joinchat\/)/i);
+});
